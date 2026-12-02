@@ -54,7 +54,9 @@ const argValue = (flag) => {
   return index === -1 ? undefined : process.argv[index + 1];
 };
 
-if (!apiKey) {
+const deleteBatchName = argValue("--delete-batch");
+
+if (!apiKey && !deleteBatchName) {
   console.error("Missing GOOGLE_MAPS_API_KEY.");
   process.exit(1);
 }
@@ -63,7 +65,9 @@ const configArg = argValue("--config");
 const configPath = configArg
   ? resolve(process.cwd(), configArg)
   : resolve(scriptDir, "courts-import.json");
-const config = JSON.parse(readFileSync(configPath, "utf8"));
+const config = deleteBatchName
+  ? {}
+  : JSON.parse(readFileSync(configPath, "utf8"));
 const searches = Array.isArray(config.searches) ? config.searches : [];
 const dedupeRadiusMeters =
   typeof config.dedupeRadiusMeters === "number"
@@ -155,7 +159,7 @@ const hasExcludedType = (types) =>
     excludeTypes.has(String(placeType).toLowerCase()),
   );
 
-if (searches.length === 0) {
+if (searches.length === 0 && !deleteBatchName) {
   console.error("No searches configured in scripts/courts-import.json.");
   process.exit(1);
 }
@@ -430,7 +434,70 @@ const run = async () => {
   console.log(`\nImported ${toCreate.length} courts.`);
 };
 
-run().catch((error) => {
+const collectReferencedCourtIds = async (db) => {
+  const referenced = new Set();
+  const ladders = await db.collection("ladders").select("courtIds").get();
+  ladders.forEach((ladderDoc) => {
+    (ladderDoc.get("courtIds") ?? []).forEach((courtId) =>
+      referenced.add(courtId),
+    );
+  });
+  for (const collectionName of ["leagues", "tournaments"]) {
+    const competitions = await db
+      .collection(collectionName)
+      .select("location.courtId")
+      .get();
+    competitions.forEach((competitionDoc) => {
+      const courtId = competitionDoc.get("location.courtId");
+      if (typeof courtId === "string") {
+        referenced.add(courtId);
+      }
+    });
+  }
+  return referenced;
+};
+
+const deleteBatch = async () => {
+  initializeApp({ credential: applicationDefault(), projectId: PROJECT_ID });
+  const db = getFirestore();
+
+  const snapshot = await db
+    .collection(COURTS_COLLECTION)
+    .where("importBatch", "==", deleteBatchName)
+    .get();
+  const referenced = await collectReferencedCourtIds(db);
+  const inUse = snapshot.docs.filter((courtDoc) => referenced.has(courtDoc.id));
+  const toDelete = snapshot.docs.filter(
+    (courtDoc) => !referenced.has(courtDoc.id),
+  );
+
+  console.log(
+    `${snapshot.size} courts in batch "${deleteBatchName}": ${toDelete.length} to delete, ${inUse.length} kept because a ladder or competition uses them.`,
+  );
+  inUse.forEach((courtDoc) =>
+    console.log(
+      `  kept (in use) • ${courtDoc.get("courtName")}  ${courtDoc.id}`,
+    ),
+  );
+  toDelete.forEach((courtDoc) =>
+    console.log(`  delete • ${courtDoc.get("courtName")}  ${courtDoc.id}`),
+  );
+
+  if (isDryRun) {
+    console.log("\nDry run — nothing deleted.");
+    return;
+  }
+  for (let start = 0; start < toDelete.length; start += 400) {
+    const batch = db.batch();
+    toDelete
+      .slice(start, start + 400)
+      .forEach((courtDoc) => batch.delete(courtDoc.ref));
+    await batch.commit();
+  }
+  console.log(`\nDeleted ${toDelete.length} courts.`);
+};
+
+(deleteBatchName ? deleteBatch() : run()).catch((error) => {
   console.error(error);
   process.exit(1);
 });

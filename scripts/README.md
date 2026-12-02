@@ -85,6 +85,15 @@ node --env-file=.env scripts/importCourts.mjs \
   --from scripts/court-imports/copenhagen.reviewed.json
 ```
 
+To undo a city's import, delete its batch. Courts that a ladder (`courtIds`) or
+league/tournament (`location.courtId`) uses are kept and listed; remove them
+from the Courts admin page once nothing uses them.
+
+```
+node --env-file=.env scripts/importCourts.mjs --delete-batch copenhagen-2026-12 --dry-run
+node --env-file=.env scripts/importCourts.mjs --delete-batch copenhagen-2026-12
+```
+
 `--from` makes no Places requests; it skips courts already in Firestore.
 
 ## Notes
