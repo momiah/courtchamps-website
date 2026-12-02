@@ -24,7 +24,7 @@
  *                                  (default "google-places-import")
  */
 
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 
@@ -42,25 +42,49 @@ const FIELD_MASK = [
   "places.location",
   "places.addressComponents",
   "places.types",
+  "nextPageToken",
 ].join(",");
 
 const apiKey = process.env.GOOGLE_MAPS_API_KEY;
 const actorUid = process.env.IMPORT_ACTOR_UID ?? "google-places-import";
 const isDryRun = process.argv.includes("--dry-run");
 
+const argValue = (flag) => {
+  const index = process.argv.indexOf(flag);
+  return index === -1 ? undefined : process.argv[index + 1];
+};
+
 if (!apiKey) {
   console.error("Missing GOOGLE_MAPS_API_KEY.");
   process.exit(1);
 }
 
-const config = JSON.parse(
-  readFileSync(resolve(scriptDir, "courts-import.json"), "utf8"),
-);
+const configArg = argValue("--config");
+const configPath = configArg
+  ? resolve(process.cwd(), configArg)
+  : resolve(scriptDir, "courts-import.json");
+const config = JSON.parse(readFileSync(configPath, "utf8"));
 const searches = Array.isArray(config.searches) ? config.searches : [];
 const dedupeRadiusMeters =
   typeof config.dedupeRadiusMeters === "number"
     ? config.dedupeRadiusMeters
     : 200;
+const languageCode = config.languageCode ?? "en";
+const regionCode = config.regionCode;
+const countryCode = config.countryCode
+  ? String(config.countryCode).toUpperCase()
+  : undefined;
+const importBatch =
+  typeof config.importBatch === "string" ? config.importBatch : undefined;
+const excludedPlaceIds = new Set(
+  Array.isArray(config.excludePlaceIds) ? config.excludePlaceIds : [],
+);
+const nameOverrides =
+  config.nameOverrides && typeof config.nameOverrides === "object"
+    ? config.nameOverrides
+    : {};
+const outPath = argValue("--out");
+const fromPath = argValue("--from");
 
 // Names containing any of these (case-insensitive) are skipped: shops,
 // stringing/retail services, street names and non-badminton venues. Override
@@ -86,7 +110,13 @@ const excludeKeywords = (
   Array.isArray(config.excludeNameKeywords)
     ? config.excludeNameKeywords
     : DEFAULT_EXCLUDE_KEYWORDS
-).map((keyword) => String(keyword).toLowerCase());
+)
+  .concat(
+    Array.isArray(config.extraExcludeNameKeywords)
+      ? config.extraExcludeNameKeywords
+      : [],
+  )
+  .map((keyword) => String(keyword).toLowerCase());
 
 const isExcludedName = (courtName) => {
   const normalized = courtName.toLowerCase();
@@ -192,13 +222,30 @@ const distanceMeters = (first, second) => {
   return 2 * earthRadius * Math.asin(Math.sqrt(a));
 };
 
-const searchPlaces = async ({ textQuery, includedType, maxPages }) => {
+const toRectangle = (area) =>
+  area
+    ? {
+        rectangle: {
+          low: { latitude: area.south, longitude: area.west },
+          high: { latitude: area.north, longitude: area.east },
+        },
+      }
+    : undefined;
+
+const searchPlaces = async ({ textQuery, includedType, maxPages, area }) => {
   const collected = [];
   let pageToken;
   const pageLimit = typeof maxPages === "number" ? maxPages : 3;
+  const locationRestriction = toRectangle(area ?? config.area);
 
   for (let page = 0; page < pageLimit; page += 1) {
-    const body = { textQuery, pageSize: 20 };
+    const body = { textQuery, pageSize: 20, languageCode };
+    if (regionCode) {
+      body.regionCode = regionCode;
+    }
+    if (locationRestriction) {
+      body.locationRestriction = locationRestriction;
+    }
     if (includedType) {
       body.includedType = includedType;
     }
@@ -263,7 +310,28 @@ const run = async () => {
   const seenPlaceIds = new Set();
   const toCreate = [];
 
-  for (const search of searches) {
+  if (fromPath) {
+    const reviewed = JSON.parse(
+      readFileSync(resolve(process.cwd(), fromPath), "utf8"),
+    );
+    console.log(`Using ${reviewed.length} reviewed courts from ${fromPath}.`);
+    reviewed.forEach((court) => {
+      if (
+        existingPlaceIds.has(court.placeId) ||
+        excludedPlaceIds.has(court.placeId) ||
+        seenPlaceIds.has(court.placeId)
+      ) {
+        return;
+      }
+      seenPlaceIds.add(court.placeId);
+      toCreate.push({
+        ...court,
+        courtName: nameOverrides[court.placeId] ?? court.courtName,
+      });
+    });
+  }
+
+  for (const search of fromPath ? [] : searches) {
     console.log(`Searching: ${search.textQuery}`);
     const places = await searchPlaces(search);
     console.log(`  ${places.length} results`);
@@ -271,7 +339,7 @@ const run = async () => {
     for (const place of places) {
       const placeId = place.id;
       const location = toCourtLocation(place);
-      const courtName = place.displayName?.text ?? "";
+      const courtName = nameOverrides[placeId] ?? place.displayName?.text ?? "";
 
       if (
         !placeId ||
@@ -282,6 +350,12 @@ const run = async () => {
         continue;
       }
       if (isExcludedName(courtName) || hasExcludedType(place.types)) {
+        continue;
+      }
+      if (excludedPlaceIds.has(placeId)) {
+        continue;
+      }
+      if (countryCode && location.countryCode.toUpperCase() !== countryCode) {
         continue;
       }
       if (seenPlaceIds.has(placeId) || existingPlaceIds.has(placeId)) {
@@ -305,9 +379,17 @@ const run = async () => {
   console.log(`\n${toCreate.length} new courts to import.`);
   toCreate.forEach((court) =>
     console.log(
-      `  • ${court.courtName} — ${court.location.city}  [${court.types.join(", ")}]`,
+      `  • ${court.courtName} — ${court.location.city}  [${court.types.join(", ")}]  ${court.placeId}`,
     ),
   );
+
+  if (outPath) {
+    writeFileSync(
+      resolve(process.cwd(), outPath),
+      `${JSON.stringify(toCreate, null, 2)}\n`,
+    );
+    console.log(`\nWrote ${toCreate.length} courts to ${outPath}.`);
+  }
 
   if (isDryRun) {
     console.log("\nDry run — nothing written.");
@@ -332,6 +414,7 @@ const run = async () => {
       verifiedAt: FieldValue.serverTimestamp(),
       createdAt: FieldValue.serverTimestamp(),
       googlePlaceId: court.placeId,
+      ...(importBatch ? { importBatch } : {}),
     });
     pending += 1;
     if (pending === 400) {

@@ -1,0 +1,1809 @@
+[
+  {
+    "courtName": "Albertslund Idraetsanlæg",
+    "location": {
+      "address": "Skallerne 14, 2620 Albertslund",
+      "city": "Albertslund",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2620",
+      "latitude": 55.676468,
+      "longitude": 12.33368
+    },
+    "placeId": "ChIJE892RqlbUkYRu8rCsYaO_-w",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Topperne Badminton Klub",
+    "location": {
+      "address": "Platanhaven 94, 2600 Albertslund",
+      "city": "Albertslund",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2600",
+      "latitude": 55.6763123,
+      "longitude": 12.3827708
+    },
+    "placeId": "ChIJRy16kV5XUkYR-uxf_IRjYvE",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ballerup Super Arena",
+    "location": {
+      "address": "Ballerup Idrætsby 4, 2750 Ballerup",
+      "city": "Ballerup",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2750",
+      "latitude": 55.7211893,
+      "longitude": 12.3691915
+    },
+    "placeId": "ChIJUWroZgBbUkYRr_zuGQdGUoc",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Grantoftehallen",
+    "location": {
+      "address": "Platanbuen 1, 2750 Ballerup",
+      "city": "Ballerup",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2750",
+      "latitude": 55.725882000000006,
+      "longitude": 12.343931
+    },
+    "placeId": "ChIJpzHtD41aUkYRXU76ZorhaxI",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Topdanmark Hallen",
+    "location": {
+      "address": "Ballerup Idrætsby 36, 2750 Ballerup",
+      "city": "Ballerup",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2750",
+      "latitude": 55.7185918,
+      "longitude": 12.370289
+    },
+    "placeId": "ChIJWaHr74FaUkYRoNry7JIDck4",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Langbjerghallen",
+    "location": {
+      "address": "Tybjergparken 2, 2660 Brøndby Strand",
+      "city": "Brøndby Strand",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2660",
+      "latitude": 55.623362799999995,
+      "longitude": 12.433490599999999
+    },
+    "placeId": "ChIJGSeUDoxWUkYR2koLM8kgQ7g",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Søholthallen",
+    "location": {
+      "address": "Dyringparken 5, 2660 Brøndby Strand",
+      "city": "Brøndby Strand",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2660",
+      "latitude": 55.625962599999994,
+      "longitude": 12.398664499999999
+    },
+    "placeId": "ChIJF9EIh_5WUkYRW4c5t2tjsAY",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "EMC Badminton Klub",
+    "location": {
+      "address": "Horsedammen 42, 2605 Brøndbyøster",
+      "city": "Brøndbyøster",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2605",
+      "latitude": 55.664259699999995,
+      "longitude": 12.4306197
+    },
+    "placeId": "ChIJ14oNZ_pXUkYRSqUjX0Ie-HE",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Lindelundshallen",
+    "location": {
+      "address": "Bredager 160, 2605 Brøndbyøster",
+      "city": "Brøndbyøster",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2605",
+      "latitude": 55.660825599999995,
+      "longitude": 12.448956899999999
+    },
+    "placeId": "ChIJSUn5LUtRUkYR6On02ipjc7M",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Schneeklothhallen",
+    "location": {
+      "address": "Brøndby Møllevej 4, 2605 Brøndbyøster",
+      "city": "Brøndbyøster",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2605",
+      "latitude": 55.6509552,
+      "longitude": 12.4208641
+    },
+    "placeId": "ChIJoYKv7dpWUkYRzbTWmoWcbjY",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Stadionhal 1",
+    "location": {
+      "address": "Brøndby Stadion 10, 2605 Brøndbyøster",
+      "city": "Brøndbyøster",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2605",
+      "latitude": 55.645226099999995,
+      "longitude": 12.4180839
+    },
+    "placeId": "ChIJ_bWD79xWUkYRPPPUx2xiGNs",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hollænderhallen",
+    "location": {
+      "address": "Halvejen 3, 2791 Dragør",
+      "city": "Dragør",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2791",
+      "latitude": 55.5941762,
+      "longitude": 12.6390932
+    },
+    "placeId": "ChIJZ8Wy2P2qU0YR24uDGYhGoUA",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ballerup Badminton Club 58",
+    "location": {
+      "address": "Agernhaven 12, 2750 Egebjerg",
+      "city": "Egebjerg",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2750",
+      "latitude": 55.7476,
+      "longitude": 12.378547999999999
+    },
+    "placeId": "ChIJ6Tu2mahaUkYRrV2tfzn7Fwo",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ejbyhallen",
+    "location": {
+      "address": "Mosetoften 35, 2600 Ejby",
+      "city": "Ejby",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2600",
+      "latitude": 55.704595,
+      "longitude": 12.4136689
+    },
+    "placeId": "ChIJIQIIUPdQUkYRf36yUumit0g",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bülowsvejhallen",
+    "location": {
+      "address": "Bülowsvej 34, 1870 Frederiksberg",
+      "city": "Frederiksberg",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "1870",
+      "latitude": 55.6823329,
+      "longitude": 12.5451883
+    },
+    "placeId": "ChIJdc20y6VTUkYR4pMUCSmWS-A",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Frederiksberg Badminton Club",
+    "location": {
+      "address": "Rolighedsvej 31, 1958 Frederiksberg",
+      "city": "Frederiksberg",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "1958",
+      "latitude": 55.6849002,
+      "longitude": 12.544421
+    },
+    "placeId": "ChIJZ9BqfKVTUkYRpEjJM7sEsSs",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Frederiksberg Idræts-Union Mariendalshallen",
+    "location": {
+      "address": "Mariendalsvej 21C, 2000 Frederiksberg",
+      "city": "Frederiksberg",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2000",
+      "latitude": 55.6890575,
+      "longitude": 12.5373051
+    },
+    "placeId": "ChIJRegVCLFTUkYRAPwTfUE9AhI",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Frederiksberghallen",
+    "location": {
+      "address": "Jens Jessens Vej 20, 2000 Frederiksberg",
+      "city": "Frederiksberg",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2000",
+      "latitude": 55.675944199999996,
+      "longitude": 12.4976269
+    },
+    "placeId": "ChIJt2vzqedTUkYRmROpRuw_WZ0",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hermeshallen",
+    "location": {
+      "address": "Steenwinkelsvej 19, 1966 Frederiksberg",
+      "city": "Frederiksberg",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "1966",
+      "latitude": 55.6835233,
+      "longitude": 12.5490952
+    },
+    "placeId": "ChIJPfvlF6ZTUkYRvPpB37NA7lg",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Charlottenlund Badminton Club",
+    "location": {
+      "address": "Maltegårdsvej 18, 2820 Gentofte",
+      "city": "Gentofte",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2820",
+      "latitude": 55.7504183,
+      "longitude": 12.5539349
+    },
+    "placeId": "ChIJ92y8tPJNUkYRFxOLYqc0W9E",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gentofte Badminton Club",
+    "location": {
+      "address": "Ved Stadion 4, 2820 Gentofte",
+      "city": "Gentofte",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2820",
+      "latitude": 55.7558028,
+      "longitude": 12.5282065
+    },
+    "placeId": "ChIJz3y1HuNNUkYRJm2bQ5j9OrY",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Maglegårdshallen",
+    "location": {
+      "address": "Bregnegårdsvej 25, 2900 Gentofte",
+      "city": "Gentofte",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2900",
+      "latitude": 55.7447945,
+      "longitude": 12.570413
+    },
+    "placeId": "ChIJjeYdQtVNUkYRriHdvTVvXio",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "S.I.F. Badminton",
+    "location": {
+      "address": "Krøyersvej 5A, 2930 Gentofte",
+      "city": "Gentofte",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2930",
+      "latitude": 55.764009099999996,
+      "longitude": 12.5901416
+    },
+    "placeId": "ChIJd7RXJ6FNUkYR1igrK5VdYZw",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bagsværd Badminton Klub",
+    "location": {
+      "address": "Søvej 3B, 2880 Gladsaxe",
+      "city": "Gladsaxe",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2880",
+      "latitude": 55.766417999999994,
+      "longitude": 12.4519376
+    },
+    "placeId": "ChIJ7xeaoc5PUkYRuwYE7LnoR2k",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gladsaxe Badmintonhaller",
+    "location": {
+      "address": "Gladsaxevej 200, 2860 Gladsaxe",
+      "city": "Gladsaxe",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2860",
+      "latitude": 55.731998499999996,
+      "longitude": 12.4977036
+    },
+    "placeId": "ChIJHw0degBRUkYR2VGil3oseq4",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gladsaxe Idrætshaller",
+    "location": {
+      "address": "Vandtårnsvej 55, 2860 Gladsaxe",
+      "city": "Gladsaxe",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2860",
+      "latitude": 55.735512,
+      "longitude": 12.497131999999999
+    },
+    "placeId": "ChIJt4kArvpRUkYRbszsWPDDW5Q",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gyngemosehallen",
+    "location": {
+      "address": "Gyngemose Parkvej 28A, 2860 Gladsaxe",
+      "city": "Gladsaxe",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2860",
+      "latitude": 55.7251013,
+      "longitude": 12.4798432
+    },
+    "placeId": "ChIJKWQS0pRRUkYR7ZEjzEvg-uU",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Glostrup Hallen",
+    "location": {
+      "address": "Glostrup Stadion, Stadionvej 80, 2600 Glostrup",
+      "city": "Glostrup",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2600",
+      "latitude": 55.6683333,
+      "longitude": 12.3758333
+    },
+    "placeId": "ChIJNTvkwbRQUkYRL5qk68rWlCM",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hvissingehallen",
+    "location": {
+      "address": "2600 Glostrup",
+      "city": "Glostrup",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2600",
+      "latitude": 55.6830946,
+      "longitude": 12.4133283
+    },
+    "placeId": "ChIJR25YYPRRUkYRtFh0V7CJWOQ",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Greve Idræts- og Fritidscenter",
+    "location": {
+      "address": "Lillevangsvej 88, 2670 Greve",
+      "city": "Greve",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2670",
+      "latitude": 55.592093600000005,
+      "longitude": 12.3025828
+    },
+    "placeId": "ChIJ9VWGCgRYUkYR36dzfHO3rHw",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hareskovhallen",
+    "location": {
+      "address": "Månedalstien 8, 3500 Hareskovby",
+      "city": "Hareskovby",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "3500",
+      "latitude": 55.766002799999995,
+      "longitude": 12.399735399999999
+    },
+    "placeId": "ChIJSVfRlPlPUkYRoNc1VUglzXQ",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Herlev Hallerne",
+    "location": {
+      "address": "Tvedvangen 198, 2730 Herlev",
+      "city": "Herlev",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2730",
+      "latitude": 55.7344444,
+      "longitude": 12.4211111
+    },
+    "placeId": "ChIJZfsjazlQUkYRwHj3fzTvqlI",
+    "types": [
+      "sports_complex",
+      "ice_skating_rink",
+      "stadium",
+      "event_venue",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Skinderskovshallen",
+    "location": {
+      "address": "Skinderskovvej 31, 2730 Herlev",
+      "city": "Herlev",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2730",
+      "latitude": 55.745646699999995,
+      "longitude": 12.4120709
+    },
+    "placeId": "ChIJATkbsBlQUkYRm5WjYh7aqPI",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Avedøre Idrætscenter",
+    "location": {
+      "address": "Trædrejerporten 1A, 2650 Hvidovre",
+      "city": "Hvidovre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2650",
+      "latitude": 55.6277972,
+      "longitude": 12.445664299999999
+    },
+    "placeId": "ChIJGaPO_o9WUkYRKMYZfinaEpA",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Dansborg Hallen",
+    "location": {
+      "address": "Sollentuna Alle 2, 2650 Hvidovre",
+      "city": "Hvidovre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2650",
+      "latitude": 55.6308072,
+      "longitude": 12.482825499999999
+    },
+    "placeId": "ChIJB7qK6TxUUkYRIbxzykmfMHM",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Frihedens Idrætscenter",
+    "location": {
+      "address": "Hvidovrevej 446, 2650 Hvidovre",
+      "city": "Hvidovre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2650",
+      "latitude": 55.626068,
+      "longitude": 12.4776806
+    },
+    "placeId": "ChIJUR6iyjpUUkYR89MnksYYMKU",
+    "types": [
+      "ice_skating_rink",
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "H b C Hallen",
+    "location": {
+      "address": "Bibliotekvej 60, 2650 Hvidovre",
+      "city": "Hvidovre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2650",
+      "latitude": 55.6413587,
+      "longitude": 12.4681873
+    },
+    "placeId": "ChIJgf7xpqBWUkYRumSzSQrmOhU",
+    "types": ["point_of_interest", "establishment"]
+  },
+  {
+    "courtName": "Hb 2000 (Hvidovre Badmintonklub)",
+    "location": {
+      "address": "Præstemosen 209, 2650 Hvidovre",
+      "city": "Hvidovre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2650",
+      "latitude": 55.656213799999996,
+      "longitude": 12.465278699999999
+    },
+    "placeId": "ChIJhUoaYKxWUkYRPaSwCRX75YA",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Holmegårdshallen",
+    "location": {
+      "address": "Plovheldvej 8, 2650 Hvidovre",
+      "city": "Hvidovre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2650",
+      "latitude": 55.6614279,
+      "longitude": 12.4709547
+    },
+    "placeId": "ChIJFVGnDVRRUkYRhKz7pDQw0U0",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ishøj Idræts & Fritidscenter",
+    "location": {
+      "address": "Vejledalen 17, 2635 Ishøj",
+      "city": "Ishøj",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2635",
+      "latitude": 55.616548099999996,
+      "longitude": 12.3686726
+    },
+    "placeId": "ChIJL4xrTaRXUkYRLCCCU-o64TE",
+    "types": [
+      "sports_complex",
+      "arena",
+      "event_venue",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Kastrup Idrætsanlæg",
+    "location": {
+      "address": "Røllikevej 5, 2770 Kastrup",
+      "city": "Kastrup",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2770",
+      "latitude": 55.6321711,
+      "longitude": 12.629858899999999
+    },
+    "placeId": "ChIJaz-HFV2rU0YRS5Dyn8YZ6j0",
+    "types": ["point_of_interest", "establishment"]
+  },
+  {
+    "courtName": "Kastrup Magleby Badminton (KMB2010)",
+    "location": {
+      "address": "Gammel Kirkevej 92, 2770 Kastrup",
+      "city": "Kastrup",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2770",
+      "latitude": 55.631808299999996,
+      "longitude": 12.6238721
+    },
+    "placeId": "ChIJg9UPEQCrU0YRRYtmsDy_ebY",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Engelsborghallen",
+    "location": {
+      "address": "Engelsborgvej 93, 2800 Kongens Lyngby",
+      "city": "Kongens Lyngby",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2800",
+      "latitude": 55.7657038,
+      "longitude": 12.4932043
+    },
+    "placeId": "ChIJT0K2i2RPUkYR5PI3aqQt3bs",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Lyngbyhallen",
+    "location": {
+      "address": "Lundtoftevej 53, 2800 Kongens Lyngby",
+      "city": "Kongens Lyngby",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2800",
+      "latitude": 55.780466399999995,
+      "longitude": 12.507169699999999
+    },
+    "placeId": "ChIJAQDARGZOUkYRRdcGm1eSdRA",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Club 1937",
+    "location": {
+      "address": "Strandlodsvej 69, 2300 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2300",
+      "latitude": 55.6623034,
+      "longitude": 12.624507999999999
+    },
+    "placeId": "ChIJGSrd97asU0YREkdslmx3VqU",
+    "types": [
+      "athletic_field",
+      "sports_complex",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bavnehøj-Hallen",
+    "location": {
+      "address": "Enghavevej 90, 2450 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2450",
+      "latitude": 55.6599064,
+      "longitude": 12.538155
+    },
+    "placeId": "ChIJSwmwn4NTUkYR8o2RwcjhQzc",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bellahøj Hallerne",
+    "location": {
+      "address": "Bellahøjvej 1, 2700 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2700",
+      "latitude": 55.7057122,
+      "longitude": 12.5148163
+    },
+    "placeId": "ChIJxRnjFC5SUkYRt3POXlBD1rs",
+    "types": [
+      "sports_complex",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Emdruphallen",
+    "location": {
+      "address": "Nøkkerosevej 23, 2400 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2400",
+      "latitude": 55.7251305,
+      "longitude": 12.533630299999999
+    },
+    "placeId": "ChIJI9YrtxZSUkYRmjrOvIwHDGY",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gl. Valby Hal",
+    "location": {
+      "address": "Julius Andersens Vej 1, 2450 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2450",
+      "latitude": 55.6498141,
+      "longitude": 12.514434099999999
+    },
+    "placeId": "ChIJq6oWGHRUUkYRAagSqv20MXU",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Grøndal MultiCenter",
+    "location": {
+      "address": "Hvidkildevej 64, 2400 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2400",
+      "latitude": 55.70064310000001,
+      "longitude": 12.5154866
+    },
+    "placeId": "ChIJdQkOuDJSUkYRROB2VwQX828",
+    "types": [
+      "sports_complex",
+      "gym",
+      "bowling_alley",
+      "cafe",
+      "amusement_center",
+      "athletic_field",
+      "sports_activity_location",
+      "health",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hafnia-Hallen",
+    "location": {
+      "address": "Julius Andersens Vej 6, 2450 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2450",
+      "latitude": 55.647833399999996,
+      "longitude": 12.510015899999999
+    },
+    "placeId": "ChIJJZM0nHNUUkYRrScvQN-ZBco",
+    "types": [
+      "sports_complex",
+      "fitness_center",
+      "gym",
+      "athletic_field",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hal C og Holmens Idrætsanlæg",
+    "location": {
+      "address": "Arsenalvej 6, 1436 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "1436",
+      "latitude": 55.676250499999995,
+      "longitude": 12.601840699999999
+    },
+    "placeId": "ChIJJQtuhzpTUkYROXJOs4Stvxk",
+    "types": [
+      "sports_complex",
+      "yoga_studio",
+      "event_venue",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Idrætshallen på Kirkebjerg Skole",
+    "location": {
+      "address": "Kirkebjerg Allé 28, 2720 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2720",
+      "latitude": 55.695428299999996,
+      "longitude": 12.4844239
+    },
+    "placeId": "ChIJNyGLbgBRUkYR_h-6_MB4X7w",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Islands Brygge Badminton",
+    "location": {
+      "address": "Artillerivej 57, 2300 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2300",
+      "latitude": 55.6627152,
+      "longitude": 12.583339700000002
+    },
+    "placeId": "ChIJr3tDPWlTUkYRff1TzLthNPI",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Katrinedalshallen",
+    "location": {
+      "address": "Katrinedalsvej 6, 2720 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2720",
+      "latitude": 55.692369199999995,
+      "longitude": 12.4988417
+    },
+    "placeId": "ChIJoUIb3dZTUkYRPrvSmtyqMUU",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Kfiu-hallen",
+    "location": {
+      "address": "Knuthenborgvej 24, 2500 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2500",
+      "latitude": 55.668079999999996,
+      "longitude": 12.489353
+    },
+    "placeId": "ChIJ4aFAVONTUkYRWbKKWujck6A",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Korsgadehallen",
+    "location": {
+      "address": "Korsgade 29, 2200 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2200",
+      "latitude": 55.6859189,
+      "longitude": 12.5557489
+    },
+    "placeId": "ChIJFfucMKhTUkYRBt9FQcpOxps",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Københavns Badminton Klub",
+    "location": {
+      "address": "Krausesvej 12, 2100 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2100",
+      "latitude": 55.7046752,
+      "longitude": 12.5836546
+    },
+    "placeId": "ChIJoRLo4O9SUkYRrEk41dbFcJA",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Lundehushallen",
+    "location": {
+      "address": "Lersø Parkallé 148, 2100 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2100",
+      "latitude": 55.71769020000001,
+      "longitude": 12.5462814
+    },
+    "placeId": "ChIJg4pyYRZTUkYRsOvX0vVFFh8",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Nørre Fælled Hallen",
+    "location": {
+      "address": "Stadens Vænge 4, 2100 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2100",
+      "latitude": 55.7049448,
+      "longitude": 12.559434699999999
+    },
+    "placeId": "ChIJr6fLBABTUkYRAOiZ7xm2KEI",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Nørrebrohallen",
+    "location": {
+      "address": "Nørrebrogade 208, 2200 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2200",
+      "latitude": 55.7000758,
+      "longitude": 12.543741100000002
+    },
+    "placeId": "ChIJ1aWSkE1SUkYRC0YO33rgu_U",
+    "types": [
+      "sports_complex",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Omk Badminton",
+    "location": {
+      "address": "Rektorparken 1, 1., 103, 2450 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2450",
+      "latitude": 55.662802,
+      "longitude": 12.5346335
+    },
+    "placeId": "ChIJu8z60YRTUkYR5_Bu54L2VGc",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Otto Mønsted Hall",
+    "location": {
+      "address": "Nørre Allé 53, 2200 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2200",
+      "latitude": 55.6984875,
+      "longitude": 12.561282799999999
+    },
+    "placeId": "ChIJOx7ZlFVSUkYRv2EYdmWOKyA",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Prismen",
+    "location": {
+      "address": "Holmbladsgade 71, 2300 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2300",
+      "latitude": 55.666447,
+      "longitude": 12.6110159
+    },
+    "placeId": "ChIJOZL8gEpTUkYRW0ZZQvJh8z8",
+    "types": [
+      "sports_complex",
+      "cultural_center",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ryparkens Idrætsanlæg",
+    "location": {
+      "address": "Lyngbyvej 110, 2100 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2100",
+      "latitude": 55.7187533,
+      "longitude": 12.561540599999999
+    },
+    "placeId": "ChIJGUdJiGdSUkYR2ksdP6MZq4o",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Spartahallen",
+    "location": {
+      "address": "Gunnar Nu Hansens Pl. 11, 2100 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2100",
+      "latitude": 55.7045312,
+      "longitude": 12.5734316
+    },
+    "placeId": "ChIJoenFUPdSUkYRiDkzCJnQyYQ",
+    "types": [
+      "gym",
+      "sports_complex",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Sundby Hallerne 1, 2 og 3",
+    "location": {
+      "address": "Englandsvej 61, 2300 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2300",
+      "latitude": 55.649789999999996,
+      "longitude": 12.600358499999999
+    },
+    "placeId": "ChIJK4p8BVRTUkYRmxyt3BymJdc",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Sundbyøsterhallerne",
+    "location": {
+      "address": "Parmagade 2, 2300 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2300",
+      "latitude": 55.652444599999995,
+      "longitude": 12.612787299999999
+    },
+    "placeId": "ChIJuTtfqq2sU0YRzUNM2lPcoLo",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Svanemøllehallen",
+    "location": {
+      "address": "Østerbrogade 240, 2100 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2100",
+      "latitude": 55.7141701,
+      "longitude": 12.5786231
+    },
+    "placeId": "ChIJm11npvRSUkYRuOrQeaqGXTk",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Tingbjerg Badminton Klub",
+    "location": {
+      "address": "Sparresholmvej 53, 2700 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2700",
+      "latitude": 55.698771099999995,
+      "longitude": 12.5012976
+    },
+    "placeId": "ChIJnVy06NRTUkYRodsYLJbzUB0",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Valby Badminton Club",
+    "location": {
+      "address": "Skellet 30, 2500 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2500",
+      "latitude": 55.669107399999994,
+      "longitude": 12.496089399999999
+    },
+    "placeId": "ChIJ_2CzE-VTUkYRNzFXuKmsiRs",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Valby-Hallen",
+    "location": {
+      "address": "Julius Andersens Vej 3, 2450 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2450",
+      "latitude": 55.649068299999996,
+      "longitude": 12.5166018
+    },
+    "placeId": "ChIJtxh6v3ZUUkYRgL3-UK4hCws",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Vanløsehallerne Hal 1",
+    "location": {
+      "address": "Hirtshalsvej 6A, C, 2720 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2720",
+      "latitude": 55.685921099999995,
+      "longitude": 12.4802355
+    },
+    "placeId": "ChIJk5RUHGRRUkYRj4dpCKV9x0E",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Voldparken-hallen",
+    "location": {
+      "address": "Åkandevej 31, 2700 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2700",
+      "latitude": 55.712981799999994,
+      "longitude": 12.485350700000001
+    },
+    "placeId": "ChIJjT2SpNlRUkYR8FeBGqbaS5s",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "WannaSport",
+    "location": {
+      "address": "Højbro Pl. 10, 1200 København",
+      "city": "København",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "1200",
+      "latitude": 55.67798450000001,
+      "longitude": 12.579490499999999
+    },
+    "placeId": "ChIJB9wgZWpTUkYRFfI23lo0EQE",
+    "types": [
+      "tennis_court",
+      "athletic_field",
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "DTU Building 101 Sports Hall",
+    "location": {
+      "address": "Anker Engelunds Vej 1, 2800 Lundtofte",
+      "city": "Lundtofte",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2800",
+      "latitude": 55.785892499999996,
+      "longitude": 12.525391599999999
+    },
+    "placeId": "ChIJlS-srn1OUkYRMtgohR8qa88",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Lundtofte Badmintonklub",
+    "location": {
+      "address": "Ravnholmvej 11, 2800 Lundtofte",
+      "city": "Lundtofte",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2800",
+      "latitude": 55.7981433,
+      "longitude": 12.5239772
+    },
+    "placeId": "ChIJ1ZzYbMFOUkYR9YJXQ5A_9iA",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Lundtoftehallen",
+    "location": {
+      "address": "Ravnholmvej 11, 2800 Lundtofte",
+      "city": "Lundtofte",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2800",
+      "latitude": 55.7982393,
+      "longitude": 12.5243687
+    },
+    "placeId": "ChIJnfo42w9TUkYRRY1fq2Wlwk0",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Måløv Badminton Club",
+    "location": {
+      "address": "Måløv Hovedgade 46, 2760 Måløv",
+      "city": "Måløv",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2760",
+      "latitude": 55.7499542,
+      "longitude": 12.3247244
+    },
+    "placeId": "ChIJ41xijL1aUkYRGPKEprLKkac",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Østerhøjhallen",
+    "location": {
+      "address": "Klakkebjerg 4, 2750 Måløv",
+      "city": "Måløv",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2750",
+      "latitude": 55.7497045,
+      "longitude": 12.3357032
+    },
+    "placeId": "ChIJfaCQNsVaUkYRah1Mw6O7y_Y",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Rødovre Badminton Club",
+    "location": {
+      "address": "2610 Rødovre",
+      "city": "Rødovre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2610",
+      "latitude": 55.6976674,
+      "longitude": 12.4629915
+    },
+    "placeId": "ChIJ88D5MBBRUkYRe1gRbSPxTN8",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Rødovrehallen",
+    "location": {
+      "address": "Denmark, Rødovre Parkvej 425, 2610 Rødovre",
+      "city": "Rødovre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2610",
+      "latitude": 55.679666999999995,
+      "longitude": 12.4422491
+    },
+    "placeId": "ChIJk5Hj-EBRUkYR9J1XDm1BSn0",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Skovlunde Idrætsforening Badminton",
+    "location": {
+      "address": "Askeengen 132, 2740 Skovlunde",
+      "city": "Skovlunde",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2740",
+      "latitude": 55.7112276,
+      "longitude": 12.391619100000002
+    },
+    "placeId": "ChIJcVC_-olQUkYR8qIcMdqxii4",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "UCC Hallen",
+    "location": {
+      "address": "Ejbyvej 43, 2740 Skovlunde",
+      "city": "Skovlunde",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2740",
+      "latitude": 55.7158659,
+      "longitude": 12.401718899999999
+    },
+    "placeId": "ChIJF9jZsGBQUkYRrANzAlPDrIw",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ledøje-Smørum Badminton (Lsb)",
+    "location": {
+      "address": "Flodvej 62, 2765 Smørumnedre",
+      "city": "Smørumnedre",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2765",
+      "latitude": 55.7317849,
+      "longitude": 12.3054787
+    },
+    "placeId": "ChIJZ0zGcBlbUkYRZV_O9Ye7L2w",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Taastrup Idrætscenter",
+    "location": {
+      "address": "Parkvej 78, 2630 Taastrup",
+      "city": "Taastrup",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2630",
+      "latitude": 55.651951,
+      "longitude": 12.3174801
+    },
+    "placeId": "ChIJCWI02ulZUkYRrT3qvIe69Os",
+    "types": [
+      "sports_complex",
+      "miniature_golf_course",
+      "tennis_court",
+      "athletic_field",
+      "sports_school",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Travbanehallen",
+    "location": {
+      "address": "Løjtegårdsvej 64, 2770 Tårnby",
+      "city": "Tårnby",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2770",
+      "latitude": 55.623877199999995,
+      "longitude": 12.615524899999999
+    },
+    "placeId": "ChIJb4oO85-rU0YRtdA214qiyOo",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Vestamager Idrætsanlæg",
+    "location": {
+      "address": "Ugandavej 87, 105, 2770 Tårnby",
+      "city": "Tårnby",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2770",
+      "latitude": 55.60465620000001,
+      "longitude": 12.5931167
+    },
+    "placeId": "ChIJ6dPYyCurU0YRxyjeg_dul4c",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Vallensbæk Idrætscenter",
+    "location": {
+      "address": "Idræts Alle 2, 2625 Vallensbæk",
+      "city": "Vallensbæk",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2625",
+      "latitude": 55.6295869,
+      "longitude": 12.3718042
+    },
+    "placeId": "ChIJ95HbtQ5XUkYRRJXPJ2ob89I",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Virum Sorgenfri Badminton Klub",
+    "location": {
+      "address": "Geels Pl. 40, 2830 Virum",
+      "city": "Virum",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "2830",
+      "latitude": 55.793748,
+      "longitude": 12.47468
+    },
+    "placeId": "ChIJLa9J-P9OUkYRr7I9UngOm5I",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Søndersøhallen",
+    "location": {
+      "address": "Kirke Værløsevej 50A, 3500 Værløse",
+      "city": "Værløse",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "3500",
+      "latitude": 55.7839819,
+      "longitude": 12.3517529
+    },
+    "placeId": "ChIJF3jXQj1FUkYRXmf62uj6yMg",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Værløse Badminton",
+    "location": {
+      "address": "Stiager 8, 3500 Værløse",
+      "city": "Værløse",
+      "country": "Denmark",
+      "countryCode": "DK",
+      "postCode": "3500",
+      "latitude": 55.7838101,
+      "longitude": 12.378307099999999
+    },
+    "placeId": "ChIJI0c1eGlFUkYRCAYobqXOVyc",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  }
+]

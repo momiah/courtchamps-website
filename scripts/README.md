@@ -56,6 +56,37 @@ and by name + proximity (`dedupeRadiusMeters`, default 200 m), so it is safe to
 re-run and to extend the config over time. Imported courts store their
 `googlePlaceId` so future runs skip them.
 
+## City imports (one config per city)
+
+Each ladder city has its own config in `scripts/court-imports/<city>.json`:
+
+- `area` — `{ south, west, north, east }` box every search is restricted to
+  (a search may set its own `area`, e.g. one district of a large city).
+- `countryCode` — drop results outside this country (e.g. Malmö near
+  Copenhagen). `regionCode` biases results; `languageCode` defaults to `en` so
+  city and country names are stored in English.
+- `importBatch` — stored on every imported court, so one city's import can be
+  found (and removed) as a group.
+- `extraExcludeNameKeywords` — added to the default name filter (local words for
+  pools, offices, and so on).
+- `excludePlaceIds` / `nameOverrides` — review decisions: duplicates (a club and
+  the hall it plays in), non-courts, and clearer names.
+
+Places results vary slightly between runs, so review once and write exactly the
+reviewed list:
+
+```
+node --env-file=.env scripts/importCourts.mjs --dry-run \
+  --config scripts/court-imports/copenhagen.json \
+  --out scripts/court-imports/copenhagen.reviewed.json
+# edit the config's excludePlaceIds / nameOverrides, re-run, then:
+node --env-file=.env scripts/importCourts.mjs \
+  --config scripts/court-imports/copenhagen.json \
+  --from scripts/court-imports/copenhagen.reviewed.json
+```
+
+`--from` makes no Places requests; it skips courts already in Firestore.
+
 ## Notes
 
 - Places billing applies per request — Text Search is a paid SKU. A few dozen

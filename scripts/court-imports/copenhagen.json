@@ -1,0 +1,131 @@
+{
+  "importBatch": "copenhagen-2026-12",
+  "countryCode": "DK",
+  "regionCode": "DK",
+  "languageCode": "en",
+  "dedupeRadiusMeters": 200,
+  "area": {
+    "south": 55.58,
+    "west": 12.3,
+    "north": 55.8,
+    "east": 12.66
+  },
+  "searches": [
+    {
+      "textQuery": "badminton",
+      "maxPages": 3
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3
+    },
+    {
+      "textQuery": "badmintonklub",
+      "maxPages": 3
+    },
+    {
+      "textQuery": "badmintonhal",
+      "maxPages": 3
+    },
+    {
+      "textQuery": "idrætshal badminton",
+      "maxPages": 3
+    },
+    {
+      "textQuery": "idrætscenter",
+      "maxPages": 3
+    },
+    {
+      "textQuery": "sportshal",
+      "maxPages": 3
+    }
+  ],
+  "extraExcludeNameKeywords": ["svømmehal", "confederation", "streethal"],
+  "excludePlaceIds": [
+    "ChIJtxh6v3ZUUkYRENdXNWbbpUg",
+    "ChIJwd2IlFVSUkYRL6vnA8TN5z0",
+    "ChIJAcm0BwBTUkYR8wRMX6yMaDg",
+    "ChIJH28YiGtTUkYRaxxNOvP8vQU",
+    "ChIJ676HdX1TUkYRmAv5NI6RNRo",
+    "ChIJU0UPprFTUkYRngjiARX00Mk",
+    "ChIJheiaBwBTUkYRvPJx-Smck1A",
+    "ChIJx0-4mHZUUkYR4uBqc17lFEo",
+    "ChIJcw2O4QJTUkYRro4s0AdA1aE",
+    "ChIJYcu5JwBTUkYRmDY-CoWyqOA",
+    "ChIJM91WAGRRUkYRreXqHMznY7k",
+    "ChIJlU4cBQBTUkYRzFEE44htBU8",
+    "ChIJLeSupKFTUkYRxbEF8E564LE",
+    "ChIJYdQxr6BWUkYRzhiiDyWz7ag",
+    "ChIJ3d_VVFurU0YRSPYE0nm4l8o",
+    "ChIJWyHp4j9QUkYRehIAfiasULI",
+    "ChIJbcp3tfFRUkYRu01K0THxiZs",
+    "ChIJjTiGpc1QUkYRNK57TBV0A0A",
+    "ChIJuxtsVNlPUkYRetL40a_drrQ",
+    "ChIJCWI02ulZUkYRFHSm8DRNCiE",
+    "ChIJZ1D9eQBTUkYR2VZjG0Skr4g",
+    "ChIJ7dGqZ7NWUkYRQRsi8GOTZf0",
+    "ChIJW75cAWdSUkYROCBJc3V8Odc",
+    "ChIJy6kpedtWUkYRpfZpkbexIJM",
+    "ChIJiZCnSSFbUkYRDxRfzSBQ504",
+    "ChIJn4p959ZTUkYRI5Vd-xI5epI",
+    "ChIJBV7Bci2rU0YR8z92ygWGtVo",
+    "ChIJldJXJQBTUkYRlEucZ74MrP8",
+    "ChIJoc8XMD5OUkYR96R_5OcxJsc",
+    "ChIJtZI_VONTUkYRG1tRYguP_uw",
+    "ChIJRZukBrFTUkYR_SFL_uoEImk",
+    "ChIJn0PdJ5VaUkYRFEN2uC2gZUc",
+    "ChIJCWI02ulZUkYRuRhQOA6z5Hw",
+    "ChIJGSeUDoxWUkYRcCL1iBcmKCo",
+    "ChIJ-b4_EARYUkYRZrU03qowkyA",
+    "ChIJy2laWgBVUkYRzayg6q5j2pY",
+    "ChIJvYs0Rg1OUkYR1M0UPTlPkas",
+    "ChIJ9593XoNUUkYR3zXB4-FMfH4",
+    "ChIJsQEIUPdQUkYRBYHXxlXQ3eU",
+    "ChIJScZvsUJFUkYRalpuWqTj8nQ",
+    "ChIJ84JWIABPUkYREje0B5vIxRg",
+    "ChIJh6bpaQCtU0YRwdjhTvABOE4",
+    "ChIJJymiVWxFUkYRcoOMZpxoAe0",
+    "ChIJgXXYUqysU0YR_Xuro2uVClo",
+    "ChIJ4-GRVJpRUkYRcDm9LCtwqR8",
+    "ChIJTdbuAhhFUkYRsLNidshtRI4",
+    "ChIJi_9zy0xSUkYRLO13G_8jvsU",
+    "ChIJQ_-o1D5QUkYRnCVL828R-ew",
+    "ChIJYewx07RQUkYRTa9BWvvIk1c",
+    "ChIJYewx07RQUkYRatd1c_3A2Tc",
+    "ChIJP2bOd8JZUkYRrm70abOO48U",
+    "ChIJ4YW8gzRXUkYRg5NzwnyBuqQ",
+    "ChIJeZyrs6VXUkYR7EivAGwMNxA",
+    "ChIJww5K6PxRUkYRVpbQaPuhssA",
+    "ChIJ7XCBMHFNUkYREq1VUfEkV3M",
+    "ChIJH-dJwuJZUkYRzcMoip4hTKI",
+    "ChIJbcp3tfFRUkYRGnDRoql55Fk",
+    "ChIJHatxtRlQUkYRWSx8wFz5PGI",
+    "ChIJC7D8I0erU0YR0RgmndPqB0g",
+    "ChIJqUIK1mVRUkYRKLHUcszzF-I",
+    "ChIJAefXnmZVUkYRi_eZZQMXTDw",
+    "ChIJL4xrTaRXUkYROg9XrqkDfBk",
+    "ChIJPVK2uaRXUkYRGlqwi1XbcgE",
+    "ChIJWy1Pzj5QUkYROt8G35U02Gc",
+    "ChIJidcEtaVXUkYR7HQqfgTRsfY",
+    "ChIJUR6iyjpUUkYRjAklVO0jzMQ",
+    "ChIJ6zJwxSFTUkYRXZLxKz8jGWU",
+    "ChIJR4pLhjNTUkYR6EQGwPR7p8o",
+    "ChIJoc8XMD5OUkYRn_q_JlqBWDo",
+    "ChIJT2JsGHRUUkYR4Lt7v0n7L08",
+    "ChIJwXfkS3NRUkYRvMx70ctT4rI",
+    "ChIJH96FztJPUkYRws_Q-E8v3VM",
+    "ChIJ-dSWO4NTUkYRbXH3DfYdJAk",
+    "ChIJuQtJeABTUkYROSeQ-oLYd40",
+    "ChIJCxE9lkJQUkYRGaCWg2SXTOk",
+    "ChIJ__-_i59TUkYR3iFKbmFXhRw",
+    "ChIJhZPvlFVSUkYRky8hR8DeBh8",
+    "ChIJq6pGywVTUkYRL42rgGuDOJQ"
+  ],
+  "nameOverrides": {
+    "ChIJg9UPEQCrU0YRRYtmsDy_ebY": "Kastrup Magleby Badminton (KMB2010)",
+    "ChIJUWroZgBbUkYRr_zuGQdGUoc": "Ballerup Super Arena",
+    "ChIJHw0degBRUkYR2VGil3oseq4": "Gladsaxe Badmintonhaller",
+    "ChIJIQIIUPdQUkYRf36yUumit0g": "Ejbyhallen",
+    "ChIJoenFUPdSUkYRiDkzCJnQyYQ": "Spartahallen"
+  }
+}
