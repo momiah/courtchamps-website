@@ -20,7 +20,13 @@ import {
   LadderPreRegistrationDetails,
 } from "courtchamps-shared/types";
 import { COUNTRY_OPTIONS, findCountryName } from "../../utils/countries";
-import { deriveLadderDates, getLadderName } from "courtchamps-shared/helpers";
+import {
+  LADDER_MIN_ENTRANTS_TO_START,
+  LADDER_PLAYOFF_START_DAYS,
+  LADDER_REGISTRATION_CLOSE_DAYS,
+  deriveLadderDates,
+  getLadderName,
+} from "courtchamps-shared/helpers";
 import AddCourtModal from "./AddCourtModal";
 import CourtsMap from "./CourtsMap";
 import CityInput, { mostCommonCity } from "./CityInput";
@@ -56,7 +62,12 @@ const REGION_DATALIST_ID = "ladder-region-options";
 // held as strings until parsed/validated on submit.
 type LadderFormState = Omit<
   LadderFormInput,
-  "registrationOpensAt" | "entryFee" | "minRank" | "maxPlayers" | "payoutStructure"
+  | "registrationOpensAt"
+  | "entryFee"
+  | "minRank"
+  | "maxPlayers"
+  | "payoutStructure"
+  | "startAtEntrants"
 > & {
   city: string;
   payoutStructure: string;
@@ -64,6 +75,7 @@ type LadderFormState = Omit<
   entryFee: string;
   minRank: string;
   maxPlayers: string;
+  startAtEntrants: string;
 };
 
 const toDateInputValue = (date: Date): string => {
@@ -103,6 +115,9 @@ const buildInitialState = (
     payoutStructure: details?.payoutStructure ?? "",
     minRank: initialLadder ? String(initialLadder.minRank) : "0",
     maxPlayers: details ? String(details.maxPlayers) : "",
+    startAtEntrants: initialLadder?.startAtEntrants
+      ? String(initialLadder.startAtEntrants)
+      : "",
   };
 };
 
@@ -131,7 +146,10 @@ function LadderForm({
 }: {
   initialLadder?: Ladder | null;
   prefill?: LadderPreRegistrationDetails | null;
-  onSubmit: (input: LadderFormInput, options: { imageFile: File | null }) => void;
+  onSubmit: (
+    input: LadderFormInput,
+    options: { imageFile: File | null },
+  ) => void;
   submitting: boolean;
   locked?: boolean;
 }) {
@@ -150,6 +168,7 @@ function LadderForm({
   const registrationOpensAt = watch("registrationOpensAt");
   const entryFee = watch("entryFee");
   const maxPlayers = watch("maxPlayers");
+  const startAtEntrants = watch("startAtEntrants");
   const image = watch("image");
   const countryCode = watch("countryCode");
   const ladderType = watch("ladderType");
@@ -313,6 +332,10 @@ function LadderForm({
   }, [initialLadder]);
 
   const isEntryFeeZero = useMemo(() => Number(entryFee) === 0, [entryFee]);
+  const fillUpTarget =
+    isEntryFeeZero && startAtEntrants.trim().length > 0
+      ? Number(startAtEntrants)
+      : null;
 
   const maxPlayersOptions = useMemo(() => {
     const currentValue = Number(maxPlayers);
@@ -478,6 +501,11 @@ function LadderForm({
         payoutStructure: values.payoutStructure,
         minRank: Number(values.minRank),
         maxPlayers: Number(values.maxPlayers),
+        startAtEntrants:
+          Number(values.entryFee) === 0 &&
+          values.startAtEntrants.trim().length > 0
+            ? Number(values.startAtEntrants)
+            : undefined,
       },
       { imageFile },
     );
@@ -487,9 +515,18 @@ function LadderForm({
     <>
       <Form onSubmit={handleSubmit(onValid)}>
         {locked ? (
-          <LockedNote data-testid="ladder-locked-note">
-            This ladder has started, so its settings are locked.
-          </LockedNote>
+          <LockedRow>
+            <LockedNote data-testid="ladder-locked-note">
+              This ladder has started, so its settings are locked.
+            </LockedNote>
+            <ViewCourtsButton
+              type="button"
+              data-testid="ladder-view-courts"
+              onClick={() => setIsCourtsModalOpen(true)}
+            >
+              View courts ({selectedCourtCount})
+            </ViewCourtsButton>
+          </LockedRow>
         ) : null}
         <LockableFieldset disabled={locked}>
           <Section>
@@ -780,7 +817,26 @@ function LadderForm({
 
               <DerivedPreview>
                 <DerivedTitle>Derived schedule</DerivedTitle>
-                {derivedDatesPreview ? (
+                {fillUpTarget ? (
+                  <DerivedGrid data-testid="ladder-fill-up-schedule">
+                    <DerivedItem>
+                      <DerivedLabel>Season starts</DerivedLabel>
+                      <DerivedValue>When {fillUpTarget} join</DerivedValue>
+                    </DerivedItem>
+                    <DerivedItem>
+                      <DerivedLabel>Registration closes</DerivedLabel>
+                      <DerivedValue>
+                        {LADDER_REGISTRATION_CLOSE_DAYS} days after the start
+                      </DerivedValue>
+                    </DerivedItem>
+                    <DerivedItem>
+                      <DerivedLabel>Playoffs start</DerivedLabel>
+                      <DerivedValue>
+                        {LADDER_PLAYOFF_START_DAYS} days after the start
+                      </DerivedValue>
+                    </DerivedItem>
+                  </DerivedGrid>
+                ) : derivedDatesPreview ? (
                   <DerivedGrid>
                     <DerivedItem>
                       <DerivedLabel>Season starts</DerivedLabel>
@@ -965,6 +1021,49 @@ function LadderForm({
                   )}
                 />
               </FormField>
+
+              <FormField
+                label="Start when this many join"
+                htmlFor="ladder-start-at-entrants"
+                hint={`Free ladders only. Leave empty to start on the date. At least ${LADDER_MIN_ENTRANTS_TO_START}.`}
+                error={errors.startAtEntrants?.message ?? null}
+              >
+                <Controller
+                  control={control}
+                  name="startAtEntrants"
+                  rules={{
+                    validate: (value) => {
+                      if (value.trim().length === 0) {
+                        return true;
+                      }
+                      if (Number(getValues("entryFee")) !== 0) {
+                        return "Only free ladders can start when they fill up.";
+                      }
+                      const parsed = Number(value);
+                      if (
+                        !Number.isInteger(parsed) ||
+                        parsed < LADDER_MIN_ENTRANTS_TO_START
+                      ) {
+                        return `Must be a whole number of at least ${LADDER_MIN_ENTRANTS_TO_START}.`;
+                      }
+                      if (parsed > Number(getValues("maxPlayers"))) {
+                        return "Must not be more than the maximum players.";
+                      }
+                      return true;
+                    },
+                  }}
+                  render={({ field }) => (
+                    <TextInput
+                      id="ladder-start-at-entrants"
+                      type="number"
+                      min={LADDER_MIN_ENTRANTS_TO_START}
+                      placeholder="On the date"
+                      disabled={!isEntryFeeZero}
+                      {...field}
+                    />
+                  )}
+                />
+              </FormField>
             </FeeRow>
           </Section>
         </LockableFieldset>
@@ -984,68 +1083,81 @@ function LadderForm({
 
       {isCourtsModalOpen ? (
         <Modal
-          title="Select courts"
+          title={locked ? "Courts" : "Select courts"}
           onClose={() => setIsCourtsModalOpen(false)}
           width={1240}
         >
           <CourtsModalBody>
             <CourtsModalColumn>
-              {availableCourtCountries.length >= 2 ? (
-                <CourtCountrySelect
-                  aria-label="Filter courts by country"
-                  value={courtCountryFilter}
-                  onChange={(changeEvent) =>
-                    setCourtCountryFilter(changeEvent.target.value)
-                  }
-                >
-                  <option value="">All countries</option>
-                  {availableCourtCountries.map((country) => (
-                    <option key={country.code} value={country.code}>
-                      {country.name} ({country.code})
-                    </option>
+              {locked ? (
+                <ReadOnlyCourtList data-testid="ladder-courts-readonly">
+                  {selectedCourts.map((court) => (
+                    <ReadOnlyCourt key={court.courtId}>
+                      <span>{court.courtName}</span>
+                      <SelectedSummary>{court.location.city}</SelectedSummary>
+                    </ReadOnlyCourt>
                   ))}
-                </CourtCountrySelect>
-              ) : null}
-
-              {reusableRegions.length > 0 ? (
-                <RegionReuseSelect
-                  aria-label="Reuse courts from a region"
-                  value=""
-                  onChange={(changeEvent) =>
-                    reuseRegionCourts(changeEvent.target.value)
-                  }
-                >
-                  <option value="">Reuse courts from a region…</option>
-                  {reusableRegions.map((group) => (
-                    <option key={group.region} value={group.region}>
-                      {group.region} ({group.courtIds.length})
-                    </option>
-                  ))}
-                </RegionReuseSelect>
-              ) : null}
-
-              {verifiedCourts.length === 0 ? (
-                <EmptyCourtsState>
-                  <span>No verified courts yet.</span>
-                  <Link to="/admin/courts">Manage courts</Link>
-                </EmptyCourtsState>
+                </ReadOnlyCourtList>
               ) : (
-                <MultiSelect
-                  options={verifiedCourtOptions}
-                  selectedIds={courtIds}
-                  onToggle={toggleCourt}
-                  onRemove={removeCourt}
-                  onBulkToggle={bulkToggleCourts}
-                  searchPlaceholder="Search courts…"
-                  listMaxHeight={520}
-                />
+                <>
+                  {availableCourtCountries.length >= 2 ? (
+                    <CourtCountrySelect
+                      aria-label="Filter courts by country"
+                      value={courtCountryFilter}
+                      onChange={(changeEvent) =>
+                        setCourtCountryFilter(changeEvent.target.value)
+                      }
+                    >
+                      <option value="">All countries</option>
+                      {availableCourtCountries.map((country) => (
+                        <option key={country.code} value={country.code}>
+                          {country.name} ({country.code})
+                        </option>
+                      ))}
+                    </CourtCountrySelect>
+                  ) : null}
+
+                  {reusableRegions.length > 0 ? (
+                    <RegionReuseSelect
+                      aria-label="Reuse courts from a region"
+                      value=""
+                      onChange={(changeEvent) =>
+                        reuseRegionCourts(changeEvent.target.value)
+                      }
+                    >
+                      <option value="">Reuse courts from a region…</option>
+                      {reusableRegions.map((group) => (
+                        <option key={group.region} value={group.region}>
+                          {group.region} ({group.courtIds.length})
+                        </option>
+                      ))}
+                    </RegionReuseSelect>
+                  ) : null}
+
+                  {verifiedCourts.length === 0 ? (
+                    <EmptyCourtsState>
+                      <span>No verified courts yet.</span>
+                      <Link to="/admin/courts">Manage courts</Link>
+                    </EmptyCourtsState>
+                  ) : (
+                    <MultiSelect
+                      options={verifiedCourtOptions}
+                      selectedIds={courtIds}
+                      onToggle={toggleCourt}
+                      onRemove={removeCourt}
+                      onBulkToggle={bulkToggleCourts}
+                      searchPlaceholder="Search courts…"
+                      listMaxHeight={520}
+                    />
+                  )}
+                  <AddCourtInline
+                    type="button"
+                    onClick={() => setIsCourtModalOpen(true)}
+                  >
+                    + Add a new court
+                  </AddCourtInline>
+                </>
               )}
-              <AddCourtInline
-                type="button"
-                onClick={() => setIsCourtModalOpen(true)}
-              >
-                + Add a new court
-              </AddCourtInline>
             </CourtsModalColumn>
 
             <CourtsMapColumn>
@@ -1065,7 +1177,7 @@ function LadderForm({
               type="button"
               onClick={() => setIsCourtsModalOpen(false)}
             >
-              Done
+              {locked ? "Close" : "Done"}
             </PrimaryButton>
           </CourtsModalActions>
         </Modal>
@@ -1101,7 +1213,47 @@ const LockableFieldset = styled.fieldset({
   "&:disabled": { opacity: 0.7 },
 });
 
+const LockedRow = styled.div({
+  display: "flex",
+  alignItems: "center",
+  gap: "12px",
+  flexWrap: "wrap",
+});
+
+const ViewCourtsButton = styled.button({
+  padding: "10px 14px",
+  borderRadius: "10px",
+  border: "1px solid rgba(255, 255, 255, 0.14)",
+  backgroundColor: "#07111f",
+  color: "#FFFFFF",
+  fontSize: "0.85rem",
+  cursor: "pointer",
+});
+
+const ReadOnlyCourtList = styled.ul({
+  listStyle: "none",
+  margin: 0,
+  padding: 0,
+  maxHeight: "560px",
+  overflowY: "auto",
+  display: "flex",
+  flexDirection: "column",
+  gap: "6px",
+});
+
+const ReadOnlyCourt = styled.li({
+  display: "flex",
+  flexDirection: "column",
+  gap: "2px",
+  padding: "8px 10px",
+  borderRadius: "8px",
+  backgroundColor: "rgba(255, 255, 255, 0.04)",
+  color: "#FFFFFF",
+  fontSize: "0.9rem",
+});
+
 const LockedNote = styled.div({
+  flex: 1,
   padding: "12px 14px",
   borderRadius: "10px",
   backgroundColor: "rgba(245, 196, 81, 0.1)",

@@ -13,6 +13,11 @@ import StatusPill, {
 import { PrimaryButton } from "../../components/admin/formControls";
 import { fetchLadders } from "../../services/ladders";
 import { Ladder, LADDER_STATUS, LadderStatus } from "courtchamps-shared/types";
+import {
+  getLadderEntrantsToStart,
+  isFillUpLadder,
+  isLadderSeasonStarted,
+} from "courtchamps-shared/helpers";
 
 interface LadderStatusStyle {
   label: string;
@@ -114,9 +119,11 @@ function LadderList() {
         key: "seasonStart",
         header: "Season start",
         render: (ladder) =>
-          ladder.seasonStartsAt.getTime() === 0
-            ? "—"
-            : format(ladder.seasonStartsAt, "d MMM yyyy"),
+          isFillUpLadder(ladder) && !isLadderSeasonStarted(ladder)
+            ? `When ${getLadderEntrantsToStart(ladder)} join`
+            : ladder.seasonStartsAt.getTime() === 0
+              ? "—"
+              : format(ladder.seasonStartsAt, "d MMM yyyy"),
       },
     ],
     [],
