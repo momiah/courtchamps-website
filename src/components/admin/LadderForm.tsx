@@ -146,7 +146,10 @@ function LadderForm({
 }: {
   initialLadder?: Ladder | null;
   prefill?: LadderPreRegistrationDetails | null;
-  onSubmit: (input: LadderFormInput, options: { imageFile: File | null }) => void;
+  onSubmit: (
+    input: LadderFormInput,
+    options: { imageFile: File | null },
+  ) => void;
   submitting: boolean;
   locked?: boolean;
 }) {
@@ -512,9 +515,18 @@ function LadderForm({
     <>
       <Form onSubmit={handleSubmit(onValid)}>
         {locked ? (
-          <LockedNote data-testid="ladder-locked-note">
-            This ladder has started, so its settings are locked.
-          </LockedNote>
+          <LockedRow>
+            <LockedNote data-testid="ladder-locked-note">
+              This ladder has started, so its settings are locked.
+            </LockedNote>
+            <ViewCourtsButton
+              type="button"
+              data-testid="ladder-view-courts"
+              onClick={() => setIsCourtsModalOpen(true)}
+            >
+              View courts ({selectedCourtCount})
+            </ViewCourtsButton>
+          </LockedRow>
         ) : null}
         <LockableFieldset disabled={locked}>
           <Section>
@@ -1071,68 +1083,81 @@ function LadderForm({
 
       {isCourtsModalOpen ? (
         <Modal
-          title="Select courts"
+          title={locked ? "Courts" : "Select courts"}
           onClose={() => setIsCourtsModalOpen(false)}
           width={1240}
         >
           <CourtsModalBody>
             <CourtsModalColumn>
-              {availableCourtCountries.length >= 2 ? (
-                <CourtCountrySelect
-                  aria-label="Filter courts by country"
-                  value={courtCountryFilter}
-                  onChange={(changeEvent) =>
-                    setCourtCountryFilter(changeEvent.target.value)
-                  }
-                >
-                  <option value="">All countries</option>
-                  {availableCourtCountries.map((country) => (
-                    <option key={country.code} value={country.code}>
-                      {country.name} ({country.code})
-                    </option>
+              {locked ? (
+                <ReadOnlyCourtList data-testid="ladder-courts-readonly">
+                  {selectedCourts.map((court) => (
+                    <ReadOnlyCourt key={court.courtId}>
+                      <span>{court.courtName}</span>
+                      <SelectedSummary>{court.location.city}</SelectedSummary>
+                    </ReadOnlyCourt>
                   ))}
-                </CourtCountrySelect>
-              ) : null}
-
-              {reusableRegions.length > 0 ? (
-                <RegionReuseSelect
-                  aria-label="Reuse courts from a region"
-                  value=""
-                  onChange={(changeEvent) =>
-                    reuseRegionCourts(changeEvent.target.value)
-                  }
-                >
-                  <option value="">Reuse courts from a region…</option>
-                  {reusableRegions.map((group) => (
-                    <option key={group.region} value={group.region}>
-                      {group.region} ({group.courtIds.length})
-                    </option>
-                  ))}
-                </RegionReuseSelect>
-              ) : null}
-
-              {verifiedCourts.length === 0 ? (
-                <EmptyCourtsState>
-                  <span>No verified courts yet.</span>
-                  <Link to="/admin/courts">Manage courts</Link>
-                </EmptyCourtsState>
+                </ReadOnlyCourtList>
               ) : (
-                <MultiSelect
-                  options={verifiedCourtOptions}
-                  selectedIds={courtIds}
-                  onToggle={toggleCourt}
-                  onRemove={removeCourt}
-                  onBulkToggle={bulkToggleCourts}
-                  searchPlaceholder="Search courts…"
-                  listMaxHeight={520}
-                />
+                <>
+                  {availableCourtCountries.length >= 2 ? (
+                    <CourtCountrySelect
+                      aria-label="Filter courts by country"
+                      value={courtCountryFilter}
+                      onChange={(changeEvent) =>
+                        setCourtCountryFilter(changeEvent.target.value)
+                      }
+                    >
+                      <option value="">All countries</option>
+                      {availableCourtCountries.map((country) => (
+                        <option key={country.code} value={country.code}>
+                          {country.name} ({country.code})
+                        </option>
+                      ))}
+                    </CourtCountrySelect>
+                  ) : null}
+
+                  {reusableRegions.length > 0 ? (
+                    <RegionReuseSelect
+                      aria-label="Reuse courts from a region"
+                      value=""
+                      onChange={(changeEvent) =>
+                        reuseRegionCourts(changeEvent.target.value)
+                      }
+                    >
+                      <option value="">Reuse courts from a region…</option>
+                      {reusableRegions.map((group) => (
+                        <option key={group.region} value={group.region}>
+                          {group.region} ({group.courtIds.length})
+                        </option>
+                      ))}
+                    </RegionReuseSelect>
+                  ) : null}
+
+                  {verifiedCourts.length === 0 ? (
+                    <EmptyCourtsState>
+                      <span>No verified courts yet.</span>
+                      <Link to="/admin/courts">Manage courts</Link>
+                    </EmptyCourtsState>
+                  ) : (
+                    <MultiSelect
+                      options={verifiedCourtOptions}
+                      selectedIds={courtIds}
+                      onToggle={toggleCourt}
+                      onRemove={removeCourt}
+                      onBulkToggle={bulkToggleCourts}
+                      searchPlaceholder="Search courts…"
+                      listMaxHeight={520}
+                    />
+                  )}
+                  <AddCourtInline
+                    type="button"
+                    onClick={() => setIsCourtModalOpen(true)}
+                  >
+                    + Add a new court
+                  </AddCourtInline>
+                </>
               )}
-              <AddCourtInline
-                type="button"
-                onClick={() => setIsCourtModalOpen(true)}
-              >
-                + Add a new court
-              </AddCourtInline>
             </CourtsModalColumn>
 
             <CourtsMapColumn>
@@ -1152,7 +1177,7 @@ function LadderForm({
               type="button"
               onClick={() => setIsCourtsModalOpen(false)}
             >
-              Done
+              {locked ? "Close" : "Done"}
             </PrimaryButton>
           </CourtsModalActions>
         </Modal>
@@ -1188,7 +1213,47 @@ const LockableFieldset = styled.fieldset({
   "&:disabled": { opacity: 0.7 },
 });
 
+const LockedRow = styled.div({
+  display: "flex",
+  alignItems: "center",
+  gap: "12px",
+  flexWrap: "wrap",
+});
+
+const ViewCourtsButton = styled.button({
+  padding: "10px 14px",
+  borderRadius: "10px",
+  border: "1px solid rgba(255, 255, 255, 0.14)",
+  backgroundColor: "#07111f",
+  color: "#FFFFFF",
+  fontSize: "0.85rem",
+  cursor: "pointer",
+});
+
+const ReadOnlyCourtList = styled.ul({
+  listStyle: "none",
+  margin: 0,
+  padding: 0,
+  maxHeight: "560px",
+  overflowY: "auto",
+  display: "flex",
+  flexDirection: "column",
+  gap: "6px",
+});
+
+const ReadOnlyCourt = styled.li({
+  display: "flex",
+  flexDirection: "column",
+  gap: "2px",
+  padding: "8px 10px",
+  borderRadius: "8px",
+  backgroundColor: "rgba(255, 255, 255, 0.04)",
+  color: "#FFFFFF",
+  fontSize: "0.9rem",
+});
+
 const LockedNote = styled.div({
+  flex: 1,
   padding: "12px 14px",
   borderRadius: "10px",
   backgroundColor: "rgba(245, 196, 81, 0.1)",
