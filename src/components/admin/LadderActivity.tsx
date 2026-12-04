@@ -4,7 +4,12 @@ import styled from "styled-components";
 import { format } from "date-fns";
 
 import { Ladder, LADDER_TYPE } from "courtchamps-shared/types";
-import { LADDER_STATUS_LABELS } from "courtchamps-shared/helpers";
+import {
+  LADDER_STATUS_LABELS,
+  getLadderEntrantsToStart,
+  isFillUpLadder,
+  isLadderSeasonStarted,
+} from "courtchamps-shared/helpers";
 import { fetchLadderActivity } from "../../services/ladders";
 import {
   LadderActivity as LadderActivityData,
@@ -43,6 +48,10 @@ const buildGroups = (
         {
           label: entrantLabel,
           value: `${activity.entrants} / ${activity.maxEntrants}`,
+          hint:
+            isFillUpLadder(ladder) && !isLadderSeasonStarted(ladder)
+              ? `Starts when ${getLadderEntrantsToStart(ladder)} join`
+              : undefined,
         },
         {
           label: "Playoff spots",
@@ -188,7 +197,9 @@ function LadderActivity({ ladder }: { ladder: Ladder }) {
           <PayoutsButton
             type="button"
             data-testid="ladder-prize-payouts-link"
-            onClick={() => navigate(`/admin/ladders/${ladder.ladderId}/payouts`)}
+            onClick={() =>
+              navigate(`/admin/ladders/${ladder.ladderId}/payouts`)
+            }
           >
             View prize payouts and reviews
           </PayoutsButton>
