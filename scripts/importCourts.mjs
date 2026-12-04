@@ -24,7 +24,7 @@
  *                                  (default "google-places-import")
  */
 
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 
@@ -42,25 +42,53 @@ const FIELD_MASK = [
   "places.location",
   "places.addressComponents",
   "places.types",
+  "nextPageToken",
 ].join(",");
 
 const apiKey = process.env.GOOGLE_MAPS_API_KEY;
 const actorUid = process.env.IMPORT_ACTOR_UID ?? "google-places-import";
 const isDryRun = process.argv.includes("--dry-run");
 
-if (!apiKey) {
+const argValue = (flag) => {
+  const index = process.argv.indexOf(flag);
+  return index === -1 ? undefined : process.argv[index + 1];
+};
+
+const deleteBatchName = argValue("--delete-batch");
+
+if (!apiKey && !deleteBatchName) {
   console.error("Missing GOOGLE_MAPS_API_KEY.");
   process.exit(1);
 }
 
-const config = JSON.parse(
-  readFileSync(resolve(scriptDir, "courts-import.json"), "utf8"),
-);
+const configArg = argValue("--config");
+const configPath = configArg
+  ? resolve(process.cwd(), configArg)
+  : resolve(scriptDir, "courts-import.json");
+const config = deleteBatchName
+  ? {}
+  : JSON.parse(readFileSync(configPath, "utf8"));
 const searches = Array.isArray(config.searches) ? config.searches : [];
 const dedupeRadiusMeters =
   typeof config.dedupeRadiusMeters === "number"
     ? config.dedupeRadiusMeters
     : 200;
+const languageCode = config.languageCode ?? "en";
+const regionCode = config.regionCode;
+const countryCode = config.countryCode
+  ? String(config.countryCode).toUpperCase()
+  : undefined;
+const importBatch =
+  typeof config.importBatch === "string" ? config.importBatch : undefined;
+const excludedPlaceIds = new Set(
+  Array.isArray(config.excludePlaceIds) ? config.excludePlaceIds : [],
+);
+const nameOverrides =
+  config.nameOverrides && typeof config.nameOverrides === "object"
+    ? config.nameOverrides
+    : {};
+const outPath = argValue("--out");
+const fromPath = argValue("--from");
 
 // Names containing any of these (case-insensitive) are skipped: shops,
 // stringing/retail services, street names and non-badminton venues. Override
@@ -86,7 +114,13 @@ const excludeKeywords = (
   Array.isArray(config.excludeNameKeywords)
     ? config.excludeNameKeywords
     : DEFAULT_EXCLUDE_KEYWORDS
-).map((keyword) => String(keyword).toLowerCase());
+)
+  .concat(
+    Array.isArray(config.extraExcludeNameKeywords)
+      ? config.extraExcludeNameKeywords
+      : [],
+  )
+  .map((keyword) => String(keyword).toLowerCase());
 
 const isExcludedName = (courtName) => {
   const normalized = courtName.toLowerCase();
@@ -125,7 +159,7 @@ const hasExcludedType = (types) =>
     excludeTypes.has(String(placeType).toLowerCase()),
   );
 
-if (searches.length === 0) {
+if (searches.length === 0 && !deleteBatchName) {
   console.error("No searches configured in scripts/courts-import.json.");
   process.exit(1);
 }
@@ -192,13 +226,30 @@ const distanceMeters = (first, second) => {
   return 2 * earthRadius * Math.asin(Math.sqrt(a));
 };
 
-const searchPlaces = async ({ textQuery, includedType, maxPages }) => {
+const toRectangle = (area) =>
+  area
+    ? {
+        rectangle: {
+          low: { latitude: area.south, longitude: area.west },
+          high: { latitude: area.north, longitude: area.east },
+        },
+      }
+    : undefined;
+
+const searchPlaces = async ({ textQuery, includedType, maxPages, area }) => {
   const collected = [];
   let pageToken;
   const pageLimit = typeof maxPages === "number" ? maxPages : 3;
+  const locationRestriction = toRectangle(area ?? config.area);
 
   for (let page = 0; page < pageLimit; page += 1) {
-    const body = { textQuery, pageSize: 20 };
+    const body = { textQuery, pageSize: 20, languageCode };
+    if (regionCode) {
+      body.regionCode = regionCode;
+    }
+    if (locationRestriction) {
+      body.locationRestriction = locationRestriction;
+    }
     if (includedType) {
       body.includedType = includedType;
     }
@@ -263,7 +314,28 @@ const run = async () => {
   const seenPlaceIds = new Set();
   const toCreate = [];
 
-  for (const search of searches) {
+  if (fromPath) {
+    const reviewed = JSON.parse(
+      readFileSync(resolve(process.cwd(), fromPath), "utf8"),
+    );
+    console.log(`Using ${reviewed.length} reviewed courts from ${fromPath}.`);
+    reviewed.forEach((court) => {
+      if (
+        existingPlaceIds.has(court.placeId) ||
+        excludedPlaceIds.has(court.placeId) ||
+        seenPlaceIds.has(court.placeId)
+      ) {
+        return;
+      }
+      seenPlaceIds.add(court.placeId);
+      toCreate.push({
+        ...court,
+        courtName: nameOverrides[court.placeId] ?? court.courtName,
+      });
+    });
+  }
+
+  for (const search of fromPath ? [] : searches) {
     console.log(`Searching: ${search.textQuery}`);
     const places = await searchPlaces(search);
     console.log(`  ${places.length} results`);
@@ -271,7 +343,7 @@ const run = async () => {
     for (const place of places) {
       const placeId = place.id;
       const location = toCourtLocation(place);
-      const courtName = place.displayName?.text ?? "";
+      const courtName = nameOverrides[placeId] ?? place.displayName?.text ?? "";
 
       if (
         !placeId ||
@@ -282,6 +354,12 @@ const run = async () => {
         continue;
       }
       if (isExcludedName(courtName) || hasExcludedType(place.types)) {
+        continue;
+      }
+      if (excludedPlaceIds.has(placeId)) {
+        continue;
+      }
+      if (countryCode && location.countryCode.toUpperCase() !== countryCode) {
         continue;
       }
       if (seenPlaceIds.has(placeId) || existingPlaceIds.has(placeId)) {
@@ -305,9 +383,17 @@ const run = async () => {
   console.log(`\n${toCreate.length} new courts to import.`);
   toCreate.forEach((court) =>
     console.log(
-      `  • ${court.courtName} — ${court.location.city}  [${court.types.join(", ")}]`,
+      `  • ${court.courtName} — ${court.location.city}  [${court.types.join(", ")}]  ${court.placeId}`,
     ),
   );
+
+  if (outPath) {
+    writeFileSync(
+      resolve(process.cwd(), outPath),
+      `${JSON.stringify(toCreate, null, 2)}\n`,
+    );
+    console.log(`\nWrote ${toCreate.length} courts to ${outPath}.`);
+  }
 
   if (isDryRun) {
     console.log("\nDry run — nothing written.");
@@ -332,6 +418,7 @@ const run = async () => {
       verifiedAt: FieldValue.serverTimestamp(),
       createdAt: FieldValue.serverTimestamp(),
       googlePlaceId: court.placeId,
+      ...(importBatch ? { importBatch } : {}),
     });
     pending += 1;
     if (pending === 400) {
@@ -347,7 +434,70 @@ const run = async () => {
   console.log(`\nImported ${toCreate.length} courts.`);
 };
 
-run().catch((error) => {
+const collectReferencedCourtIds = async (db) => {
+  const referenced = new Set();
+  const ladders = await db.collection("ladders").select("courtIds").get();
+  ladders.forEach((ladderDoc) => {
+    (ladderDoc.get("courtIds") ?? []).forEach((courtId) =>
+      referenced.add(courtId),
+    );
+  });
+  for (const collectionName of ["leagues", "tournaments"]) {
+    const competitions = await db
+      .collection(collectionName)
+      .select("location.courtId")
+      .get();
+    competitions.forEach((competitionDoc) => {
+      const courtId = competitionDoc.get("location.courtId");
+      if (typeof courtId === "string") {
+        referenced.add(courtId);
+      }
+    });
+  }
+  return referenced;
+};
+
+const deleteBatch = async () => {
+  initializeApp({ credential: applicationDefault(), projectId: PROJECT_ID });
+  const db = getFirestore();
+
+  const snapshot = await db
+    .collection(COURTS_COLLECTION)
+    .where("importBatch", "==", deleteBatchName)
+    .get();
+  const referenced = await collectReferencedCourtIds(db);
+  const inUse = snapshot.docs.filter((courtDoc) => referenced.has(courtDoc.id));
+  const toDelete = snapshot.docs.filter(
+    (courtDoc) => !referenced.has(courtDoc.id),
+  );
+
+  console.log(
+    `${snapshot.size} courts in batch "${deleteBatchName}": ${toDelete.length} to delete, ${inUse.length} kept because a ladder or competition uses them.`,
+  );
+  inUse.forEach((courtDoc) =>
+    console.log(
+      `  kept (in use) • ${courtDoc.get("courtName")}  ${courtDoc.id}`,
+    ),
+  );
+  toDelete.forEach((courtDoc) =>
+    console.log(`  delete • ${courtDoc.get("courtName")}  ${courtDoc.id}`),
+  );
+
+  if (isDryRun) {
+    console.log("\nDry run — nothing deleted.");
+    return;
+  }
+  for (let start = 0; start < toDelete.length; start += 400) {
+    const batch = db.batch();
+    toDelete
+      .slice(start, start + 400)
+      .forEach((courtDoc) => batch.delete(courtDoc.ref));
+    await batch.commit();
+  }
+  console.log(`\nDeleted ${toDelete.length} courts.`);
+};
+
+(deleteBatchName ? deleteBatch() : run()).catch((error) => {
   console.error(error);
   process.exit(1);
 });
