@@ -1,10 +1,5 @@
 import React, { useCallback, useEffect, useState } from "react";
-import {
-  Link,
-  useNavigate,
-  useParams,
-  useSearchParams,
-} from "react-router-dom";
+import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import styled from "styled-components";
 
 import AdminLayout from "../../components/admin/AdminLayout";
@@ -182,11 +177,6 @@ function LadderEdit() {
         </LoadingContainer>
       ) : loadError ? (
         <LoadError>{loadError}</LoadError>
-      ) : !isEditMode && !preRegistration ? (
-        <LoadError>
-          Ladders are created from a pre-registration.{" "}
-          <Link to="/admin/pre-registrations">Go to pre-registrations</Link>
-        </LoadError>
       ) : (
         <>
           {submitError ? <SubmitError>{submitError}</SubmitError> : null}
@@ -196,6 +186,7 @@ function LadderEdit() {
           <LadderForm
             initialLadder={initialLadder}
             prefill={preRegistration}
+            freeOnly={!isEditMode && !preRegistration}
             onSubmit={handleSubmit}
             submitting={submitting}
             locked={!!initialLadder && isLadderLocked(initialLadder)}

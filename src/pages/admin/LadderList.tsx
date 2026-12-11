@@ -10,7 +10,10 @@ import AdminTable, {
 import StatusPill, {
   StatusTone,
 } from "../../components/admin/StatusPill";
-import { PrimaryButton } from "../../components/admin/formControls";
+import {
+  PrimaryButton,
+  SecondaryButton,
+} from "../../components/admin/formControls";
 import { fetchLadders } from "../../services/ladders";
 import { Ladder, LADDER_STATUS, LadderStatus } from "courtchamps-shared/types";
 import {
@@ -83,6 +86,10 @@ function LadderList() {
     navigate("/admin/pre-registrations");
   }, [navigate]);
 
+  const goToNewFreeLadder = useCallback(() => {
+    navigate("/admin/ladders/new");
+  }, [navigate]);
+
   const columns = useMemo<AdminTableColumn<Ladder>[]>(
     () => [
       {
@@ -133,12 +140,17 @@ function LadderList() {
     <AdminLayout title="Ladders">
       <HeaderRow>
         <Subtitle>
-          Manage competitive ladders. New ladders are created from a
-          pre-registration.
+          Manage competitive ladders. Free ladders can be created here; paid
+          ladders are created from a pre-registration.
         </Subtitle>
-        <PrimaryButton type="button" onClick={goToPreRegistrations}>
-          Pre-registrations
-        </PrimaryButton>
+        <HeaderActions>
+          <SecondaryButton type="button" onClick={goToPreRegistrations}>
+            Pre-registrations
+          </SecondaryButton>
+          <PrimaryButton type="button" onClick={goToNewFreeLadder}>
+            New free ladder
+          </PrimaryButton>
+        </HeaderActions>
       </HeaderRow>
 
       {loadError ? <LoadError>{loadError}</LoadError> : null}
@@ -157,10 +169,10 @@ function LadderList() {
             <>
               <EmptyTitle>No ladders yet</EmptyTitle>
               <EmptyText>
-                Create a ladder from one of your pre-registrations.
+                Create a free ladder, or a paid one from a pre-registration.
               </EmptyText>
-              <PrimaryButton type="button" onClick={goToPreRegistrations}>
-                Pre-registrations
+              <PrimaryButton type="button" onClick={goToNewFreeLadder}>
+                New free ladder
               </PrimaryButton>
             </>
           }
@@ -179,6 +191,11 @@ const HeaderRow = styled.div({
   gap: "16px",
   flexWrap: "wrap",
   marginBottom: "20px",
+});
+
+const HeaderActions = styled.div({
+  display: "flex",
+  gap: "10px",
 });
 
 const Subtitle = styled.span({
