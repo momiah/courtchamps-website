@@ -517,18 +517,9 @@ function LadderForm({
     <>
       <Form onSubmit={handleSubmit(onValid)}>
         {locked ? (
-          <LockedRow>
-            <LockedNote data-testid="ladder-locked-note">
-              This ladder has started, so its settings are locked.
-            </LockedNote>
-            <ViewCourtsButton
-              type="button"
-              data-testid="ladder-view-courts"
-              onClick={() => setIsCourtsModalOpen(true)}
-            >
-              View courts ({selectedCourtCount})
-            </ViewCourtsButton>
-          </LockedRow>
+          <LockedNote data-testid="ladder-locked-note">
+            This ladder has started, so its settings are locked.
+          </LockedNote>
         ) : null}
         <LockableFieldset disabled={locked}>
           <Section>
@@ -762,13 +753,35 @@ function LadderForm({
                     label="Courts"
                     error={errors.courtIds?.message ?? null}
                   >
-                    <CourtsSelectButton
-                      type="button"
-                      onClick={() => setIsCourtsModalOpen(true)}
-                    >
-                      <span>Select courts</span>
-                      <CourtsSelectChevron aria-hidden>›</CourtsSelectChevron>
-                    </CourtsSelectButton>
+                    {locked ? (
+                      // A div, because the locked fieldset disables buttons.
+                      <ViewCourtsControl
+                        role="button"
+                        tabIndex={0}
+                        data-testid="ladder-view-courts"
+                        onClick={() => setIsCourtsModalOpen(true)}
+                        onKeyDown={(keyEvent) => {
+                          if (
+                            keyEvent.key === "Enter" ||
+                            keyEvent.key === " "
+                          ) {
+                            keyEvent.preventDefault();
+                            setIsCourtsModalOpen(true);
+                          }
+                        }}
+                      >
+                        <span>View courts</span>
+                        <CourtsSelectChevron aria-hidden>›</CourtsSelectChevron>
+                      </ViewCourtsControl>
+                    ) : (
+                      <CourtsSelectButton
+                        type="button"
+                        onClick={() => setIsCourtsModalOpen(true)}
+                      >
+                        <span>Select courts</span>
+                        <CourtsSelectChevron aria-hidden>›</CourtsSelectChevron>
+                      </CourtsSelectButton>
+                    )}
                     <SelectedSummary>
                       {field.value.length === 0
                         ? "No courts selected"
@@ -1223,23 +1236,6 @@ const LockableFieldset = styled.fieldset({
   "&:disabled": { opacity: 0.7 },
 });
 
-const LockedRow = styled.div({
-  display: "flex",
-  alignItems: "center",
-  gap: "12px",
-  flexWrap: "wrap",
-});
-
-const ViewCourtsButton = styled.button({
-  padding: "10px 14px",
-  borderRadius: "10px",
-  border: "1px solid rgba(255, 255, 255, 0.14)",
-  backgroundColor: "#07111f",
-  color: "#FFFFFF",
-  fontSize: "0.85rem",
-  cursor: "pointer",
-});
-
 const ReadOnlyCourtList = styled.ul({
   listStyle: "none",
   margin: 0,
@@ -1263,7 +1259,6 @@ const ReadOnlyCourt = styled.li({
 });
 
 const LockedNote = styled.div({
-  flex: 1,
   padding: "12px 14px",
   borderRadius: "10px",
   backgroundColor: "rgba(245, 196, 81, 0.1)",
@@ -1430,7 +1425,7 @@ const AddCourtInline = styled.button({
   },
 });
 
-const CourtsSelectButton = styled.button({
+const courtsControlStyle = {
   display: "flex",
   alignItems: "center",
   justifyContent: "space-between",
@@ -1447,7 +1442,11 @@ const CourtsSelectButton = styled.button({
   ":hover": {
     borderColor: "#0099f0",
   },
-});
+} as const;
+
+const CourtsSelectButton = styled.button(courtsControlStyle);
+
+const ViewCourtsControl = styled.div(courtsControlStyle);
 
 const CourtsSelectChevron = styled.span({
   color: "#8fa3b8",
