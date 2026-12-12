@@ -143,6 +143,7 @@ function LadderForm({
   onSubmit,
   submitting,
   locked = false,
+  freeOnly = false,
 }: {
   initialLadder?: Ladder | null;
   prefill?: LadderPreRegistrationDetails | null;
@@ -152,6 +153,7 @@ function LadderForm({
   ) => void;
   submitting: boolean;
   locked?: boolean;
+  freeOnly?: boolean;
 }) {
   const {
     control,
@@ -876,7 +878,11 @@ function LadderForm({
               <FormField
                 label="Entry fee"
                 htmlFor="ladder-entry-fee"
-                hint="0 means a free ladder"
+                hint={
+                  freeOnly
+                    ? "Free. Paid ladders are created from a pre-registration."
+                    : "0 means a free ladder"
+                }
                 error={errors.entryFee?.message ?? null}
               >
                 <Controller
@@ -885,6 +891,9 @@ function LadderForm({
                   rules={{
                     validate: (value) => {
                       const parsed = Number(value);
+                      if (freeOnly && parsed !== 0) {
+                        return "Paid ladders are created from a pre-registration.";
+                      }
                       if (
                         value.trim().length === 0 ||
                         Number.isNaN(parsed) ||
@@ -900,6 +909,7 @@ function LadderForm({
                       id="ladder-entry-fee"
                       type="number"
                       min={0}
+                      disabled={freeOnly}
                       {...field}
                     />
                   )}
