@@ -31,7 +31,10 @@ describe("isLadderLocked", () => {
 
   it("locks once registration has opened", () => {
     expect(
-      isLadderLocked({ ...upcoming, registrationOpensAt: daysFromNow(-1) }, now),
+      isLadderLocked(
+        { ...upcoming, registrationOpensAt: daysFromNow(-1) },
+        now,
+      ),
     ).toBe(true);
   });
 
@@ -53,11 +56,7 @@ const game = (approvalStatus: string, withResult = true) => ({
   result: withResult ? { winner: {}, loser: {} } : null,
 });
 
-const match = (
-  matchStatus: string,
-  games: unknown[] = [],
-  walkover = false,
-) =>
+const match = (matchStatus: string, games: unknown[] = [], walkover = false) =>
   ({ matchStatus, games, walkover }) as unknown as Pick<
     LadderMatch,
     "matchStatus" | "games" | "walkover"
@@ -72,7 +71,10 @@ describe("summarizeLadderMatches", () => {
         game("Pending"),
         game("Scheduled", false),
       ]),
-      match(LADDER_MATCH_STATUS.COMPLETED, [game("approved"), game("approved")]),
+      match(LADDER_MATCH_STATUS.COMPLETED, [
+        game("approved"),
+        game("approved"),
+      ]),
       match(LADDER_MATCH_STATUS.COMPLETED, [], true),
       match(LADDER_MATCH_STATUS.CANCELLED),
       match(LADDER_MATCH_STATUS.EXPIRED, [game("Pending", false)]),
@@ -93,6 +95,7 @@ describe("summarizeLadderMatches", () => {
 
 describe("buildLadderActivity", () => {
   const ladder = {
+    status: LADDER_STATUS.REGISTRATION_OPEN,
     participantCount: 300,
     maxPlayers: 512,
     entryFee: 10,
@@ -149,23 +152,28 @@ describe("buildLadderPhaseDates", () => {
   it("lists every phase date in order with days from today", () => {
     const registrationOpensAt = daysFromNow(-3);
     const phaseDates = buildLadderPhaseDates(
-      { registrationOpensAt, ...deriveLadderDates(registrationOpensAt) },
+      {
+        status: LADDER_STATUS.REGISTRATION_OPEN,
+        entryFee: 10,
+        registrationOpensAt,
+        ...deriveLadderDates(registrationOpensAt),
+      },
       now,
     );
 
-    expect(
-      phaseDates.map(({ label, daysAway }) => [label, daysAway]),
-    ).toEqual([
+    expect(phaseDates.map(({ label, daysAway }) => [label, daysAway])).toEqual([
       ["Registration opens", -3],
-      ["Season starts", 27],
-      ["Registration closes", 57],
-      ["Playoffs start", 87],
+      ["Season starts", 11],
+      ["Registration closes", 71],
+      ["Playoffs start", 101],
     ]);
   });
 
   it("treats a missing date as not set", () => {
     const [registrationOpens] = buildLadderPhaseDates(
       {
+        status: LADDER_STATUS.REGISTRATION_OPEN,
+        entryFee: 10,
         registrationOpensAt: new Date(0),
         seasonStartsAt: now,
         registrationClosesAt: now,
@@ -179,6 +187,57 @@ describe("buildLadderPhaseDates", () => {
       date: null,
       daysAway: null,
     });
+  });
+});
+
+describe("fill-up ladders", () => {
+  const fillUp = {
+    status: LADDER_STATUS.REGISTRATION_OPEN,
+    entryFee: 0,
+    startAtEntrants: 512,
+    registrationOpensAt: daysFromNow(-1),
+    ...deriveLadderDates(daysFromNow(-1)),
+  };
+
+  it("shows the season dates as pending until enough have joined", () => {
+    expect(
+      buildLadderPhaseDates(fillUp, now).map(({ label, date, pending }) => [
+        label,
+        date === null,
+        pending,
+      ]),
+    ).toEqual([
+      ["Registration opens", false, undefined],
+      ["Season starts", true, "When 512 join"],
+      ["Registration closes", true, "60 days after the season starts"],
+      ["Playoffs start", true, "90 days after the season starts"],
+    ]);
+  });
+
+  it("shows real dates once the season has started", () => {
+    const phaseDates = buildLadderPhaseDates(
+      { ...fillUp, seasonStartedAt: now },
+      now,
+    );
+
+    expect(phaseDates.every((phaseDate) => phaseDate.date !== null)).toBe(true);
+    expect(phaseDates.some((phaseDate) => phaseDate.pending)).toBe(false);
+  });
+
+  it("flags the activity as awaiting fill-up only before the start", () => {
+    const activityFor = (ladder: typeof fillUp & { seasonStartedAt?: Date }) =>
+      buildLadderActivity({
+        ladder: { ...ladder, participantCount: 3, maxPlayers: 2048 },
+        matches: [],
+        disputes: [],
+        reports: [],
+        now,
+      });
+
+    expect(activityFor(fillUp).awaitingFillUp).toBe(true);
+    expect(
+      activityFor({ ...fillUp, seasonStartedAt: now }).awaitingFillUp,
+    ).toBe(false);
   });
 });
 

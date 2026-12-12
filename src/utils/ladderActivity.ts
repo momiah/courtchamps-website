@@ -12,9 +12,14 @@ import type {
 } from "courtchamps-shared/types";
 import { notificationTypes } from "courtchamps-shared/schema";
 import {
+  LADDER_PLAYOFF_START_DAYS,
+  LADDER_REGISTRATION_CLOSE_DAYS,
   PLATFORM_FEE,
   calculateLadderPrizePool,
+  getLadderEntrantsToStart,
   getLadderPlayoffStructureForRegistrations,
+  isFillUpLadder,
+  isLadderSeasonStarted,
 } from "courtchamps-shared/helpers";
 
 const APPROVED_GAME = notificationTypes.RESPONSE.APPROVED_GAME;
@@ -97,6 +102,7 @@ export interface LadderActivity {
   platformFees: number;
   prizePool: number;
   daysToPlayoffs: number | null;
+  awaitingFillUp: boolean;
 }
 
 export const buildLadderActivity = ({
@@ -108,7 +114,13 @@ export const buildLadderActivity = ({
 }: {
   ladder: Pick<
     Ladder,
-    "participantCount" | "maxPlayers" | "entryFee" | "playoffStartsAt"
+    | "participantCount"
+    | "maxPlayers"
+    | "entryFee"
+    | "playoffStartsAt"
+    | "status"
+    | "startAtEntrants"
+    | "seasonStartedAt"
   >;
   matches: Pick<LadderMatch, "matchStatus" | "games" | "walkover">[];
   disputes: Pick<Dispute, "stage">[];
@@ -143,23 +155,47 @@ export const buildLadderActivity = ({
       participantCount: ladder.participantCount,
     }).cash,
     daysToPlayoffs: msToPlayoffs > 0 ? Math.ceil(msToPlayoffs / DAY_MS) : null,
+    awaitingFillUp: isAwaitingFillUp(ladder),
   };
 };
+
+type PhaseDateField =
+  | "registrationOpensAt"
+  | "seasonStartsAt"
+  | "registrationClosesAt"
+  | "playoffStartsAt";
 
 export interface LadderPhaseDate {
   label: string;
   date: Date | null;
   daysAway: number | null;
+  pending?: string;
 }
 
-const LADDER_PHASE_DATE_FIELDS: {
-  label: string;
-  field:
-    | "registrationOpensAt"
-    | "seasonStartsAt"
-    | "registrationClosesAt"
-    | "playoffStartsAt";
-}[] = [
+type PhaseDateLadder = Pick<
+  Ladder,
+  "status" | "entryFee" | "startAtEntrants" | "seasonStartedAt" | PhaseDateField
+>;
+
+export const isAwaitingFillUp = (
+  ladder: Pick<
+    Ladder,
+    "status" | "entryFee" | "startAtEntrants" | "seasonStartedAt"
+  >,
+): boolean => isFillUpLadder(ladder) && !isLadderSeasonStarted(ladder);
+
+const afterSeasonStart = (days: number): string =>
+  `${days} days after the season starts`;
+
+const fillUpPendingDates = (
+  ladder: PhaseDateLadder,
+): Partial<Record<PhaseDateField, string>> => ({
+  seasonStartsAt: `When ${getLadderEntrantsToStart(ladder)} join`,
+  registrationClosesAt: afterSeasonStart(LADDER_REGISTRATION_CLOSE_DAYS),
+  playoffStartsAt: afterSeasonStart(LADDER_PLAYOFF_START_DAYS),
+});
+
+const LADDER_PHASE_DATE_FIELDS: { label: string; field: PhaseDateField }[] = [
   { label: "Registration opens", field: "registrationOpensAt" },
   { label: "Season starts", field: "seasonStartsAt" },
   { label: "Registration closes", field: "registrationClosesAt" },
@@ -170,10 +206,15 @@ const startOfDayMs = (date: Date): number =>
   new Date(date.getFullYear(), date.getMonth(), date.getDate()).getTime();
 
 export const buildLadderPhaseDates = (
-  ladder: Pick<Ladder, (typeof LADDER_PHASE_DATE_FIELDS)[number]["field"]>,
+  ladder: PhaseDateLadder,
   now: Date = new Date(),
-): LadderPhaseDate[] =>
-  LADDER_PHASE_DATE_FIELDS.map(({ label, field }) => {
+): LadderPhaseDate[] => {
+  const pendingDates = isAwaitingFillUp(ladder)
+    ? fillUpPendingDates(ladder)
+    : {};
+  return LADDER_PHASE_DATE_FIELDS.map(({ label, field }) => {
+    const pending = pendingDates[field];
+    if (pending) return { label, date: null, daysAway: null, pending };
     const value = ladder[field];
     const date = value && value.getTime() > 0 ? value : null;
     return {
@@ -184,6 +225,7 @@ export const buildLadderPhaseDates = (
         : null,
     };
   });
+};
 
 export const describeDaysAway = (
   daysAway: number | null,

@@ -5,6 +5,7 @@ import { format } from "date-fns";
 
 import { Ladder, LADDER_TYPE } from "courtchamps-shared/types";
 import {
+  LADDER_PLAYOFF_START_DAYS,
   LADDER_STATUS_LABELS,
   getLadderEntrantsToStart,
   isFillUpLadder,
@@ -62,13 +63,19 @@ const buildGroups = (
               : undefined,
           tone: activity.playoffSpots === 0 ? "warning" : undefined,
         },
-        {
-          label: "Days to playoffs",
-          value:
-            activity.daysToPlayoffs === null
-              ? "Started"
-              : String(activity.daysToPlayoffs),
-        },
+        activity.awaitingFillUp
+          ? {
+              label: "Days to playoffs",
+              value: "Not started",
+              hint: `${LADDER_PLAYOFF_START_DAYS} days after the season starts`,
+            }
+          : {
+              label: "Days to playoffs",
+              value:
+                activity.daysToPlayoffs === null
+                  ? "Started"
+                  : String(activity.daysToPlayoffs),
+            },
       ],
     },
     {
@@ -77,7 +84,7 @@ const buildGroups = (
         label: phaseDate.label,
         value: phaseDate.date
           ? format(phaseDate.date, "EEE d MMM yyyy")
-          : "Not set",
+          : (phaseDate.pending ?? "Not set"),
         hint: describeDaysAway(phaseDate.daysAway),
       })),
     },
