@@ -31,6 +31,7 @@ import Feedback from "./pages/admin/Feedback";
 import GameDisputes from "./pages/admin/GameDisputes";
 import GameDisputeDetail from "./pages/admin/GameDisputeDetail";
 import Reports from "./pages/admin/Reports";
+import Notifications from "./pages/admin/Notifications";
 
 export default function App() {
   return (
@@ -179,6 +180,14 @@ function AppShell() {
           element={
             <RequireRole>
               <Reports />
+            </RequireRole>
+          }
+        />
+        <Route
+          path="/admin/notifications"
+          element={
+            <RequireRole>
+              <Notifications />
             </RequireRole>
           }
         />

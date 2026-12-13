@@ -3,6 +3,7 @@ import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import styled from "styled-components";
 import {
   FaBars,
+  FaBell,
   FaCheckCircle,
   FaClipboardList,
   FaCommentDots,
@@ -39,6 +40,7 @@ const NAV_ITEMS: AdminNavItem[] = [
   { label: "Feedback", to: "/admin/feedback", icon: FaCommentDots },
   { label: "Game Disputes", to: "/admin/disputes", icon: FaFlag },
   { label: "Reports", to: "/admin/reports", icon: FaUserClock },
+  { label: "Notifications", to: "/admin/notifications", icon: FaBell },
 ];
 
 function AdminLayout({
