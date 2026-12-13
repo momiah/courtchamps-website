@@ -17,11 +17,11 @@ import type {
 } from "courtchamps-shared";
 import { notificationSchema } from "courtchamps-shared/schema";
 import type { Notification } from "courtchamps-shared/types";
+import { getFunctions, httpsCallable } from "firebase/functions";
 
-import { db } from "../firebase/config";
+import firebaseApp, { db } from "../firebase/config";
 
 const USERS_COLLECTION = "users";
-const NOTIFICATIONS_SUBCOLLECTION = "notifications";
 
 export const fetchNotificationOverride = async (
   key: NotificationKey,
@@ -112,7 +112,34 @@ export const buildNotification = async <K extends NotificationKey>({
   } as Notification;
 };
 
-export const notificationRef = (recipientId: string) =>
-  doc(
-    collection(db, USERS_COLLECTION, recipientId, NOTIFICATIONS_SUBCOLLECTION),
-  );
+export const fetchTestRecipient = async (
+  uid: string,
+): Promise<{ username: string | null; devices: number }> => {
+  const snap = await getDoc(doc(db, USERS_COLLECTION, uid));
+  const user = snap.exists() ? snap.data() : undefined;
+  return {
+    username: user?.username ?? null,
+    devices: (user?.pushTokens ?? []).length,
+  };
+};
+
+export interface TestSendResult {
+  recipientId: string;
+  username: string | null;
+  devices: number;
+}
+
+/** Sends the draft wording, with example values, as a push and inbox notification to the signed-in admin. */
+export const sendTestNotification = async ({
+  key,
+  override,
+}: {
+  key: NotificationKey;
+  override: Pick<NotificationTemplateOverride, "title" | "message">;
+}): Promise<TestSendResult> => {
+  const send = httpsCallable<
+    { key: NotificationKey; override: typeof override },
+    TestSendResult
+  >(getFunctions(firebaseApp), "sendTestNotification");
+  return (await send({ key, override })).data;
+};

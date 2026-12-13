@@ -1,6 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import styled from "styled-components";
-import { setDoc } from "firebase/firestore";
 import {
   NOTIFICATION_AREAS,
   NOTIFICATION_KEYS,
@@ -32,11 +31,11 @@ import {
 } from "../../components/admin/formControls";
 import { useAuth } from "../../context/AuthContext";
 import {
-  buildNotification,
   fetchNotificationOverrides,
-  notificationRef,
+  fetchTestRecipient,
   resetNotificationOverride,
   saveNotificationOverride,
+  sendTestNotification,
 } from "../../services/notifications";
 
 type AreaTab = "all" | NotificationArea;
@@ -237,6 +236,21 @@ function EditNotificationModal({
   const [enabled, setEnabled] = useState(override?.enabled !== false);
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
+  const [recipient, setRecipient] = useState<{
+    username: string | null;
+    devices: number;
+  } | null>(null);
+
+  useEffect(() => {
+    if (!currentUser) return;
+    fetchTestRecipient(currentUser.uid)
+      .then(setRecipient)
+      .catch(() => setRecipient(null));
+  }, [currentUser]);
+
+  const recipientLabel = recipient?.username
+    ? `@${recipient.username}`
+    : (currentUser?.email ?? "your account");
 
   const unknownInTitle = findUnknownPlaceholders(key, title);
   const unknownInMessage = findUnknownPlaceholders(key, message);
@@ -306,18 +320,22 @@ function EditNotificationModal({
   const sendTest = async () => {
     if (!currentUser || invalid) return;
     setBusy(true);
+    setNotice(null);
     try {
-      const notification = await buildNotification({
+      const result = await sendTestNotification({
         key,
-        vars: exampleVars(key),
-        recipientId: currentUser.uid,
-        senderId: "system",
-        override: { ...draft, enabled: true },
+        override: {
+          ...(draft.title ? { title: draft.title } : {}),
+          ...(draft.message ? { message: draft.message } : {}),
+        },
       });
-      if (notification) {
-        await setDoc(notificationRef(currentUser.uid), notification);
-      }
-      setNotice("Sent to your inbox in the app.");
+      setNotice(
+        result.devices > 0
+          ? `Sent to ${recipientLabel}: a push to ${result.devices} device${
+              result.devices === 1 ? "" : "s"
+            } and the app's inbox.`
+          : `Sent to ${recipientLabel}'s inbox in the app. That account has no devices registered for push, so no push was sent.`,
+      );
     } catch (error) {
       console.error("Failed to send test notification", error);
       setNotice("Couldn't send the test. Please try again.");
@@ -417,6 +435,17 @@ function EditNotificationModal({
           ) : null}
         </PreviewCard>
 
+        {editable ? (
+          <MetaText data-testid="notification-test-recipient">
+            Tests go to the account you're signed in with: {recipientLabel}
+            {currentUser?.email && recipient?.username
+              ? ` (${currentUser.email})`
+              : ""}
+            {recipient
+              ? `, ${recipient.devices} device${recipient.devices === 1 ? "" : "s"} registered for push.`
+              : "."}
+          </MetaText>
+        ) : null}
         {notice ? <MetaText>{notice}</MetaText> : null}
 
         {editable ? (
