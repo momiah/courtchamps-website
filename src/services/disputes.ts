@@ -11,6 +11,7 @@ import {
 } from "firebase/firestore";
 
 import { db } from "../firebase/config";
+import { buildNotification } from "./notifications";
 import {
   assertLadderStandingsOpen,
   isLadderStandingsLocked,
@@ -38,11 +39,8 @@ import type {
   TeamStats,
   UserProfile,
 } from "courtchamps-shared/types";
-import {
-  COLLECTION_NAMES,
-  notificationTypes,
-  notificationSchema,
-} from "courtchamps-shared/schema";
+import { COLLECTION_NAMES, notificationTypes } from "courtchamps-shared/schema";
+import type { NotificationKey, NotificationVars } from "courtchamps-shared";
 import {
   getDisputePlayerIds,
   getLadderStandingsDeadline,
@@ -130,22 +128,28 @@ export const fetchDisputeById = async (
   return snap.exists() ? (snap.data() as Dispute) : null;
 };
 
-const notifyPlayers = async (
+const notifyPlayers = async <K extends NotificationKey>(
   dispute: Dispute,
-  message: string,
+  key: K,
+  vars: NotificationVars<K>,
 ): Promise<void> => {
   await Promise.all(
-    (dispute.participantIds ?? []).map((recipientId) =>
-      addDoc(collection(db, USERS, recipientId, "notifications"), {
-        ...notificationSchema,
-        createdAt: new Date(),
+    (dispute.participantIds ?? []).map(async (recipientId) => {
+      const notification = await buildNotification({
+        key,
+        vars,
         recipientId,
         senderId: "system",
-        message,
         type: notificationTypes.INFORMATION.LADDER_DISPUTE.TYPE,
         data: { disputeId: dispute.disputeId, ladderId: dispute.ladderId },
-      }),
-    ),
+      });
+      if (notification) {
+        await addDoc(
+          collection(db, USERS, recipientId, "notifications"),
+          notification,
+        );
+      }
+    }),
   );
 };
 
@@ -231,14 +235,16 @@ const resolveDispute = async (
   });
 
   const ladder = dispute.ladderName ?? "the ladder";
-  await notifyPlayers(
-    dispute,
-    resolution === DISPUTE_RESOLUTION.UPHELD
-      ? `Your disputed game in ${ladder} was upheld — the corrected score now stands.`
-      : resolution === DISPUTE_RESOLUTION.VOID
-        ? `Your disputed game in ${ladder} was voided — no evidence was added within ${DISPUTE_EVIDENCE_WINDOW_HOURS} hours, so the original score stands.`
-        : `Your disputed game in ${ladder} was reviewed — the original score stands.`,
-  );
+  if (resolution === DISPUTE_RESOLUTION.UPHELD) {
+    await notifyPlayers(dispute, "ladderDispute.upheld", { ladder });
+  } else if (resolution === DISPUTE_RESOLUTION.VOID) {
+    await notifyPlayers(dispute, "ladderDispute.voided", {
+      ladder,
+      hours: DISPUTE_EVIDENCE_WINDOW_HOURS,
+    });
+  } else {
+    await notifyPlayers(dispute, "ladderDispute.rejected", { ladder });
+  }
 };
 
 export const approveDispute = (
@@ -305,10 +311,10 @@ export const requestMoreEvidence = async (
       }),
     ],
   });
-  await notifyPlayers(
-    dispute,
-    `An admin requested more evidence for your disputed game in ${dispute.ladderName ?? "the ladder"}. You have ${DISPUTE_EVIDENCE_WINDOW_HOURS} hours to respond.`,
-  );
+  await notifyPlayers(dispute, "ladderDispute.moreEvidence", {
+    ladder: dispute.ladderName ?? "the ladder",
+    hours: DISPUTE_EVIDENCE_WINDOW_HOURS,
+  });
 };
 
 export interface DisputeDeadline {
