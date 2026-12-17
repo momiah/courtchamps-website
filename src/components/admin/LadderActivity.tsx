@@ -4,7 +4,13 @@ import styled from "styled-components";
 import { format } from "date-fns";
 
 import { Ladder, LADDER_TYPE } from "courtchamps-shared/types";
-import { LADDER_STATUS_LABELS } from "courtchamps-shared/helpers";
+import {
+  LADDER_PLAYOFF_START_DAYS,
+  LADDER_STATUS_LABELS,
+  getLadderEntrantsToStart,
+  isFillUpLadder,
+  isLadderSeasonStarted,
+} from "courtchamps-shared/helpers";
 import { fetchLadderActivity } from "../../services/ladders";
 import {
   LadderActivity as LadderActivityData,
@@ -43,6 +49,10 @@ const buildGroups = (
         {
           label: entrantLabel,
           value: `${activity.entrants} / ${activity.maxEntrants}`,
+          hint:
+            isFillUpLadder(ladder) && !isLadderSeasonStarted(ladder)
+              ? `Starts when ${getLadderEntrantsToStart(ladder)} join`
+              : undefined,
         },
         {
           label: "Playoff spots",
@@ -53,13 +63,19 @@ const buildGroups = (
               : undefined,
           tone: activity.playoffSpots === 0 ? "warning" : undefined,
         },
-        {
-          label: "Days to playoffs",
-          value:
-            activity.daysToPlayoffs === null
-              ? "Started"
-              : String(activity.daysToPlayoffs),
-        },
+        activity.awaitingFillUp
+          ? {
+              label: "Days to playoffs",
+              value: "Not started",
+              hint: `${LADDER_PLAYOFF_START_DAYS} days after the season starts`,
+            }
+          : {
+              label: "Days to playoffs",
+              value:
+                activity.daysToPlayoffs === null
+                  ? "Started"
+                  : String(activity.daysToPlayoffs),
+            },
       ],
     },
     {
@@ -68,7 +84,7 @@ const buildGroups = (
         label: phaseDate.label,
         value: phaseDate.date
           ? format(phaseDate.date, "EEE d MMM yyyy")
-          : "Not set",
+          : (phaseDate.pending ?? "Not set"),
         hint: describeDaysAway(phaseDate.daysAway),
       })),
     },
@@ -188,7 +204,9 @@ function LadderActivity({ ladder }: { ladder: Ladder }) {
           <PayoutsButton
             type="button"
             data-testid="ladder-prize-payouts-link"
-            onClick={() => navigate(`/admin/ladders/${ladder.ladderId}/payouts`)}
+            onClick={() =>
+              navigate(`/admin/ladders/${ladder.ladderId}/payouts`)
+            }
           >
             View prize payouts and reviews
           </PayoutsButton>

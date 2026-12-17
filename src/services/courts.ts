@@ -15,6 +15,7 @@ import {
 } from "firebase/firestore";
 
 import { db } from "../firebase/config";
+import { buildNotification } from "./notifications";
 import {
   COURT_SUBMISSION_STATUS,
   Court,
@@ -22,7 +23,8 @@ import {
   CourtLocation,
   CourtSubmission,
 } from "courtchamps-shared/types";
-import { notificationSchema, notificationTypes } from "courtchamps-shared/schema";
+import { notificationTypes } from "courtchamps-shared/schema";
+import type { NotificationKey, NotificationVars } from "courtchamps-shared";
 import { isPendingCourtSubmission } from "courtchamps-shared/helpers";
 import { generateCourtId } from "../utils/generateCourtId";
 
@@ -70,10 +72,7 @@ const mapSubmission = (
       }
     : undefined;
 
-const mapCourtDocument = (
-  courtId: string,
-  data: CourtDocumentData,
-): Court => ({
+const mapCourtDocument = (courtId: string, data: CourtDocumentData): Court => ({
   courtId,
   courtName: data.courtName ?? "",
   location: {
@@ -99,30 +98,34 @@ const mapCourtDocument = (
   ...(data.submission ? { submission: mapSubmission(data.submission) } : {}),
 });
 
-const buildSubmissionNotification = ({
+const buildSubmissionNotification = <K extends NotificationKey>({
   submission,
-  message,
+  key,
+  vars,
   courtId,
 }: {
   submission: Pick<CourtSubmission, "submittedBy" | "ladderId">;
-  message: string;
+  key: K;
+  vars: NotificationVars<K>;
   courtId: string;
-}) => ({
-  ...notificationSchema,
-  createdAt: new Date(),
-  recipientId: submission.submittedBy,
-  senderId: "system",
-  message,
-  type: notificationTypes.INFORMATION.LADDER.TYPE,
-  data: {
-    ladderId: submission.ladderId,
-    courtId,
-    tab: LADDER_MATCHMAKING_TAB,
-  },
-});
+}) =>
+  buildNotification({
+    key,
+    vars,
+    recipientId: submission.submittedBy,
+    senderId: "system",
+    type: notificationTypes.INFORMATION.LADDER.TYPE,
+    data: {
+      ladderId: submission.ladderId,
+      courtId,
+      tab: LADDER_MATCHMAKING_TAB,
+    },
+  });
 
 const submissionNotificationRef = (submittedBy: string) =>
-  doc(collection(db, USERS_COLLECTION, submittedBy, NOTIFICATIONS_SUBCOLLECTION));
+  doc(
+    collection(db, USERS_COLLECTION, submittedBy, NOTIFICATIONS_SUBCOLLECTION),
+  );
 
 export const fetchAllCourts = async (): Promise<Court[]> => {
   const courtsQuery = query(
@@ -132,7 +135,10 @@ export const fetchAllCourts = async (): Promise<Court[]> => {
   const snapshot = await getDocs(courtsQuery);
 
   return snapshot.docs.map((courtDocument) =>
-    mapCourtDocument(courtDocument.id, courtDocument.data() as CourtDocumentData),
+    mapCourtDocument(
+      courtDocument.id,
+      courtDocument.data() as CourtDocumentData,
+    ),
   );
 };
 
@@ -229,14 +235,18 @@ export const updateCourt = async ({
   batch.update(doc(db, LADDERS_COLLECTION, submission.ladderId), {
     courtIds: arrayUnion(courtId),
   });
-  batch.set(
-    submissionNotificationRef(submission.submittedBy),
-    buildSubmissionNotification({
-      submission,
-      courtId,
-      message: `${court.courtName} has been approved. You can now select it in ${submission.ladderName}.`,
-    }),
-  );
+  const approvedNotification = await buildSubmissionNotification({
+    submission,
+    courtId,
+    key: "ladderCourt.approved",
+    vars: { court: court.courtName, ladder: submission.ladderName },
+  });
+  if (approvedNotification) {
+    batch.set(
+      submissionNotificationRef(submission.submittedBy),
+      approvedNotification,
+    );
+  }
   await batch.commit();
 
   return approvedSubmission;
@@ -261,13 +271,17 @@ export const deleteCourt = async ({
 
   const batch = writeBatch(db);
   batch.delete(courtReference);
-  batch.set(
-    submissionNotificationRef(submission.submittedBy),
-    buildSubmissionNotification({
-      submission,
-      courtId,
-      message: `${existing.courtName} was not accepted for ${submission.ladderName}.`,
-    }),
-  );
+  const rejectedNotification = await buildSubmissionNotification({
+    submission,
+    courtId,
+    key: "ladderCourt.rejected",
+    vars: { court: existing.courtName, ladder: submission.ladderName },
+  });
+  if (rejectedNotification) {
+    batch.set(
+      submissionNotificationRef(submission.submittedBy),
+      rejectedNotification,
+    );
+  }
   await batch.commit();
 };

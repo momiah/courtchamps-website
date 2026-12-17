@@ -1,5 +1,6 @@
 import {
   collection,
+  deleteField,
   doc,
   getCountFromServer,
   getDoc,
@@ -60,6 +61,8 @@ interface LadderDocumentData {
   payoutStructure?: string;
   minRank?: number;
   maxPlayers?: number;
+  startAtEntrants?: number;
+  seasonStartedAt?: Timestamp | null;
   participantCount?: number;
   prizesDistributed?: boolean;
   createdBy?: string;
@@ -95,6 +98,12 @@ const mapLadderDocument = (
   payoutStructure: data.payoutStructure as PayoutStructure,
   minRank: data.minRank ?? 0,
   maxPlayers: data.maxPlayers ?? 0,
+  ...(typeof data.startAtEntrants === "number"
+    ? { startAtEntrants: data.startAtEntrants }
+    : {}),
+  ...(data.seasonStartedAt
+    ? { seasonStartedAt: toDate(data.seasonStartedAt) }
+    : {}),
   participantCount: data.participantCount ?? 0,
   prizesDistributed: data.prizesDistributed === true,
   createdBy: data.createdBy ?? "",
@@ -159,9 +168,11 @@ export const createLadder = async ({
   const now = new Date();
   const ladderReference = doc(collection(db, LADDERS_COLLECTION));
   const batch = writeBatch(db);
+  const { startAtEntrants, ...fields } = input;
 
   batch.set(ladderReference, {
-    ...input,
+    ...fields,
+    ...(startAtEntrants ? { startAtEntrants } : {}),
     name: getLadderName(input),
     ...derivedDates,
     status: LADDER_STATUS.REGISTRATION_OPEN,
@@ -207,8 +218,11 @@ export const updateLadder = async ({
     ? deriveLadderDates(input.registrationOpensAt)
     : {};
 
+  const { startAtEntrants, ...fields } = input;
+
   await updateDoc(ladderReference, {
-    ...input,
+    ...fields,
+    startAtEntrants: startAtEntrants ?? deleteField(),
     name: getLadderName(input),
     ...derivedDates,
     updatedBy: actorUserId,
