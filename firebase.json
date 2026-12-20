@@ -2,15 +2,49 @@
   "hosting": {
     "public": "build",
     "appAssociation": "NONE",
-    "ignore": ["firebase.json", "**/node_modules/**"],
+    "ignore": [
+      "firebase.json",
+      "**/node_modules/**"
+    ],
     "headers": [
       {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "frame-ancestors 'self' https://courtchamps.com https://www.courtchamps.com https://scoreboard-app-29148.firebaseapp.com https://scoreboard-app-29148.web.app; object-src 'none'; base-uri 'self'"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+          }
+        ]
+      },
+      {
         "source": "/.well-known/assetlinks.json",
-        "headers": [{ "key": "Content-Type", "value": "application/json" }]
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
       },
       {
         "source": "/.well-known/apple-app-site-association",
-        "headers": [{ "key": "Content-Type", "value": "application/json" }]
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
       }
     ],
     "rewrites": [
@@ -18,10 +52,10 @@
         "source": "/preview/**",
         "function": "ogPreview"
       },
-   {
-  "source": "/og/videos**",
-  "function": "ogPreview"
-},
+      {
+        "source": "/og/videos**",
+        "function": "ogPreview"
+      },
       {
         "source": "**",
         "destination": "/index.html"

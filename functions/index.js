@@ -2,7 +2,28 @@ const functions = require("firebase-functions");
 const admin = require("firebase-admin");
 const nodemailer = require("nodemailer");
 const { defineSecret } = require("firebase-functions/params");
+const { createHash, randomBytes, timingSafeEqual } = require("crypto");
 const cors = require("cors")({ origin: "https://courtchamps.com" });
+
+const TOKEN_TTL_MS = 30 * 60 * 1000;
+// One deletion email per address per window, so nobody can flood an inbox.
+const RESEND_COOLDOWN_MS = 2 * 60 * 1000;
+const EMAIL_MAX_LENGTH = 254;
+
+const hashToken = (token) => createHash("sha256").update(token).digest("hex");
+
+const sameSecret = (a, b) => {
+  const left = Buffer.from(String(a));
+  const right = Buffer.from(String(b));
+  return left.length === right.length && timingSafeEqual(left, right);
+};
+
+const readEmail = (body) =>
+  typeof body?.email === "string" &&
+  body.email.length <= EMAIL_MAX_LENGTH &&
+  !body.email.includes("/")
+    ? body.email
+    : null;
 
 admin.initializeApp();
 
@@ -26,7 +47,7 @@ exports.requestAccountDeletion = functions.https.onRequest(
   { secrets: [smtpPassword] },
   async (req, res) => {
   cors(req, res, async () => {
-    const { email } = req.body;
+    const email = readEmail(req.body);
 
     if (!email) {
       return res.status(400).json({ message: "Email is required" });
@@ -36,13 +57,21 @@ exports.requestAccountDeletion = functions.https.onRequest(
       // Check if user exists in Firebase Authentication
       await admin.auth().getUserByEmail(email);
 
-      // Generate a secure token
-      const secureToken = require("crypto").randomBytes(16).toString("hex");
+      const tokenRef = admin.firestore().collection("deletionTokens").doc(email);
+      const previous = (await tokenRef.get()).data();
+      const previousIssuedAt = previous?.expires
+        ? previous.expires.toMillis() - TOKEN_TTL_MS
+        : 0;
+      if (Date.now() - previousIssuedAt < RESEND_COOLDOWN_MS) {
+        return res.status(200).json({ message: "Verification email sent" });
+      }
 
-      // Store token in Firestore with 30-minute expiry
-      await admin.firestore().collection("deletionTokens").doc(email).set({
-        secureToken,
-        expires: admin.firestore.Timestamp.fromDate(new Date(Date.now() + 30 * 60 * 1000)),
+      const secureToken = randomBytes(32).toString("hex");
+
+      // Only the hash is stored, so the database never holds a usable link.
+      await tokenRef.set({
+        secureTokenHash: hashToken(secureToken),
+        expires: admin.firestore.Timestamp.fromDate(new Date(Date.now() + TOKEN_TTL_MS)),
       });
 
       // Send email via Namecheap Private Email
@@ -80,19 +109,30 @@ exports.requestAccountDeletion = functions.https.onRequest(
 // Confirm account deletion (Option 1: users collection uses uid)
 exports.confirmAccountDeletion = functions.https.onRequest(async (req, res) => {
   cors(req, res, async () => {
-      const { email, secureToken } = req.body;
+    const email = readEmail(req.body);
+    const secureToken = req.body?.secureToken;
+    if (!email || typeof secureToken !== "string" || !secureToken) {
+      return res.status(400).json({ message: "Invalid or expired token" });
+    }
 
     try {
-        // Verify token in Firestore
-        const doc = await admin.firestore().collection("deletionTokens").doc(email).get();
+        const tokenRef = admin.firestore().collection("deletionTokens").doc(email);
+        const doc = await tokenRef.get();
         if (!doc.exists) {
-        throw new Error("Invalid or expired token");
+        return res.status(400).json({ message: "Invalid or expired token" });
         }
 
-        const { secureToken: storedToken, expires } = doc.data();
-        if (storedToken !== secureToken || expires.toDate() < new Date()) {
-        throw new Error("Invalid or expired token");
+        // Links sent before hashing was added still carry a plain stored token.
+        const { secureTokenHash, secureToken: legacyToken, expires } = doc.data();
+        const tokenMatches = secureTokenHash
+          ? sameSecret(secureTokenHash, hashToken(secureToken))
+          : Boolean(legacyToken) && sameSecret(legacyToken, secureToken);
+        if (!tokenMatches || !expires || expires.toDate() < new Date()) {
+        return res.status(400).json({ message: "Invalid or expired token" });
         }
+
+        // Single use: spend the token before deleting anything.
+        await tokenRef.delete();
 
         // Delete user from Firebase Auth
         const user = await admin.auth().getUserByEmail(email);
@@ -101,13 +141,10 @@ exports.confirmAccountDeletion = functions.https.onRequest(async (req, res) => {
         // Delete user data from Firestore (assuming users collection uses uid as doc ID)
         await admin.firestore().collection("users").doc(user.uid).delete();
 
-        // Clean up token
-        await admin.firestore().collection("deletionTokens").doc(email).delete();
-
         res.status(200).json({ message: "Account deleted successfully" });
     } catch (error) {
         console.error("Error:", error);
-        res.status(400).json({ message: error.message || "Failed to delete account" });
+        res.status(400).json({ message: "Failed to delete account" });
     }
   })  
 });
