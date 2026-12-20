@@ -24,70 +24,6 @@
     ]
   },
   {
-    "courtName": "Aston University Sports Centre",
-    "location": {
-      "address": "Woodcock St, Birmingham B4 7ET",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B4 7ET",
-      "latitude": 52.4860203,
-      "longitude": -1.8863469
-    },
-    "placeId": "ChIJy8aeIEe7cEgRY10gMd08fbE",
-    "types": [
-      "sauna",
-      "gym",
-      "sports_complex",
-      "swimming_pool",
-      "public_bath",
-      "spa",
-      "athletic_field",
-      "health",
-      "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Dragon Badminton Club - BPG Ltd",
-    "location": {
-      "address": "Conybere St, Birmingham B12 0YH",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B12 0YH",
-      "latitude": 52.46651120000001,
-      "longitude": -1.8908078
-    },
-    "placeId": "ChIJGwFCzna9cEgRoHqpgzL6OVU",
-    "types": [
-      "sports_club",
-      "association_or_organization",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Ladywood Leisure Centre",
-    "location": {
-      "address": "Ladywood Middleway, Birmingham B16 8TR",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B16 8TR",
-      "latitude": 52.4790139,
-      "longitude": -1.9273775999999998
-    },
-    "placeId": "ChIJWUoihFu9cEgRUiH7dlOw8m4",
-    "types": [
-      "swimming_pool",
-      "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
     "courtName": "Nechells Wellbeing Centre",
     "location": {
       "address": "Nechells Wellbeing Centre, Rupert St, Birmingham B7 4AR",
@@ -105,26 +41,7 @@
     ]
   },
   {
-    "courtName": "Uni-T Badminton Club",
-    "location": {
-      "address": "10 Gt. Francis St, Birmingham B7 4QR",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B7 4QR",
-      "latitude": 52.4878566,
-      "longitude": -1.8757583
-    },
-    "placeId": "ChIJvf0SU7G7cEgREyrFdaQVgzk",
-    "types": [
-      "sports_club",
-      "association_or_organization",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Aston villa badminton club",
+    "courtName": "Heartlands Academy",
     "location": {
       "address": "Gt. Francis St, Birmingham B7 4QR",
       "city": "Birmingham",
@@ -145,26 +62,7 @@
     ]
   },
   {
-    "courtName": "Women's Basketball & Badminton (AllStars Sports)",
-    "location": {
-      "address": "King Edward VI Aston School, Upper Thomas St, Birmingham B6 6DJ",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B6 6DJ",
-      "latitude": 52.5037326,
-      "longitude": -1.8842957999999996
-    },
-    "placeId": "ChIJTb9sTta7cEgROECsFwEKSKI",
-    "types": [
-      "sports_club",
-      "association_or_organization",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Badminton Warriors",
+    "courtName": "Harborne Academy",
     "location": {
       "address": "Harborne Rd, Birmingham B15 3JL",
       "city": "Birmingham",
@@ -310,43 +208,6 @@
     ]
   },
   {
-    "courtName": "Hilltop Badminton Club",
-    "location": {
-      "address": "Smethwick B67 6NR",
-      "city": "Smethwick",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B67 6NR",
-      "latitude": 52.482957199999994,
-      "longitude": -1.9810450000000002
-    },
-    "placeId": "ChIJu4lmKAa9cEgRzDdabtt1Tzo",
-    "types": [
-      "sports_club",
-      "association_or_organization",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Action Indoor Sports Birmingham CIC",
-    "location": {
-      "address": "Marsh Hill, Birmingham B23 7EY",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B23 7EY",
-      "latitude": 52.5233847,
-      "longitude": -1.8629038000000002
-    },
-    "placeId": "ChIJHc_37rakcEgRQsevwaoEWqg",
-    "types": [
-      "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
     "courtName": "Sandwell Aquatics Centre",
     "location": {
       "address": "Londonderry Ln, Smethwick B67 7EW",
@@ -436,26 +297,6 @@
     ]
   },
   {
-    "courtName": "Kingstanding Leisure Centre",
-    "location": {
-      "address": "Dulwich Rd, Kingstanding, Birmingham B44 0EW",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B44 0EW",
-      "latitude": 52.541151,
-      "longitude": -1.8755137
-    },
-    "placeId": "ChIJ_RrxHZ-kcEgRRv72kwIs0U8",
-    "types": [
-      "gym",
-      "health",
-      "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
     "courtName": "West Bromwich Leisure Centre",
     "location": {
       "address": "Moor St, West Bromwich B70 7AZ",
@@ -498,36 +339,6 @@
     ]
   },
   {
-    "courtName": "West Warwickshire Sports Complex",
-    "location": {
-      "address": "78 Grange Rd, Solihull B91 1DA",
-      "city": "Solihull",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B91 1DA",
-      "latitude": 52.4291038,
-      "longitude": -1.8067279999999997
-    },
-    "placeId": "ChIJKVcv0Yu5cEgR5J0kd0gyE5s",
-    "types": [
-      "sports_club",
-      "gym",
-      "sports_bar",
-      "bar_and_grill",
-      "sports_complex",
-      "event_venue",
-      "health",
-      "association_or_organization",
-      "sports_activity_location",
-      "restaurant",
-      "food",
-      "bar",
-      "point_of_interest",
-      "service",
-      "establishment"
-    ]
-  },
-  {
     "courtName": "Leasowes Sports Centre",
     "location": {
       "address": "Leasowes High School - Invictus Education Trust, Leasowes High School, Kent Rd, Halesowen B62 8PJ",
@@ -541,25 +352,6 @@
     "placeId": "ChIJz-9MSliWcEgRFxNZorteiPk",
     "types": [
       "athletic_field",
-      "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Oldbury Sports Centre",
-    "location": {
-      "address": "lifestyle centre, Portway, Oldbury B69 1HE",
-      "city": "Oldbury",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B69 1HE",
-      "latitude": 52.498822399999995,
-      "longitude": -2.0296374
-    },
-    "placeId": "ChIJrd4sKZyXcEgR0M5CkJehAjc",
-    "types": [
-      "sports_complex",
       "sports_activity_location",
       "point_of_interest",
       "establishment"
@@ -603,26 +395,7 @@
     ]
   },
   {
-    "courtName": "Frankley Bats Badminton Club",
-    "location": {
-      "address": "Turves Green Leisure Centre, Turves Green, Birmingham B31 4BP",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B31 4BP",
-      "latitude": 52.400092699999995,
-      "longitude": -1.9698924999999998
-    },
-    "placeId": "ChIJwyJtFia-cEgR4NMVVlwl3eI",
-    "types": [
-      "athletic_field",
-      "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Hathaway Badminton Club",
+    "courtName": "Light Hall School",
     "location": {
       "address": "Light Hall School, Hathaway Rd, Shirley, Solihull B90 2PZ",
       "city": "Solihull",
@@ -636,27 +409,6 @@
     "types": [
       "athletic_field",
       "sports_club",
-      "association_or_organization",
-      "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Colmers Farm Badminton Clubs",
-    "location": {
-      "address": "Turves Green, Northfield, Birmingham B31 4BS",
-      "city": "Birmingham",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B31 4BS",
-      "latitude": 52.3979054,
-      "longitude": -1.9703346000000002
-    },
-    "placeId": "ChIJJZkGGCa-cEgRMyKPruzao5M",
-    "types": [
-      "sports_club",
-      "athletic_field",
       "association_or_organization",
       "sports_activity_location",
       "point_of_interest",
@@ -681,25 +433,6 @@
     ]
   },
   {
-    "courtName": "Solihull Central Badminton Club",
-    "location": {
-      "address": "Lode Ln, Solihull B91 2HW",
-      "city": "Solihull",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B91 2HW",
-      "latitude": 52.4262745,
-      "longitude": -1.7789351999999998
-    },
-    "placeId": "ChIJv4WsKgC5cEgRhyZaLs2XeAg",
-    "types": [
-      "sports_club",
-      "association_or_organization",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
     "courtName": "Wyndley Leisure Centre",
     "location": {
       "address": "Clifton Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B73 6EB",
@@ -716,27 +449,6 @@
       "swimming_pool",
       "sports_activity_location",
       "health",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Lighthall Badminton Club",
-    "location": {
-      "address": "Lode Heath School, Solihull B91 2HW",
-      "city": "Solihull",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B91 2HW",
-      "latitude": 52.4261878,
-      "longitude": -1.7777950999999999
-    },
-    "placeId": "ChIJH73Eev25cEgR4ShGVUdAPME",
-    "types": [
-      "athletic_field",
-      "sports_club",
-      "sports_activity_location",
-      "association_or_organization",
       "point_of_interest",
       "establishment"
     ]
@@ -790,27 +502,6 @@
     ]
   },
   {
-    "courtName": "Badminton Centre",
-    "location": {
-      "address": "Tudor Grange Academy, Dingle Ln, Solihull B91 3PD",
-      "city": "Solihull",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B91 3PD",
-      "latitude": 52.4046934,
-      "longitude": -1.7916507
-    },
-    "placeId": "ChIJS5_wqU25cEgRcVrYTvQjG84",
-    "types": [
-      "athletic_field",
-      "sports_club",
-      "association_or_organization",
-      "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
     "courtName": "Wednesbury Leisure Centre",
     "location": {
       "address": "High Bullen, Wednesbury WS10 7HP",
@@ -828,7 +519,7 @@
     ]
   },
   {
-    "courtName": "Streetly Badminton Club",
+    "courtName": "Streetly Community Centre",
     "location": {
       "address": "Foley Rd E, Streetly, Sutton Coldfield B74 3HR",
       "city": "Sutton Coldfield",
@@ -923,27 +614,6 @@
     ]
   },
   {
-    "courtName": "Four Oaks Badminton Club",
-    "location": {
-      "address": "Erdington Rd, Aldridge, Walsall WS9 0RN",
-      "city": "Walsall",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "WS9 0RN",
-      "latitude": 52.6019563,
-      "longitude": -1.9127527999999998
-    },
-    "placeId": "ChIJSyYN9V-hcEgRRn-2RDrKjAM",
-    "types": [
-      "athletic_field",
-      "sports_activity_location",
-      "sports_club",
-      "association_or_organization",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
     "courtName": "WV Active Bilston - Bert Williams",
     "location": {
       "address": "Nettlefolds Wy, Bilston WV14 0EF",
@@ -1023,7 +693,7 @@
     ]
   },
   {
-    "courtName": "Longmeadow Redditch Badminton Club",
+    "courtName": "Abbey Stadium",
     "location": {
       "address": "Birmingham Rd, Redditch B97 6EJ",
       "city": "Redditch",
@@ -1058,32 +728,6 @@
     "types": [
       "sports_complex",
       "sports_activity_location",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Bromsgrove Sport & Leisure Centre",
-    "location": {
-      "address": "School Dr, Bromsgrove B60 1AY",
-      "city": "Bromsgrove",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B60 1AY",
-      "latitude": 52.336939699999995,
-      "longitude": -2.0554208
-    },
-    "placeId": "ChIJkbP4_EvrcEgRWsqwsVl_3Zo",
-    "types": [
-      "gym",
-      "swimming_pool",
-      "cafe",
-      "spa",
-      "school",
-      "educational_institution",
-      "sports_activity_location",
-      "food",
-      "health",
       "point_of_interest",
       "establishment"
     ]
@@ -1129,7 +773,7 @@
     ]
   },
   {
-    "courtName": "Balsall Common Badminton Club",
+    "courtName": "Heart of England School",
     "location": {
       "address": "Heart Of England School, Gipsy Ln, Balsall Common, Coventry CV7 7FW",
       "city": "Coventry",
@@ -1167,7 +811,7 @@
     ]
   },
   {
-    "courtName": "NOVUS Badminton Club",
+    "courtName": "Wolverhampton Grammar School",
     "location": {
       "address": "Wolverhampton Grammar School, Compton Rd, Wolverhampton WV3 9RB",
       "city": "Wolverhampton",
@@ -1208,7 +852,7 @@
     ]
   },
   {
-    "courtName": "TP Norton Badminton Club",
+    "courtName": "Erasmus Darwin Academy",
     "location": {
       "address": "Erasmus Darwin Academy, Pool Rd, Burntwood WS7 3QW",
       "city": "Burntwood",
@@ -1245,27 +889,6 @@
       "fitness_center",
       "gym",
       "athletic_field",
-      "sports_activity_location",
-      "health",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Burntwood Leisure Centre",
-    "location": {
-      "address": "High St, Chasetown, Burntwood WS7 3XH",
-      "city": "Burntwood",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "WS7 3XH",
-      "latitude": 52.677303699999996,
-      "longitude": -1.9304632
-    },
-    "placeId": "ChIJeXNQIoWgcEgRrYcudSasLnw",
-    "types": [
-      "gym",
-      "swimming_pool",
       "sports_activity_location",
       "health",
       "point_of_interest",
@@ -1365,27 +988,6 @@
     ]
   },
   {
-    "courtName": "Wolverley Badminton Club",
-    "location": {
-      "address": "A448, Kidderminster DY10 4PW",
-      "city": "Kidderminster",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "DY10 4PW",
-      "latitude": 52.362291299999995,
-      "longitude": -2.1845144
-    },
-    "placeId": "ChIJuywwfF2NcEgRo9ZbMUwWx6Q",
-    "types": [
-      "athletic_field",
-      "sports_activity_location",
-      "sports_club",
-      "association_or_organization",
-      "point_of_interest",
-      "establishment"
-    ]
-  },
-  {
     "courtName": "Studley Leisure Centre",
     "location": {
       "address": "Pool Rd, Studley B80 7QU",
@@ -1406,27 +1008,6 @@
       "health",
       "point_of_interest",
       "service",
-      "establishment"
-    ]
-  },
-  {
-    "courtName": "Henley-in-Arden Sports Centre",
-    "location": {
-      "address": "Stratford Rd, Henley-in-Arden B95 6AB",
-      "city": "Henley-in-Arden",
-      "country": "United Kingdom",
-      "countryCode": "GB",
-      "postCode": "B95 6AB",
-      "latitude": 52.283418,
-      "longitude": -1.7830738000000002
-    },
-    "placeId": "ChIJxYjgxRfGcEgRUKSuFekuljQ",
-    "types": [
-      "athletic_field",
-      "sports_club",
-      "sports_activity_location",
-      "association_or_organization",
-      "point_of_interest",
       "establishment"
     ]
   },
