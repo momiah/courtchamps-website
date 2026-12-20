@@ -7,7 +7,7 @@ import {
   useLocation,
 } from "react-router-dom";
 
-import { TERMS_PATH } from "courtchamps-shared";
+import { PRIVACY_PATH, TERMS_PATH } from "courtchamps-shared";
 
 import { AuthProvider } from "./context/AuthContext";
 import Header from "./components/Header";
@@ -23,6 +23,7 @@ import ClubJoinPage from "./pages/join/ClubJoinPage";
 import VideoPage from "pages/gameVideos/VideoPage";
 import Login from "./pages/Login";
 import TermsPage from "./pages/legal/TermsPage";
+import PrivacyPage from "./pages/legal/PrivacyPage";
 import Courts from "./pages/admin/Courts";
 import LadderList from "./pages/admin/LadderList";
 import LadderEdit from "./pages/admin/LadderEdit";
@@ -73,6 +74,7 @@ function AppShell() {
           element={<JoinPage />}
         />
         <Route path={TERMS_PATH} element={<TermsPage />} />
+        <Route path={PRIVACY_PATH} element={<PrivacyPage />} />
         <Route path="/videos" element={<VideoPage />} />
         <Route path="/login" element={<Login />} />
         <Route

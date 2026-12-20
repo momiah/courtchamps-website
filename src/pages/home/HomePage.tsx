@@ -14,7 +14,7 @@ import {
   FaArrowDown,
 } from "react-icons/fa";
 
-import { PRIVACY_POLICY_URL, TERMS_PATH } from "courtchamps-shared";
+import { PRIVACY_PATH, TERMS_PATH } from "courtchamps-shared";
 import { CourtChampLogo, playStoreBadge, appStoreBadge } from "../../assets";
 import { appScreens } from "../../assets/appScreens";
 import SeasonOne, { SEASON_ONE_ANCHOR } from "./SeasonOne";
@@ -299,9 +299,7 @@ export default function HomePage() {
       {/* ─── Footer ─── */}
       <FooterRow>
         <FooterLinks>
-          <a href={PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer">
-            Privacy Policy
-          </a>
+          <Link to={PRIVACY_PATH}>Privacy Policy</Link>
           <Link to={TERMS_PATH}>Terms</Link>
           <Link to="/accounts/delete-account">Delete Account</Link>
           <a href="mailto:info@courtchamps.com">info@courtchamps.com</a>

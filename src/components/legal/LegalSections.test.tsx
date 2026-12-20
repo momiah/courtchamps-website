@@ -1,6 +1,11 @@
 import React from "react";
 import { render, screen } from "@testing-library/react";
-import { LADDER_TERMS, TERMS_OF_USE, getLadderRules } from "courtchamps-shared";
+import {
+  LADDER_TERMS,
+  PRIVACY_POLICY,
+  TERMS_OF_USE,
+  getLadderRules,
+} from "courtchamps-shared";
 
 import LegalSections from "./LegalSections";
 
@@ -25,5 +30,14 @@ describe("LegalSections", () => {
   it("renders the terms of use", () => {
     render(<LegalSections sections={TERMS_OF_USE} idPrefix="terms-of-use" />);
     expect(screen.getByText(/Acceptable use/)).toBeTruthy();
+  });
+});
+
+describe("Privacy Policy", () => {
+  it("renders the shared policy with the controller and the ICO", () => {
+    render(<LegalSections sections={PRIVACY_POLICY} idPrefix="privacy" />);
+    expect(screen.getByText("1. Who we are")).toBeTruthy();
+    expect(screen.getByText(/is the controller of your personal data/)).toBeTruthy();
+    expect(screen.getByText(/ico\.org\.uk/)).toBeTruthy();
   });
 });

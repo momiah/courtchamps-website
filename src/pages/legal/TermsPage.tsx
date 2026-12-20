@@ -1,11 +1,11 @@
 import React, { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import styled from "styled-components";
 import {
   COURT_CHAMPS_CONTACT_EMAIL,
   LADDER_TERMS,
   LADDER_TERMS_INTRO,
-  PRIVACY_POLICY_URL,
+  PRIVACY_PATH,
   TERMS_OF_USE,
   TERMS_OF_USE_INTRO,
   TERMS_VERSION_LINE,
@@ -38,9 +38,7 @@ const TermsPage: React.FC = () => {
           <a href={`#${TERMS_ANCHORS.termsOfUse}`}>Terms of Use</a>
           <a href={`#${TERMS_ANCHORS.ladderTerms}`}>Ladder Terms</a>
           <a href={`#${TERMS_ANCHORS.ladderRules}`}>Ladder Rules</a>
-          <a href={PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer">
-            Privacy Policy
-          </a>
+          <Link to={PRIVACY_PATH}>Privacy Policy</Link>
         </Contents>
 
         <DocumentTitle id={TERMS_ANCHORS.termsOfUse}>Terms of Use</DocumentTitle>
@@ -48,9 +46,7 @@ const TermsPage: React.FC = () => {
         <LegalSections sections={TERMS_OF_USE} idPrefix={TERMS_ANCHORS.termsOfUse} />
         <Intro>
           Read how we use your personal data in our{" "}
-          <a href={PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer">
-            Privacy Policy
-          </a>
+          <Link to={PRIVACY_PATH}>Privacy Policy</Link>
           .
         </Intro>
 
