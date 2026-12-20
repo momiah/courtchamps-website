@@ -1,0 +1,345 @@
+{
+  "importBatch": "birmingham-2026-12",
+  "countryCode": "GB",
+  "regionCode": "GB",
+  "languageCode": "en",
+  "dedupeRadiusMeters": 200,
+  "area": {
+    "south": 52.26,
+    "west": -2.26,
+    "north": 52.7,
+    "east": -1.55
+  },
+  "searches": [
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    },
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    },
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "badminton club",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.26,
+        "north": 52.4067,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.4067,
+        "north": 52.5533,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -2.26,
+        "east": -2.0233
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -2.0233,
+        "east": -1.7867
+      }
+    },
+    {
+      "textQuery": "sports hall badminton",
+      "maxPages": 3,
+      "area": {
+        "south": 52.5533,
+        "north": 52.7,
+        "west": -1.7867,
+        "east": -1.55
+      }
+    }
+  ],
+  "extraExcludeNameKeywords": [
+    "swimming",
+    "pool",
+    "badminton england",
+    "shop",
+    "store",
+    "padel",
+    "squash",
+    "tennis club"
+  ],
+  "excludePlaceIds": [
+    "ChIJQdPl_urrcEgRM0lRgwteZjs",
+    "ChIJ-VsxF_jtcEgRTMaisSG01mM",
+    "ChIJlxZSR1mMcEgRj7DdrovMAc8",
+    "ChIJJ6HKmaKVcEgR2tuhdbr2VhA",
+    "ChIJxasUMujBcEgR-cKtimzI6_E",
+    "ChIJ4zid7EKVcEgRbJoP2_PAS7U",
+    "ChIJq0_lJ1Y1d0gRAYXjODeGs8g",
+    "ChIJU9FL5SA1d0gRo5_tB7sBays",
+    "ChIJNS5qyUjLcEgRetb0jszlxSE",
+    "ChIJ-f__MrE0d0gRyzmdJyMwGo8",
+    "ChIJM3g6MqXKcEgRKwiBE5p2-dw",
+    "ChIJfZoITtRKd0gRQF4W94flwO8",
+    "ChIJeforz5RLd0gR_7IV6wE7_Nw",
+    "ChIJBUrMdQ23cEgReSZFInBW7Ic",
+    "ChIJ_2qB6MS1cEgRbiO__gVuGPI",
+    "ChIJj2dv1XqTcEgRgRvZX9Bx8u8",
+    "ChIJh_ixbgCTcEgRYwGhkUcpye8",
+    "ChIJpxLXGu-RcEgRq2FplKeR8V0",
+    "ChIJGwBY2s6jcEgRvxQG546ysRM",
+    "ChIJCXAOw-W7cEgRDGFyJbWwkuc",
+    "ChIJqaCJ1tSicEgRhJRsw8drvOk",
+    "ChIJA0j1CRu9cEgRjYOIUzY50EE",
+    "ChIJUagoGOu5cEgR4HRtseC-TZY",
+    "ChIJhQ4LRnqjcEgRGeyWk5MqFyM",
+    "ChIJ1YRiMDujcEgRy6IuYPwlOUA",
+    "ChIJuYr2gNy8cEgRicRqQsZ3-zU",
+    "ChIJyWWOjs2ccEgR12RrL5TkBOo",
+    "ChIJWRyY8hubcEgRe23VxBHY8bM",
+    "ChIJu-GBOA-icEgRLE7gumrJ9-4",
+    "ChIJxcQ2F2-icEgRYZVaC38gksU",
+    "ChIJ8fr5SYqhcEgRyAh5tpoD68A",
+    "ChIJA7M_YwykcEgRrIhwd-OvShM",
+    "ChIJt-ILG2uicEgRYNqf234PNbs",
+    "ChIJP_S-9A2kcEgRo5-OHj-wdT0",
+    "ChIJlV98GPCrcEgRQarJrDkN9WE",
+    "ChIJXRNDgk2pcEgR9NgbHXMQx0s",
+    "ChIJoY8FAsq2cEgRvkvTXaLx5Gs",
+    "ChIJ9-uc1P2wcEgRvP7UkJ0Nhik",
+    "ChIJSfy5gmnBcEgRIJN8E12MF9E",
+    "ChIJ8dXWPiW_cEgRZUEzAh7bd_I",
+    "ChIJhSdvOxnBcEgR-BewLyeQPAY",
+    "ChIJBQId_mjLcEgR1XakXLkXCMo",
+    "ChIJb1sQcFOzcEgR64gQc76OipQ",
+    "ChIJWzm13G91ekgR26Bf3aNQfTw",
+    "ChIJwV9oxTuZcEgRdufUkC_fbCw",
+    "ChIJMSxPQ8SecEgRJSDNZ75fHLY",
+    "ChIJLTqfcIebcEgRQ2q7aOFR6KI"
+  ],
+  "nameOverrides": {}
+}
