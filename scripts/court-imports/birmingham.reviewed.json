@@ -1031,5 +1031,1103 @@
       "point_of_interest",
       "establishment"
     ]
+  },
+  {
+    "courtName": "Billesley Tennis & Fitness Centre",
+    "location": {
+      "address": "Wheelers Ln, Billesley, Birmingham B13 0ST",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B13 0ST",
+      "latitude": 52.4285723,
+      "longitude": -1.8764139
+    },
+    "placeId": "ChIJs3d-yKq-cEgRiMclqhETUQU",
+    "types": [
+      "gym",
+      "tennis_court",
+      "athletic_field",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Summerfield Community Sports Centre",
+    "location": {
+      "address": "Winson Green Rd, Winson Green, Birmingham B18 4EJ",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B18 4EJ",
+      "latitude": 52.4870399,
+      "longitude": -1.9379872000000002
+    },
+    "placeId": "ChIJA0j1CRu9cEgRjYOIUzY50EE",
+    "types": [
+      "community_center",
+      "event_venue",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Moseley School Health & Fitness Centre",
+    "location": {
+      "address": "Springfield Rd, Birmingham B13 9NP",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B13 9NP",
+      "latitude": 52.440931500000005,
+      "longitude": -1.8607813
+    },
+    "placeId": "ChIJCXAOw-W7cEgRDGFyJbWwkuc",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Chamberlain Health & Fitness Centre",
+    "location": {
+      "address": "1 Belgrave Rd, Balsall Heath, Birmingham B12 9FF",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B12 9FF",
+      "latitude": 52.4622617,
+      "longitude": -1.8859302000000002
+    },
+    "placeId": "ChIJyYP_lXq8cEgRhHcr7ItFG_8",
+    "types": [
+      "fitness_center",
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Wheelers Lane Technology College",
+    "location": {
+      "address": "Wheelers Ln, King's Heath, Birmingham B13 0SF",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B13 0SF",
+      "latitude": 52.4292909,
+      "longitude": -1.8875021
+    },
+    "placeId": "ChIJo1Oy7qi-cEgRCUEahEG3ofY",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "King Edward VI Aston School",
+    "location": {
+      "address": "Frederick Rd, Birmingham B6 6DJ",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B6 6DJ",
+      "latitude": 52.5033283,
+      "longitude": -1.8857009
+    },
+    "placeId": "ChIJp93OVaa8cEgRXnGGgfmhBmU",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ark St Alban's Academy",
+    "location": {
+      "address": "Conybere St, Birmingham B12 0YH",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B12 0YH",
+      "latitude": 52.466978,
+      "longitude": -1.8906463999999998
+    },
+    "placeId": "ChIJZyfcC3u8cEgRgxHjubuXWBQ",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Star King Solomon Academy",
+    "location": {
+      "address": "Lord St, Birmingham B7 4AA",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B7 4AA",
+      "latitude": 52.490479699999995,
+      "longitude": -1.8854351
+    },
+    "placeId": "ChIJ25RlnJ68cEgRwyUR-JjVojw",
+    "types": [
+      "primary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bishop Challoner Sports Centre",
+    "location": {
+      "address": "Institute Rd, King's Heath, Birmingham B14 7EG",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B14 7EG",
+      "latitude": 52.433428199999994,
+      "longitude": -1.8912443
+    },
+    "placeId": "ChIJq7Y1xQK8cEgRsRCigJmbP2w",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "event_venue",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Holte School",
+    "location": {
+      "address": "Wheeler St, Lozells, Birmingham B19 2EP",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B19 2EP",
+      "latitude": 52.5002952,
+      "longitude": -1.9008899
+    },
+    "placeId": "ChIJv-xNUrm8cEgRMDHcCRgDob0",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "King Edward VI Northfield School for Girls",
+    "location": {
+      "address": "117 Turves Green, Birmingham B31 4BP",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B31 4BP",
+      "latitude": 52.4014628,
+      "longitude": -1.9685911999999999
+    },
+    "placeId": "ChIJxdJ5NCS-cEgRi82bvv05MKY",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Holyhead School",
+    "location": {
+      "address": "Milestone Ln, Holyhead Rd, Birmingham B21 0HN",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B21 0HN",
+      "latitude": 52.505134899999995,
+      "longitude": -1.9463852000000001
+    },
+    "placeId": "ChIJrwbodzC9cEgRp6PsyXuJs0Q",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "King Edward VI Five Ways School",
+    "location": {
+      "address": "Scotland Ln, Bartley Green, Birmingham B32 4BT",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B32 4BT",
+      "latitude": 52.431242399999995,
+      "longitude": -2.0011777
+    },
+    "placeId": "ChIJZft73AqWcEgRcRo-fLuZU9A",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Archbishop Ilsley Catholic School",
+    "location": {
+      "address": "Victoria Rd, Acocks Green, Birmingham B27 7XY",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B27 7XY",
+      "latitude": 52.444140399999995,
+      "longitude": -1.8213209
+    },
+    "placeId": "ChIJUYN1iTG6cEgRGGHKK4wdeBA",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Erdington Academy Leisure Centre",
+    "location": {
+      "address": "Kingsbury Rd, Erdington, Birmingham B24 8RE",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B24 8RE",
+      "latitude": 52.5145134,
+      "longitude": -1.8384258
+    },
+    "placeId": "ChIJu9vshSu7cEgRWlDSicwY3Vw",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "North Birmingham Academy",
+    "location": {
+      "address": "395 College Rd, Birmingham B44 0HF",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B44 0HF",
+      "latitude": 52.5339993,
+      "longitude": -1.8732389999999999
+    },
+    "placeId": "ChIJ9Z2MdqOkcEgRPvTRca5msL4",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Shenley Court Leisure Centre",
+    "location": {
+      "address": "Shenley Court Leisure Centre, Long Nuke Rd, Birmingham B29 4HE",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B29 4HE",
+      "latitude": 52.429876799999995,
+      "longitude": -1.9768947
+    },
+    "placeId": "ChIJEXn-CAC-cEgR4OZPu2CB7ow",
+    "types": [
+      "premise",
+      "street_address"
+    ]
+  },
+  {
+    "courtName": "Washwood Heath Academy",
+    "location": {
+      "address": "Burney Ln, Stechford, Birmingham B8 2AS",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B8 2AS",
+      "latitude": 52.49048990000001,
+      "longitude": -1.8198759000000002
+    },
+    "placeId": "ChIJNVLLNeS6cEgRIl8URV_CLRM",
+    "types": [
+      "secondary_school",
+      "primary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Rockwood Academy",
+    "location": {
+      "address": "Naseby Rd, Alum Rock, Birmingham B8 3HG",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B8 3HG",
+      "latitude": 52.4909256,
+      "longitude": -1.8455067
+    },
+    "placeId": "ChIJSYqgzhC7cEgRVwqSyFTFtcg",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Eden Boys' Leadership Academy",
+    "location": {
+      "address": "441 Alum Rock Rd, Birmingham B8 3DT",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B8 3DT",
+      "latitude": 52.4871506,
+      "longitude": -1.8406269000000002
+    },
+    "placeId": "ChIJQz0iQEa9cEgRlU8LxAM-LkM",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Eden Girls' Leadership Academy",
+    "location": {
+      "address": "256 Hob Moor Rd, Birmingham B10 9HH",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B10 9HH",
+      "latitude": 52.4720782,
+      "longitude": -1.8317185
+    },
+    "placeId": "ChIJR17v_ui9cEgR9UM11fSBkwA",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Starbank School",
+    "location": {
+      "address": "Hob Moor Rd, Birmingham B10 9BT",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B10 9BT",
+      "latitude": 52.472082,
+      "longitude": -1.8362818999999997
+    },
+    "placeId": "ChIJ0xtYfam7cEgRUgcoLHUYTL0",
+    "types": [
+      "primary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Sutton Coldfield Grammar School for Girls",
+    "location": {
+      "address": "24 Jockey Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B73 5PT",
+      "city": "Sutton Coldfield",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B73 5PT",
+      "latitude": 52.5541219,
+      "longitude": -1.8297841000000001
+    },
+    "placeId": "ChIJGcTlOvukcEgRKuU7t2NK4ME",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bishop Vesey's Grammar School",
+    "location": {
+      "address": "Lichfield Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B74 2NH",
+      "city": "Sutton Coldfield",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B74 2NH",
+      "latitude": 52.5697547,
+      "longitude": -1.8210872
+    },
+    "placeId": "ChIJCcbKTcmlcEgRSPLzbiv--WI",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Royal Sutton School",
+    "location": {
+      "address": "Reddicap Heath Rd, The Royal Town of Sutton Coldfield, Birmingham B75 7DY",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B75 7DY",
+      "latitude": 52.560705,
+      "longitude": -1.7961687
+    },
+    "placeId": "ChIJAWjTDXilcEgRWqpzdLrayhU",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Plantsbrook School",
+    "location": {
+      "address": "Upper Holland Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B72 1RB",
+      "city": "Sutton Coldfield",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B72 1RB",
+      "latitude": 52.5588281,
+      "longitude": -1.8194081999999998
+    },
+    "placeId": "ChIJU4bMxQmlcEgRBvsEdyb4dXg",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bishop Walsh Catholic School",
+    "location": {
+      "address": "Wylde Green Rd, The Royal Town of Sutton Coldfield, Birmingham, Sutton Coldfield B76 1QT",
+      "city": "Sutton Coldfield",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B76 1QT",
+      "latitude": 52.5477037,
+      "longitude": -1.8116330999999997
+    },
+    "placeId": "ChIJu68wWWylcEgRrDrc3jnt1JU",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Fairfax Academy",
+    "location": {
+      "address": "Fairfax Road, Sutton Coldfield, The Royal Town of Sutton Coldfield, Birmingham B75 7JT",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B75 7JT",
+      "latitude": 52.562243699999996,
+      "longitude": -1.7982840999999998
+    },
+    "placeId": "ChIJzWKps4KlcEgRK-eCYTWu_W4",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hadley Stadium",
+    "location": {
+      "address": "Wilson Rd, Smethwick B66 4NL",
+      "city": "Smethwick",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B66 4NL",
+      "latitude": 52.4827199,
+      "longitude": -1.9644522999999996
+    },
+    "placeId": "ChIJ1YoReG69cEgRvliVkcDZcGM",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Shireland Collegiate Academy",
+    "location": {
+      "address": "Waterloo Rd, Smethwick B66 4ND",
+      "city": "Smethwick",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B66 4ND",
+      "latitude": 52.484185,
+      "longitude": -1.9651556
+    },
+    "placeId": "ChIJnXu4PG69cEgRA__GPEd-TJA",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Shireland CBSO Academy",
+    "location": {
+      "address": "Providence Pl, West Bromwich B70 8SZ",
+      "city": "West Bromwich",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B70 8SZ",
+      "latitude": 52.522876,
+      "longitude": -1.9943960999999997
+    },
+    "placeId": "ChIJDRxnIn2ZcEgRmg9lOjVTyV8",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "RSA Academy",
+    "location": {
+      "address": "Bilston Rd, Tipton DY4 0BZ",
+      "city": "Tipton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "DY4 0BZ",
+      "latitude": 52.548358199999996,
+      "longitude": -2.0476872
+    },
+    "placeId": "ChIJ55gJGa-ZcEgRDH3pR3UtVkQ",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Crystal Leisure Centre",
+    "location": {
+      "address": "Bell St, Stourbridge DY8 1AE",
+      "city": "Stourbridge",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "DY8 1AE",
+      "latitude": 52.4562125,
+      "longitude": -2.1484620999999997
+    },
+    "placeId": "ChIJbxxVrbuRcEgRqT0FDo4Jae0",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Crestwood School",
+    "location": {
+      "address": "Crestwood School, Bromley Ln, Dudley, Kingswinford DY6 8QG",
+      "city": "Kingswinford",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "DY6 8QG",
+      "latitude": 52.490556,
+      "longitude": -2.15132
+    },
+    "placeId": "ChIJqWlac0KQcEgRpS2N8yImsNI",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ellowes Hall Sports College",
+    "location": {
+      "address": "Ellowes Hall Sports College, Stickley Ln, Dudley DY3 2JH",
+      "city": "Dudley",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "DY3 2JH",
+      "latitude": 52.5274594,
+      "longitude": -2.1289626999999998
+    },
+    "placeId": "ChIJm7grhGSacEgRhn1jL_5qx5s",
+    "types": [
+      "secondary_school",
+      "school",
+      "sports_school",
+      "university",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Dormston Centre",
+    "location": {
+      "address": "Mill Bank, Sedgley, Dudley DY3 1SN",
+      "city": "Dudley",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "DY3 1SN",
+      "latitude": 52.541636999999994,
+      "longitude": -2.1194658
+    },
+    "placeId": "ChIJmyYzW0SacEgRI05MCttZBDo",
+    "types": [
+      "performing_arts_theater",
+      "event_venue",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Dudley College Evolve",
+    "location": {
+      "address": "Evolve, 25 Tower St, Dudley DY1 1AF",
+      "city": "Dudley",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "DY1 1AF",
+      "latitude": 52.5124737,
+      "longitude": -2.0824597
+    },
+    "placeId": "ChIJb029dlWXcEgRgnSv9mFA9iI",
+    "types": [
+      "university",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Oak Park Active Living Centre",
+    "location": {
+      "address": "Coppice Rd, Walsall Wood, Walsall WS9 9BH",
+      "city": "Walsall",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WS9 9BH",
+      "latitude": 52.6332592,
+      "longitude": -1.9303420000000002
+    },
+    "placeId": "ChIJmYsrOBihcEgRNYPmgJfRzT8",
+    "types": [
+      "sauna",
+      "gym",
+      "swimming_pool",
+      "public_bath",
+      "spa",
+      "sports_complex",
+      "coffee_shop",
+      "cafe",
+      "athletic_field",
+      "sports_activity_location",
+      "health",
+      "food_store",
+      "store",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Manor Farm Community Association",
+    "location": {
+      "address": "King George Cres, Rushall, Walsall WS4 1EU",
+      "city": "Walsall",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WS4 1EU",
+      "latitude": 52.6031425,
+      "longitude": -1.9588770999999996
+    },
+    "placeId": "ChIJ8fr5SYqhcEgRyAh5tpoD68A",
+    "types": [
+      "community_center",
+      "event_venue",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "St Francis Catholic College",
+    "location": {
+      "address": "Saint Francis of Assisi Roman Catholic School, 81 Erdington Rd, Walsall WS9 0RN",
+      "city": "Walsall",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WS9 0RN",
+      "latitude": 52.598505499999995,
+      "longitude": -1.9119946999999997
+    },
+    "placeId": "ChIJqYMJgeejcEgRgNrZtMByoL4",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "University of Wolverhampton Walsall Sports Centre",
+    "location": {
+      "address": "The University of Wolverhampton, Magdalene Road, Walsall WS1 3TA",
+      "city": "Walsall",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WS1 3TA",
+      "latitude": 52.571036,
+      "longitude": -1.9708839999999999
+    },
+    "placeId": "ChIJxcQ2F2-icEgRYZVaC38gksU",
+    "types": [
+      "gym",
+      "fitness_center",
+      "sports_complex",
+      "swimming_pool",
+      "athletic_field",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "City of Wolverhampton College Wellington Road Campus",
+    "location": {
+      "address": "Wellington Rd, Campus, Bilston, Wolverhampton WV14 6BT",
+      "city": "Wolverhampton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WV14 6BT",
+      "latitude": 52.5717923,
+      "longitude": -2.0918305999999998
+    },
+    "placeId": "ChIJy-LTMt-bcEgR4wUn9yc-W4U",
+    "types": [
+      "university",
+      "sports_complex",
+      "sports_activity_location",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bob Jones Community Hub",
+    "location": {
+      "address": "Bromley St, Wolverhampton WV2 3AS",
+      "city": "Wolverhampton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WV2 3AS",
+      "latitude": 52.5723973,
+      "longitude": -2.128113
+    },
+    "placeId": "ChIJzaaZLHWbcEgRv_GhUougPC4",
+    "types": [
+      "community_center",
+      "event_venue",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Khalsa Academy",
+    "location": {
+      "address": "Millfields Rd, Wolverhampton, Bilston WV4 6JP",
+      "city": "Bilston",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WV4 6JP",
+      "latitude": 52.5633445,
+      "longitude": -2.0946221
+    },
+    "placeId": "ChIJX6UxxdabcEgRr2j-d1kClrg",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Lode Heath School",
+    "location": {
+      "address": "Lode Heath School, Lode Ln, Solihull B91 2HW",
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B91 2HW",
+      "latitude": 52.425915499999995,
+      "longitude": -1.7784521
+    },
+    "placeId": "ChIJoyLha_25cEgRsnskrvGSpNQ",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Langley School",
+    "location": {
+      "address": "Kineton Green Rd, Olton, Solihull B92 7ER",
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B92 7ER",
+      "latitude": 52.4279029,
+      "longitude": -1.8125329000000001
+    },
+    "placeId": "ChIJGzzMwoi5cEgRaFcj7Z-sZ-E",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Tudor Grange Academy Solihull",
+    "location": {
+      "address": "Dingle Ln, Solihull B91 3PD",
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B91 3PD",
+      "latitude": 52.404461,
+      "longitude": -1.79326
+    },
+    "placeId": "ChIJp-i6JcS5cEgRz19yOi1xoko",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Solihull College Blossomfield Campus",
+    "location": {
+      "address": "Blossomfield, Campus, Blossomfield Rd, Solihull B91 1SB",
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B91 1SB",
+      "latitude": 52.4092947,
+      "longitude": -1.7924858000000001
+    },
+    "placeId": "ChIJTe_tScK5cEgRTPdonrremgo",
+    "types": [
+      "university",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "St Peter's Catholic School",
+    "location": {
+      "address": "Whitefields Rd, Solihull B91 3NZ",
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B91 3NZ",
+      "latitude": 52.4058341,
+      "longitude": -1.7882931
+    },
+    "placeId": "ChIJvR0YvMS5cEgR9fO_C7xJJ-8",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Alderbrook School",
+    "location": {
+      "address": "Blossomfield Rd, Solihull B91 1SN",
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B91 1SN",
+      "latitude": 52.406796199999995,
+      "longitude": -1.7964631
+    },
+    "placeId": "ChIJ_ZJRbMG5cEgREqJaFFV3FOY",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Arden Academy",
+    "location": {
+      "address": "Station Rd, Knowle, Solihull B93 0PT",
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B93 0PT",
+      "latitude": 52.3846486,
+      "longitude": -1.7392961999999998
+    },
+    "placeId": "ChIJFxrwt6W3cEgRWJoqN422bsk",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Sixth Form College, Solihull",
+    "location": {
+      "address": "Widney Manor Rd, Solihull B91 3WR",
+      "city": "Solihull",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B91 3WR",
+      "latitude": 52.405806299999995,
+      "longitude": -1.7728097999999999
+    },
+    "placeId": "ChIJFcxkcX23cEgR1o7FDYJipqU",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Park Hall Academy",
+    "location": {
+      "address": "Water Orton Rd, Birmingham B36 9HF",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B36 9HF",
+      "latitude": 52.512724899999995,
+      "longitude": -1.7615838
+    },
+    "placeId": "ChIJNyotUQWwcEgRwxI6iu1kdqg",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "North Bromsgrove High School",
+    "location": {
+      "address": "School Dr, Bromsgrove B60 1BA",
+      "city": "Bromsgrove",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "B60 1BA",
+      "latitude": 52.3376617,
+      "longitude": -2.0526514
+    },
+    "placeId": "ChIJOxvX3E7rcEgRc69FcE9A_Wk",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Burntwood Leisure Centre",
+    "location": {
+      "address": "High St, Chasetown, Burntwood WS7 3XH",
+      "city": "Burntwood",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WS7 3XH",
+      "latitude": 52.677303699999996,
+      "longitude": -1.9304632
+    },
+    "placeId": "ChIJeXNQIoWgcEgRrYcudSasLnw",
+    "types": [
+      "gym",
+      "swimming_pool",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
   }
 ]
