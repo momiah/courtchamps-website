@@ -62,6 +62,7 @@ interface LadderDocumentData {
   minRank?: number;
   maxPlayers?: number;
   startAtEntrants?: number;
+  eligibilityRadiusMiles?: number;
   seasonStartedAt?: Timestamp | null;
   participantCount?: number;
   prizesDistributed?: boolean;
@@ -100,6 +101,9 @@ const mapLadderDocument = (
   maxPlayers: data.maxPlayers ?? 0,
   ...(typeof data.startAtEntrants === "number"
     ? { startAtEntrants: data.startAtEntrants }
+    : {}),
+  ...(typeof data.eligibilityRadiusMiles === "number"
+    ? { eligibilityRadiusMiles: data.eligibilityRadiusMiles }
     : {}),
   ...(data.seasonStartedAt
     ? { seasonStartedAt: toDate(data.seasonStartedAt) }

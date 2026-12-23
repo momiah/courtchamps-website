@@ -30,6 +30,12 @@
           },
           {
             "/": "/preview/tournament/*"
+          },
+          {
+            "/": "/join/ladder/*"
+          },
+          {
+            "/": "/preview/ladder/*"
           }
         ]
       },
@@ -43,7 +49,9 @@
           "/join/league/*",
           "/preview/league/*",
           "/join/tournament/*",
-          "/preview/tournament/*"
+          "/preview/tournament/*",
+          "/join/ladder/*",
+          "/preview/ladder/*"
         ]
       }
     ]

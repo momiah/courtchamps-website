@@ -19,6 +19,7 @@ import PlayerProfile from "./pages/players/PlayerProfile";
 import DeleteAccount from "./pages/accounts/DeleteAccount";
 import JoinPage from "./pages/join/JoinPage";
 import LadderPreRegistrationJoinPage from "./pages/join/LadderPreRegistrationJoinPage";
+import LadderJoinPage from "./pages/join/LadderJoinPage";
 import ClubJoinPage from "./pages/join/ClubJoinPage";
 import VideoPage from "pages/gameVideos/VideoPage";
 import Login from "./pages/Login";
@@ -67,6 +68,7 @@ function AppShell() {
           path="/join/ladder-pre-registration/:preRegistrationId"
           element={<LadderPreRegistrationJoinPage />}
         />
+        <Route path="/join/ladder/:ladderId" element={<LadderJoinPage />} />
         <Route path="/join/club/:clubId" element={<ClubJoinPage />} />
         <Route
           path="/join/:competitionType/:competitionId"
