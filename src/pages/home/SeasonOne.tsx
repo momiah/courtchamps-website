@@ -28,10 +28,7 @@ import {
 import type { LadderPreRegistration } from "courtchamps-shared/types";
 
 import { ladderTrophies } from "../../assets";
-import {
-  countLadderPreRegistrants,
-  fetchOpenLadderPreRegistrations,
-} from "../../services/ladderPreRegistrations";
+import { fetchOpenLadderPreRegistrations } from "../../services/ladderPreRegistrations";
 
 export const SEASON_ONE_ANCHOR = "season-one";
 
@@ -46,19 +43,7 @@ const palette = {
   panelBorder: "rgba(255, 255, 255, 0.08)",
 };
 
-type OpenLadder = LadderPreRegistration & { registeredCount: number };
-
-const loadOpenLadders = async (): Promise<OpenLadder[]> => {
-  const preRegistrations = await fetchOpenLadderPreRegistrations();
-  return Promise.all(
-    preRegistrations.map(async (preRegistration) => ({
-      ...preRegistration,
-      registeredCount: await countLadderPreRegistrants(
-        preRegistration.preRegistrationId,
-      ).catch(() => 0),
-    })),
-  );
-};
+type OpenLadder = LadderPreRegistration;
 
 const useOpenLadders = () => {
   const [ladders, setLadders] = useState<OpenLadder[]>([]);
@@ -66,7 +51,7 @@ const useOpenLadders = () => {
 
   useEffect(() => {
     let active = true;
-    loadOpenLadders()
+    fetchOpenLadderPreRegistrations()
       .then((found) => {
         if (active) setLadders(found);
       })
@@ -110,11 +95,6 @@ const LadderCard: React.FC<{ ladder: OpenLadder }> = ({ ladder }) => {
         <Pill>
           {ladder.maxPlayers.toLocaleString("en-GB")} {noun} places
         </Pill>
-        {ladder.registeredCount > 0 ? (
-          <Pill>
-            {ladder.registeredCount.toLocaleString("en-GB")} pre-registered
-          </Pill>
-        ) : null}
       </Pills>
       <CardAction>
         View ladder <IoArrowForward />
@@ -432,8 +412,9 @@ const StepGrid = styled.div({
 
 const Step = styled.div({
   display: "flex",
+  flexDirection: "column",
   alignItems: "flex-start",
-  gap: "14px",
+  gap: "12px",
   padding: "18px",
   borderRadius: "16px",
   background: "rgba(0, 162, 255, 0.06)",
@@ -457,7 +438,7 @@ const StepIcon = styled.div({
 const StepTitle = styled.h3({
   fontSize: "1.05rem",
   fontWeight: 700,
-  margin: "2px 0 4px",
+  margin: "0 0 4px",
 });
 
 const StepText = styled.p({
