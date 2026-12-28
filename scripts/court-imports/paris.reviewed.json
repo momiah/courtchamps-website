@@ -1,0 +1,2469 @@
+[
+  {
+    "courtName": "Halle des sports, Complexe sportif de Villarceaux",
+    "location": {
+      "address": "1 Rte de Villejust, 91620 Nozay",
+      "city": "Nozay",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91620",
+      "latitude": 48.663163399999995,
+      "longitude": 2.2377464
+    },
+    "placeId": "ChIJFeNRPKLX5UcRrzHK3OqBt_w",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Complexe Sportif Blaise Pascal",
+    "location": {
+      "address": "4 All. Commandant Guesnet, 77170 Brie-Comte-Robert",
+      "city": "Brie-Comte-Robert",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77170",
+      "latitude": 48.6993897,
+      "longitude": 2.5956202999999998
+    },
+    "placeId": "ChIJ-zWwUCMI5kcRDVugZKTOimw",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Colette Besson",
+    "location": {
+      "address": "47-45 Av. du Clocher, 77176 Savigny-le-Temple",
+      "city": "Savigny-le-Temple",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77176",
+      "latitude": 48.5821641,
+      "longitude": 2.5818924
+    },
+    "placeId": "ChIJ55d2poTl5UcR55G5nT570A4",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Robert Jean",
+    "location": {
+      "address": "10 Rte de Soignolles, 77166 Évry-Grégy-sur-Yerre",
+      "city": "Évry-Grégy-sur-Yerre",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77166",
+      "latitude": 48.652687199999995,
+      "longitude": 2.6404874
+    },
+    "placeId": "ChIJcdSxM_X95UcR8kezBdxv_aM",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase des Pyramides",
+    "location": {
+      "address": "4 Mail de Schenefeld, 78960 Voisins-le-Bretonneux",
+      "city": "Voisins-le-Bretonneux",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78960",
+      "latitude": 48.760243599999995,
+      "longitude": 2.0454974999999997
+    },
+    "placeId": "ChIJKRmS4x-B5kcRezDxiBjG-0A",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Toussaint Louverture Gymnasium",
+    "location": {
+      "address": "117 Rte des Petits Ponts, 93290 Tremblay-en-France",
+      "city": "Tremblay-en-France",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93290",
+      "latitude": 48.9665757,
+      "longitude": 2.5716406
+    },
+    "placeId": "ChIJlT9CA4UW5kcRpUrXCuAj994",
+    "types": [
+      "sports_complex",
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Henri Loison",
+    "location": {
+      "address": "44 Rue de Bourgogne, 77410 Claye-Souilly",
+      "city": "Claye-Souilly",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77410",
+      "latitude": 48.9367101,
+      "longitude": 2.6779564
+    },
+    "placeId": "ChIJ5USIGpAZ5kcRNIGbGonmaAE",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase La Varenne",
+    "location": {
+      "address": "2 Rue de Verdun, 93160 Noisy-le-Grand",
+      "city": "Noisy-le-Grand",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93160",
+      "latitude": 48.8456431,
+      "longitude": 2.534628
+    },
+    "placeId": "ChIJPY6emfAN5kcR_raWGzZBb-M",
+    "types": [
+      "gym",
+      "sports_complex",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase de la Butte",
+    "location": {
+      "address": "85 Rue de Pierrelaye, 95610 Éragny",
+      "city": "Éragny",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95610",
+      "latitude": 49.02165,
+      "longitude": 2.112311
+    },
+    "placeId": "ChIJu-et30z15kcRaPuoYkwBKts",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Pierre De Coubertin",
+    "location": {
+      "address": "D43, 78130 Les Mureaux",
+      "city": "Les Mureaux",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78130",
+      "latitude": 48.9964969,
+      "longitude": 1.9126370000000001
+    },
+    "placeId": "ChIJZ5RNjZGS5kcRSpki-bzZVLc",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Complexe Sportif Fabrice Morgado",
+    "location": {
+      "address": "38 Rue de Sorel, 60460 Précy-sur-Oise",
+      "city": "Précy-sur-Oise",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "60460",
+      "latitude": 49.2126246,
+      "longitude": 2.3767742
+    },
+    "placeId": "ChIJma77VCJP5kcRNCD9rAJuchI",
+    "types": [
+      "sports_complex",
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Descartes",
+    "location": {
+      "address": "2 Av. Descartes, 95230 Soisy-sous-Montmorency",
+      "city": "Soisy-sous-Montmorency",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95230",
+      "latitude": 48.9796438,
+      "longitude": 2.2961285
+    },
+    "placeId": "ChIJpcwcB31o5kcRetXZIODNczg",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Jean-Louis Moulin",
+    "location": {
+      "address": "Rue Montespan, 91000 Évry-Courcouronnes",
+      "city": "Évry-Courcouronnes",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91000",
+      "latitude": 48.633022,
+      "longitude": 2.4334930999999997
+    },
+    "placeId": "ChIJBccNXh_e5UcRdaLkBvLhHVA",
+    "types": [
+      "sports_complex",
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase David Douillet",
+    "location": {
+      "address": "2 Av. du Coudray, 91830 Le Coudray-Montceaux",
+      "city": "Le Coudray-Montceaux",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91830",
+      "latitude": 48.562565899999996,
+      "longitude": 2.4941409
+    },
+    "placeId": "ChIJsWyKuVzm5UcRgG8IPecuA38",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Complexe sportif Raoul Dautry",
+    "location": {
+      "address": "105 Rue de Saint-Gratien, 95120 Ermont",
+      "city": "Ermont",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95120",
+      "latitude": 48.979086800000005,
+      "longitude": 2.2624101
+    },
+    "placeId": "ChIJpbQGWuxn5kcRrmQxq9II5Xw",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase des 18 sous",
+    "location": {
+      "address": "Rue des 18 Sous, 77176 Nandy",
+      "city": "Nandy",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77176",
+      "latitude": 48.5886115,
+      "longitude": 2.5684716
+    },
+    "placeId": "ChIJwQGSefXk5UcRrosTYda1_VA",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Complexe sportif Maurice Solleret (COSEC)",
+    "location": {
+      "address": "61 Rue de Chanteloup, 78510 Triel-sur-Seine",
+      "city": "Triel-sur-Seine",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78510",
+      "latitude": 48.97572830000001,
+      "longitude": 2.0168741999999997
+    },
+    "placeId": "ChIJm4TJXXiM5kcRZeqTCze981Y",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Charles Mildé",
+    "location": {
+      "address": "38 Rue Georges Picquart, 75017 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75017",
+      "latitude": 48.889004199999995,
+      "longitude": 2.3095795999999997
+    },
+    "placeId": "ChIJfQuP-6Rv5kcREGtdjcw3eME",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "association_or_organization",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Racine",
+    "location": {
+      "address": "94 Bd du Général Leclerc, 92110 Clichy",
+      "city": "Clichy",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92110",
+      "latitude": 48.906652799999996,
+      "longitude": 2.3092056
+    },
+    "placeId": "ChIJnfH4CxJv5kcRq0rwwlajJ04",
+    "types": [
+      "sports_complex",
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Complexe Sportif Roger Grosmaire",
+    "location": {
+      "address": "1 Rue Alexandre Boucher, 93410 Vaujours",
+      "city": "Vaujours",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93410",
+      "latitude": 48.9324637,
+      "longitude": 2.5676939
+    },
+    "placeId": "ChIJuS2JzbIW5kcRT-oFYQATaz0",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase David Douillet",
+    "location": {
+      "address": "73 Rue de Lesches, 77700 Coupvray",
+      "city": "Coupvray",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77700",
+      "latitude": 48.897658,
+      "longitude": 2.7867713
+    },
+    "placeId": "ChIJD6o9C7Ad5kcRku8UTY2HZzs",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase des Sablons",
+    "location": {
+      "address": "44 Rue des Sablons, 77400 Saint-Thibault-des-Vignes",
+      "city": "Saint-Thibault-des-Vignes",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77400",
+      "latitude": 48.8574786,
+      "longitude": 2.6716632
+    },
+    "placeId": "ChIJi21Z288a5kcRBbw-87w5ISQ",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Complexe sportif municipal Jean GUIMIER",
+    "location": {
+      "address": "77290 Mitry-Mory",
+      "city": "Mitry-Mory",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77290",
+      "latitude": 48.9723221,
+      "longitude": 2.6473945999999997
+    },
+    "placeId": "ChIJgWTMboAX5kcRfHia9XRJKr4",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Lilian THURAM",
+    "location": {
+      "address": "209 Rue du Général de Gaulle, 95370 Montigny-lès-Cormeilles",
+      "city": "Montigny-lès-Cormeilles",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95370",
+      "latitude": 49.0054434,
+      "longitude": 2.196641
+    },
+    "placeId": "ChIJkfhw9Glh5kcRgy6CpiS61x4",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton 4e - Viking Club Paris",
+    "location": {
+      "address": "5/7 Rue Neuve Saint-Pierre, 75004 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75004",
+      "latitude": 48.8535968,
+      "longitude": 2.3635207
+    },
+    "placeId": "ChIJ6caDSQRx5kcRcLT4EJV8cxE",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "SOSM Badminton Paris",
+    "location": {
+      "address": "10 Rue Pierre Nicole, 75005 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75005",
+      "latitude": 48.8423229,
+      "longitude": 2.3402221
+    },
+    "placeId": "ChIJgfLJQS1x5kcREs2Elaz3NlU",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton association sportive Paris centre Inter Activités",
+    "location": {
+      "address": "9 Rue Bachaumont, 75002 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75002",
+      "latitude": 48.865874999999996,
+      "longitude": 2.3458341
+    },
+    "placeId": "ChIJicySBBhu5kcRxguKws1QVGE",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "SitéBad",
+    "location": {
+      "address": "11 Rue de Candie, 75011 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75011",
+      "latitude": 48.8513831,
+      "longitude": 2.3800190999999997
+    },
+    "placeId": "ChIJ3e-m6xFy5kcRU4PWE2hEW_8",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "BBG 13 Badminton",
+    "location": {
+      "address": "88 Rue de la Glacière, 75013 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75013",
+      "latitude": 48.829964399999994,
+      "longitude": 2.3435126
+    },
+    "placeId": "ChIJgcb5Mg9x5kcRP9SZFLqppUM",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bad’ à Paname (BAP)",
+    "location": {
+      "address": "22 Rue Deparcieux, 75014 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75014",
+      "latitude": 48.835545599999996,
+      "longitude": 2.3257513999999997
+    },
+    "placeId": "ChIJw5ihj7Nx5kcR5FMylwPTWKk",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Racing Club Badminton",
+    "location": {
+      "address": "5 Rue Eblé, 75007 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75007",
+      "latitude": 48.8490596,
+      "longitude": 2.3142887000000005
+    },
+    "placeId": "ChIJYccNOyxx5kcRSPUHXFlcbPc",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Metro Badminton Paris",
+    "location": {
+      "address": "16A Bd de Reuilly, 75012 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75012",
+      "latitude": 48.8385427,
+      "longitude": 2.3917753
+    },
+    "placeId": "ChIJVVV5mGty5kcR7aQ4IoD3I2c",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ACROBAD",
+    "location": {
+      "address": "206 Quai de Valmy, 75010 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75010",
+      "latitude": 48.881683599999995,
+      "longitude": 2.3687567
+    },
+    "placeId": "ChIJYUqIHHZu5kcRN8QVqhFscSs",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton APPL",
+    "location": {
+      "address": "56 Rue de Picpus, 75012 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75012",
+      "latitude": 48.842443200000005,
+      "longitude": 2.3947494
+    },
+    "placeId": "ChIJbVP4iG5y5kcRsMUzPi1nF5g",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "PUC Badminton",
+    "location": {
+      "address": "17 Av. Pierre de Coubertin, 75013 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75013",
+      "latitude": 48.8180714,
+      "longitude": 2.344597
+    },
+    "placeId": "ChIJ5zV5PDpx5kcRLhp5I2KLq5Y",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "BADMINTON LEPIC POPULAIRE PARIS 18",
+    "location": {
+      "address": "6 Espl. Nathalie Sarraute, 75018 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75018",
+      "latitude": 48.8877198,
+      "longitude": 2.3621892000000004
+    },
+    "placeId": "ChIJhdIZp65v5kcRG1yFWTL7o54",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "FUZIONS Badminton",
+    "location": {
+      "address": "110 Rue des Grands Champs, 75020 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75020",
+      "latitude": 48.8515849,
+      "longitude": 2.4079151999999997
+    },
+    "placeId": "ChIJzVy5kt9y5kcRYGFJ4jL9ujE",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Gymnase Rabelais (Gymnase du Badminton)",
+    "location": {
+      "address": "4 Pass. Draeger, 92120 Montrouge",
+      "city": "Montrouge",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92120",
+      "latitude": 48.8188586,
+      "longitude": 2.3219928
+    },
+    "placeId": "ChIJ07iDVKpx5kcRibctObpqHXA",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Association Sportive Badminton House",
+    "location": {
+      "address": "16 Rue de la Fédération, 75015 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75015",
+      "latitude": 48.8546913,
+      "longitude": 2.2905316
+    },
+    "placeId": "ChIJ5RFeeRJw5kcRj4ogF_P2pRk",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Paris 17e - Viking Club Paris",
+    "location": {
+      "address": "61 Rue Cardinet, 75017 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75017",
+      "latitude": 48.8835461,
+      "longitude": 2.3075918
+    },
+    "placeId": "ChIJ6UHP_TBv5kcR1VbaTALMfJ4",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Paris 18eme",
+    "location": {
+      "address": "11 Rue Tristan Tzara, 75018 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75018",
+      "latitude": 48.8950426,
+      "longitude": 2.3643044
+    },
+    "placeId": "ChIJtVTHDrdv5kcRMcRdZhXOffI",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "USCC Badminton",
+    "location": {
+      "address": "84 Rue Curial, 75019 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75019",
+      "latitude": 48.8948946,
+      "longitude": 2.3746074
+    },
+    "placeId": "ChIJo78bu1Bt5kcRkV-qf5vhFtw",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "CSM20 Badminton",
+    "location": {
+      "address": "1 Rue Paul Meurice, 75020 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75020",
+      "latitude": 48.874003099999996,
+      "longitude": 2.4120681999999998
+    },
+    "placeId": "ChIJ3elh3YFt5kcR8Dnd2MXI6ng",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Astoobad - Badminton Paris 17ème",
+    "location": {
+      "address": "22 Rue Jean Leclaire, 75017 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75017",
+      "latitude": 48.896591699999995,
+      "longitude": 2.327323
+    },
+    "placeId": "ChIJcbWmckJv5kcRd68gkRX3w5M",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Cosma Badminton Arcueil",
+    "location": {
+      "address": "Maison des Sportifs, 17 bis Rue Pierre Brossolette, 94110 Arcueil",
+      "city": "Arcueil",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94110",
+      "latitude": 48.8059523,
+      "longitude": 2.3333181
+    },
+    "placeId": "ChIJK-_6IFtx5kcRJPEvlxEYsp0",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton club Badiset",
+    "location": {
+      "address": "27 Rue Marguerite Long, 75017 Paris",
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "75017",
+      "latitude": 48.8920728,
+      "longitude": 2.3030842000000002
+    },
+    "placeId": "ChIJY6OVFHRv5kcRuoydXTTUcRw",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "USMA Badminton",
+    "location": {
+      "address": "7 Rue des Écoles, 93400 Saint-Ouen-sur-Seine",
+      "city": "Saint-Ouen-sur-Seine",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93400",
+      "latitude": 48.911647599999995,
+      "longitude": 2.3357224999999997
+    },
+    "placeId": "ChIJ___P4fFu5kcRVO_gMAD-pik",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Club Badminton Romainville Les Lilas",
+    "location": {
+      "address": "76 Av. de Verdun, 93230 Romainville",
+      "city": "Romainville",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93230",
+      "latitude": 48.8825206,
+      "longitude": 2.4313553
+    },
+    "placeId": "ChIJNZSU7x9t5kcRmvJ-Worcbt4",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "IMBC92",
+    "location": {
+      "address": "92 Rue du Gouverneur Général Éboué, 92130 Issy-les-Moulineaux",
+      "city": "Issy-les-Moulineaux",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92130",
+      "latitude": 48.824306899999996,
+      "longitude": 2.263784
+    },
+    "placeId": "ChIJJY_9CoV65kcR_f4F3LmshnQ",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Auber'Bad - Club de Badminton d'Aubervilliers",
+    "location": {
+      "address": "139 Rue Henri Barbusse, 93300 Aubervilliers",
+      "city": "Aubervilliers",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93300",
+      "latitude": 48.91141160000001,
+      "longitude": 2.3905108
+    },
+    "placeId": "ChIJC3xjJz9s5kcRIfU3Muouh7E",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ESV Badminton 94",
+    "location": {
+      "address": "17-19 All. du Coteau, 94400 Vitry-sur-Seine",
+      "city": "Vitry-sur-Seine",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94400",
+      "latitude": 48.7906495,
+      "longitude": 2.3896897
+    },
+    "placeId": "ChIJq9uOD5Rz5kcRRpA6B5yCOCI",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton de châtillon",
+    "location": {
+      "address": "30 Av. Jeanne et Maurice Dolivet, 92260 Fontenay-aux-Roses",
+      "city": "Fontenay-aux-Roses",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92260",
+      "latitude": 48.7950549,
+      "longitude": 2.2918457
+    },
+    "placeId": "ChIJTYKisr9w5kcRSpdrpSPpRbI",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "360°BAD",
+    "location": {
+      "address": "11 Rue Stendhal, 93500 Pantin",
+      "city": "Pantin",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93500",
+      "latitude": 48.9102203,
+      "longitude": 2.4108039
+    },
+    "placeId": "ChIJfS4gHUdt5kcRl0h1wbE8sEk",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "CAL Badminton",
+    "location": {
+      "address": "42 Ave du Gal de Gaulle, 94240 L'Haÿ-les-Roses",
+      "city": "L'Haÿ-les-Roses",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94240",
+      "latitude": 48.7818794,
+      "longitude": 2.3454535
+    },
+    "placeId": "ChIJ-5_UyU5x5kcRcviA8a3M4vQ",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Club de Courbevoie",
+    "location": {
+      "address": "188 Rue Armand Silvestre, 92400 Courbevoie",
+      "city": "Courbevoie",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92400",
+      "latitude": 48.904471,
+      "longitude": 2.2739856
+    },
+    "placeId": "ChIJDxFBP4Rl5kcR-6JzY_rH9Vs",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Club Sportif de Badminton Asniérois",
+    "location": {
+      "address": "Complexe Sportif Laura Flessel, 91 Bd Voltaire, 92600 Asnières-sur-Seine",
+      "city": "Asnières-sur-Seine",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92600",
+      "latitude": 48.9155805,
+      "longitude": 2.2914971
+    },
+    "placeId": "ChIJxSxufqFv5kcRY0uaLqH35VU",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ASF Badminton",
+    "location": {
+      "address": "10 Pl. du Château Sainte-Barbe, 92260 Fontenay-aux-Roses",
+      "city": "Fontenay-aux-Roses",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92260",
+      "latitude": 48.7904055,
+      "longitude": 2.2906448999999998
+    },
+    "placeId": "ChIJ-RE2A35x5kcR7vobK5RrjHk",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "US Alfortville Badminton",
+    "location": {
+      "address": "All. du 8 Mai 1945, 94140 Alfortville",
+      "city": "Alfortville",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94140",
+      "latitude": 48.7916512,
+      "longitude": 2.4272172
+    },
+    "placeId": "ChIJ2TRGp8dz5kcRlFJql8YSmC8",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Club Suresnois",
+    "location": {
+      "address": "27 Rue des Tourneroches, 92150 Suresnes",
+      "city": "Suresnes",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92150",
+      "latitude": 48.8643931,
+      "longitude": 2.2190054000000003
+    },
+    "placeId": "ChIJlZ_QkM5k5kcRO3aIAYLEpUk",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "CSM section Badminton",
+    "location": {
+      "address": "24 Rue Arnold Géraux, 93450 L'Île-Saint-Denis",
+      "city": "L'Île-Saint-Denis",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93450",
+      "latitude": 48.9406654,
+      "longitude": 2.3381495000000005
+    },
+    "placeId": "ChIJ8e82mxRp5kcRuOIgiFbVBtE",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "AASFresnes Badminton",
+    "location": {
+      "address": "Gymnase Charcot, 64 Av. de la Paix, 94260 Fresnes",
+      "city": "Fresnes",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94260",
+      "latitude": 48.763486799999995,
+      "longitude": 2.3320818
+    },
+    "placeId": "ChIJuyyagsZ25kcR3NakwBQJneA",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ESN BADMINTON",
+    "location": {
+      "address": "75 Av. Pablo Picasso, 92000 Nanterre",
+      "city": "Nanterre",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92000",
+      "latitude": 48.889628699999996,
+      "longitude": 2.221754
+    },
+    "placeId": "ChIJH6ErHcFl5kcRmF-UrebDfWE",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "AC Bobigny Badminton",
+    "location": {
+      "address": "2 Rue de Léningrad, 93000 Bobigny",
+      "city": "Bobigny",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93000",
+      "latitude": 48.905862,
+      "longitude": 2.4667339999999998
+    },
+    "placeId": "ChIJVcU3JjIT5kcRqSIFEvfsqUk",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Choisy Badminton Club 94",
+    "location": {
+      "address": "12 Av. d'Alfortville, 94600 Choisy-le-Roi",
+      "city": "Choisy-le-Roi",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94600",
+      "latitude": 48.768180699999995,
+      "longitude": 2.4158926
+    },
+    "placeId": "ChIJ7dmkuYR05kcRz7GmbP_Vnbs",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "US Créteil Badminton",
+    "location": {
+      "address": "5 Rue d'Estienne d'Orves, 94000 Créteil",
+      "city": "Créteil",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94000",
+      "latitude": 48.7919899,
+      "longitude": 2.4630511999999998
+    },
+    "placeId": "ChIJv9KJl3AN5kcRsx8B6sS4_9w",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "SHADOW16 Badminton",
+    "location": {
+      "address": "38 Rue de Metz, 92000 Nanterre",
+      "city": "Nanterre",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92000",
+      "latitude": 48.9089456,
+      "longitude": 2.2285065
+    },
+    "placeId": "ChIJp_5PqaJl5kcRZthltJ3wpXg",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "BCA92 - Badminton Club Antony 92",
+    "location": {
+      "address": "Rue Soeur Emmanuelle, 92160 Antony",
+      "city": "Antony",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92160",
+      "latitude": 48.7600548,
+      "longitude": 2.2967963
+    },
+    "placeId": "ChIJyVB8IDR35kcR7pdI7UvsZ0w",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Leverdez Badminton",
+    "location": {
+      "address": "11 Av. Marin, 94500 Champigny-sur-Marne",
+      "city": "Champigny-sur-Marne",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94500",
+      "latitude": 48.826774099999994,
+      "longitude": 2.5033094
+    },
+    "placeId": "ChIJ-RwW8z4N5kcRyS8YX1vwdZ0",
+    "types": [
+      "sports_school",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ASBE Badminton Antony Wissous",
+    "location": {
+      "address": "20 Rue Pierre Gilles de Gennes, 92160 Antony",
+      "city": "Antony",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92160",
+      "latitude": 48.7492769,
+      "longitude": 2.3157194
+    },
+    "placeId": "ChIJr2vEcHR35kcRxOfx_Hc4-qo",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "MsBad95",
+    "location": {
+      "address": "8 Rue Jules Ferry, 95360 Montmagny",
+      "city": "Montmagny",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95360",
+      "latitude": 48.9638155,
+      "longitude": 2.3390432000000003
+    },
+    "placeId": "ChIJL26Wsxtp5kcR5VX-KFc1m3o",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Cercle Sportif Badminton Bry",
+    "location": {
+      "address": "11 Rue Félix Faure, 94360 Bry-sur-Marne",
+      "city": "Bry-sur-Marne",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94360",
+      "latitude": 48.835960899999996,
+      "longitude": 2.5195323
+    },
+    "placeId": "ChIJS2AcXZQN5kcRvQxQKaBIPTc",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "USOB-Badminton",
+    "location": {
+      "address": "37 Rue Francis de Pressensé, 95870 Bezons",
+      "city": "Bezons",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95870",
+      "latitude": 48.929260799999994,
+      "longitude": 2.2204002
+    },
+    "placeId": "ChIJ320I9RJl5kcRl2sYEms4QEU",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Villemomble Sport Badminton",
+    "location": {
+      "address": "47bis Av. des Roses, 93250 Villemomble",
+      "city": "Villemomble",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93250",
+      "latitude": 48.8787734,
+      "longitude": 2.5204087
+    },
+    "placeId": "ChIJefYEUkcT5kcRqc9wTNuqzX8",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Club Pavillonnais et Raincéen 93",
+    "location": {
+      "address": "3 All. de Berlin, 93320 Les Pavillons-sous-Bois",
+      "city": "Les Pavillons-sous-Bois",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93320",
+      "latitude": 48.916118,
+      "longitude": 2.5026983
+    },
+    "placeId": "ChIJ-68x1hgT5kcR4nIj9ut_YiQ",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Club Blanc-Mesnilois Badminton - CBM93",
+    "location": {
+      "address": "14 Av. Charles de Gaulle, 93150 Le Blanc-Mesnil",
+      "city": "Le Blanc-Mesnil",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93150",
+      "latitude": 48.9454718,
+      "longitude": 2.4670381
+    },
+    "placeId": "ChIJZ5va3_AV5kcRcZoZJZQ0w1Y",
+    "types": [
+      "sports_club",
+      "sports_complex",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Noceen Badminton Club - NBC93 - Club de badminton",
+    "location": {
+      "address": "Parking du gymnase Henri Deglane, 93330 Neuilly-sur-Marne",
+      "city": "Neuilly-sur-Marne",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93330",
+      "latitude": 48.86844,
+      "longitude": 2.5378027
+    },
+    "placeId": "ChIJq6kGqkgT5kcRw2Zcn5pTH-E",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "FDV Livry-Gargan",
+    "location": {
+      "address": "72-82 Bd Maurice Berteaux, 93190 Livry-Gargan",
+      "city": "Livry-Gargan",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93190",
+      "latitude": 48.9177889,
+      "longitude": 2.5148183
+    },
+    "placeId": "ChIJk7tokzgT5kcRQRfmmCqcXYM",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "RAC Badminton",
+    "location": {
+      "address": "93 Av. de l'Empereur, 92500 Rueil-Malmaison",
+      "city": "Rueil-Malmaison",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "92500",
+      "latitude": 48.8469652,
+      "longitude": 2.1488955
+    },
+    "placeId": "ChIJZenSt9t85kcRsG4Piovd-kw",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Smash Club USM Gagny",
+    "location": {
+      "address": "2 Chem. de Montguichet, 93220 Gagny",
+      "city": "Gagny",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93220",
+      "latitude": 48.880603199999996,
+      "longitude": 2.5474954
+    },
+    "placeId": "ChIJV4l5uScS5kcR5tESmafsG-Y",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "CDBVO",
+    "location": {
+      "address": "106 Rue des Bussys, 95600 Eaubonne",
+      "city": "Eaubonne",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95600",
+      "latitude": 48.978041499999996,
+      "longitude": 2.2807296
+    },
+    "placeId": "ChIJ33rxrixm5kcRhEK41ExUXRs",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "VERSAILLES BADMINTON",
+    "location": {
+      "address": "33 Rue Henri Simon, 78000 Versailles",
+      "city": "Versailles",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78000",
+      "latitude": 48.808007499999995,
+      "longitude": 2.1484872999999998
+    },
+    "placeId": "ChIJE2L8tEF85kcRGfxl7tHwnRE",
+    "types": [
+      "sports_complex",
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Le Volant Arnouville Gonesse",
+    "location": {
+      "address": "64 Rue Robert Schuman, 95400 Arnouville",
+      "city": "Arnouville",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95400",
+      "latitude": 48.9880314,
+      "longitude": 2.4220232999999998
+    },
+    "placeId": "ChIJbySnHVxq5kcRf4tUAVI-q70",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ermont Badminton Club",
+    "location": {
+      "address": "100 Rue Louis Savoie, 95120 Ermont",
+      "city": "Ermont",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95120",
+      "latitude": 48.991860499999994,
+      "longitude": 2.2588011
+    },
+    "placeId": "ChIJl1sdy7tn5kcRFOE8koegbys",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "BADPAD",
+    "location": {
+      "address": "16 Rue du Dr Jean Charcot, 91420 Morangis",
+      "city": "Morangis",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91420",
+      "latitude": 48.6943535,
+      "longitude": 2.3377681999999997
+    },
+    "placeId": "ChIJN9TRzgPZ5UcRS3sl8jMBQWw",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Union Sportive de Palaiseau Badminton",
+    "location": {
+      "address": "43 Rue George Sand, 91120 Palaiseau",
+      "city": "Palaiseau",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91120",
+      "latitude": 48.7073135,
+      "longitude": 2.243951
+    },
+    "placeId": "ChIJkaJeb3B55kcRs8wUCheHn0E",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bad Squirrel Savigny",
+    "location": {
+      "address": "66 Av. Jean Chevreuil, 91600 Savigny-sur-Orge",
+      "city": "Savigny-sur-Orge",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91600",
+      "latitude": 48.6880032,
+      "longitude": 2.3592174999999997
+    },
+    "placeId": "ChIJAQA0CFLf5UcRsNaF_BrdwFY",
+    "types": [
+      "non_profit_organization",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Club de badminton de Coubron",
+    "location": {
+      "address": "93470 Coubron",
+      "city": "Coubron",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "93470",
+      "latitude": 48.913013199999995,
+      "longitude": 2.585042
+    },
+    "placeId": "ChIJS2V9DAAR5kcR16cQITZOKLA",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Le Volant Salucéen",
+    "location": {
+      "address": "Gymnase Pablo PICASSO, 9 Rue du Pont Neuf, 91160 Saulx-les-Chartreux",
+      "city": "Saulx-les-Chartreux",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91160",
+      "latitude": 48.6933016,
+      "longitude": 2.2815148
+    },
+    "placeId": "ChIJWVbXxAvY5UcR_8rEVeImJVg",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Chelles badminton",
+    "location": {
+      "address": "Av. Claude Bernard 97-67, 77500 Chelles",
+      "city": "Chelles",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77500",
+      "latitude": 48.9047951,
+      "longitude": 2.5936323
+    },
+    "placeId": "ChIJX-ZGmPkR5kcRFNhx98cBK4o",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Draveil Badminton Club",
+    "location": {
+      "address": "Mairie (siege social des associations, 3 Av. de Villiers, 91210 Draveil",
+      "city": "Draveil",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91210",
+      "latitude": 48.681922799999995,
+      "longitude": 2.4051679
+    },
+    "placeId": "ChIJ0xn-rZHf5UcRuB7G13DDje4",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Amicale Laïque de Villecresnes Badminton",
+    "location": {
+      "address": "Hôtel de ville, Place Charles de Gaulle, 94440 Villecresnes",
+      "city": "Villecresnes",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "94440",
+      "latitude": 48.720478,
+      "longitude": 2.5310419
+    },
+    "placeId": "ChIJdUb4PiYK5kcRJwJVYS0xZUo",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Les As du Volant Taverny, St leu",
+    "location": {
+      "address": "1 Rue des Écoles, 95150 Taverny",
+      "city": "Taverny",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95150",
+      "latitude": 49.011398799999995,
+      "longitude": 2.2055251
+    },
+    "placeId": "ChIJR62IhmFn5kcRuvNB_gn6THo",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Morsang Sur Orge Badminton",
+    "location": {
+      "address": "Gymnase René rousseau, 91390 Morsang-sur-Orge",
+      "city": "Morsang-sur-Orge",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91390",
+      "latitude": 48.6496839,
+      "longitude": 2.3475082
+    },
+    "placeId": "ChIJGe6zxS_f5UcR5XkPqgHVq1o",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "USEE Badminton",
+    "location": {
+      "address": "90 Bis Rue de Paris, 95720 Le Mesnil-Aubry",
+      "city": "Le Mesnil-Aubry",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95720",
+      "latitude": 49.054593999999994,
+      "longitude": 2.397948
+    },
+    "placeId": "ChIJX019cSJC5kcRVf6CRJAmXMs",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Club Bessancourtois",
+    "location": {
+      "address": "GYMNASE, 95550 Bessancourt",
+      "city": "Bessancourt",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95550",
+      "latitude": 49.0380012,
+      "longitude": 2.2163333
+    },
+    "placeId": "ChIJeZRppuld5kcRkb_5kZExghA",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Club BAD HR",
+    "location": {
+      "address": "9 Av. des Droits de l'Homme, 78260 Achères",
+      "city": "Achères",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78260",
+      "latitude": 48.9508614,
+      "longitude": 2.0644662
+    },
+    "placeId": "ChIJke2bwS2K5kcRU_sVIjV0mMk",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "SoisyBad Association",
+    "location": {
+      "address": "Gymnase des Meillottes, 1 Rue de l'Ermitage, 91450 Soisy-sur-Seine",
+      "city": "Soisy-sur-Seine",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91450",
+      "latitude": 48.6514872,
+      "longitude": 2.4575426
+    },
+    "placeId": "ChIJ-U53QIrg5UcRHawMSuJFYHY",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Poissy Badminton Club",
+    "location": {
+      "address": "Halle des Sports, Rue de Beauregard, 78300 Poissy",
+      "city": "Poissy",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78300",
+      "latitude": 48.9203676,
+      "longitude": 2.0393584
+    },
+    "placeId": "ChIJt-SrBTGU5kcRbhqo78eeE34",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "BADMINTON CHAMBOURCY",
+    "location": {
+      "address": "5 Rue du Mur du Parc, 78420 Chambourcy",
+      "city": "Chambourcy",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78420",
+      "latitude": 48.907505699999994,
+      "longitude": 2.0310272
+    },
+    "placeId": "ChIJocrm1yOJ5kcRyrl_n1Arr6c",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "PLM Bad Conflans",
+    "location": {
+      "address": "Chem. des Grandes Terres, 78700 Conflans-Sainte-Honorine",
+      "city": "Conflans-Sainte-Honorine",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78700",
+      "latitude": 49.0118435,
+      "longitude": 2.1205977
+    },
+    "placeId": "ChIJvU52VgVg5kcRChczP4uLd18",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Les Fous du Volant",
+    "location": {
+      "address": "Maison Des Associations, 4 Rue de Combs-la-Ville, 91480 Quincy-sous-Sénart",
+      "city": "Quincy-sous-Sénart",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91480",
+      "latitude": 48.6716173,
+      "longitude": 2.5387519
+    },
+    "placeId": "ChIJr60uhBji5UcRL6p6A-RNa1o",
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "TC Lagny Badminton",
+    "location": {
+      "address": "Pl. du 19 Mars 1962, 77400 Lagny-sur-Marne",
+      "city": "Lagny-sur-Marne",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77400",
+      "latitude": 48.8680336,
+      "longitude": 2.7112705999999998
+    },
+    "placeId": "ChIJt9muAwAb5kcRz0k5V4jsz1A",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bretibad",
+    "location": {
+      "address": "12 Bd de la République, 91220 Brétigny-sur-Orge",
+      "city": "Brétigny-sur-Orge",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91220",
+      "latitude": 48.606697,
+      "longitude": 2.3057430000000005
+    },
+    "placeId": "ChIJW__qbNLb5UcRw_ZVgQJS4pQ",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ASV badminton",
+    "location": {
+      "address": "Centre sportif ASV Badminton, Rue du Pré aux Moutons, 78670 Villennes-sur-Seine",
+      "city": "Villennes-sur-Seine",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78670",
+      "latitude": 48.9360048,
+      "longitude": 1.9914588999999998
+    },
+    "placeId": "ChIJn3P-eKKO5kcR2skSEz3OCGM",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Club de Badminton Seine Essonne",
+    "location": {
+      "address": "COSEC, All. du Basilic, 91250 Saint-Germain-lès-Corbeil",
+      "city": "Saint-Germain-lès-Corbeil",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91250",
+      "latitude": 48.6181907,
+      "longitude": 2.4943523000000005
+    },
+    "placeId": "ChIJq8Vndkzh5UcRYckof_ZOfqE",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "BSG Badminton",
+    "location": {
+      "address": "Complexe Sportif Laura FLESSEL, 15 Boulevard des 100 Arpents, 77600 Bussy-Saint-Georges",
+      "city": "Bussy-Saint-Georges",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77600",
+      "latitude": 48.844049,
+      "longitude": 2.7377529999999997
+    },
+    "placeId": "ChIJa-ITBswE5kcRoPuQUgGh6jw",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Marlybad",
+    "location": {
+      "address": "Rue Marcel Petit, 95670 Marly-la-Ville",
+      "city": "Marly-la-Ville",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95670",
+      "latitude": 49.087626799999995,
+      "longitude": 2.5055397999999998
+    },
+    "placeId": "ChIJh4oLEG4_5kcRo2rn1n9GhMk",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Saint Germain lès Arpajon Badminton - ASSGA BAD",
+    "location": {
+      "address": "Gymnase Louis Babin, Rte de Leuville, 91180 Saint-Germain-lès-Arpajon",
+      "city": "Saint-Germain-lès-Arpajon",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91180",
+      "latitude": 48.6041524,
+      "longitude": 2.2567397
+    },
+    "placeId": "ChIJBQICf6fQ5UcRklnGvgczjNc",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Association sportive Luzarches Badminton",
+    "location": {
+      "address": "8 Rue de la Pommeraye, 95270 Luzarches",
+      "city": "Luzarches",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95270",
+      "latitude": 49.107634,
+      "longitude": 2.4254797
+    },
+    "placeId": "ChIJA-fCDtFH5kcRk2LS7Ea8BK0",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ASBV, Association de Badminton de Villabé",
+    "location": {
+      "address": "Gymnase le Bras de Fer, Chemin des Bas Cornus, 91100 Villabé",
+      "city": "Villabé",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91100",
+      "latitude": 48.590495999999995,
+      "longitude": 2.451753
+    },
+    "placeId": "ChIJuWWuM2rn5UcR8w4Y4D9rrUk",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Moussy le Neuf Badminton",
+    "location": {
+      "address": "salle complexe du chêne - half-court, Rue Cléret, 77230 Moussy-le-Neuf",
+      "city": "Moussy-le-Neuf",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77230",
+      "latitude": 49.065792599999995,
+      "longitude": 2.6066458
+    },
+    "placeId": "ChIJsyttNwA95kcRcRRXM8sVZ3k",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Elancourt Les Volants",
+    "location": {
+      "address": "Av. de la Petite Villedieu, 78990 Élancourt",
+      "city": "Élancourt",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78990",
+      "latitude": 48.762139999999995,
+      "longitude": 1.961315
+    },
+    "placeId": "ChIJfQ0T8ZqD5kcRUe1WNJKLTs4",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Saint Witz",
+    "location": {
+      "address": "salle Pierre Salvi, Rue de Paris, 95470 Saint-Witz",
+      "city": "Saint-Witz",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95470",
+      "latitude": 49.089247099999994,
+      "longitude": 2.5624821
+    },
+    "placeId": "ChIJc3M9E30_5kcRWW2m-nH5MRA",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ASE Egly Badminton",
+    "location": {
+      "address": "Rue Théophile le Tiec, 91520 Égly",
+      "city": "Égly",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91520",
+      "latitude": 48.579356999999995,
+      "longitude": 2.2359847
+    },
+    "placeId": "ChIJQQnifxXR5UcR4fJHtlgj7bY",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Club Les Volants de Cergy",
+    "location": {
+      "address": "12 All. des Petits Pains, 95000 Cergy",
+      "city": "Cergy",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95000",
+      "latitude": 49.047713699999996,
+      "longitude": 2.0341872999999997
+    },
+    "placeId": "ChIJ5wuDQ5f05kcRVirwUmKg8oU",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "SCGT Badminton",
+    "location": {
+      "address": "Rue de Paris, 77220 Gretz-Armainvilliers",
+      "city": "Gretz-Armainvilliers",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77220",
+      "latitude": 48.739049099999995,
+      "longitude": 2.7461010999999997
+    },
+    "placeId": "ChIJ9RkF2RAB5kcRAZ8wLfcyVJ0",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "association_or_organization",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Club Vert Le Grand",
+    "location": {
+      "address": "Imp. du Stade, 91810 Vert-le-Grand",
+      "city": "Vert-le-Grand",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "91810",
+      "latitude": 48.5681204,
+      "longitude": 2.3617312
+    },
+    "placeId": "ChIJXcoyPgrd5UcRXHCic-m_67Y",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Loisir Presles",
+    "location": {
+      "address": "6 Rue Abel Leblanc, 77220 Presles-en-Brie",
+      "city": "Presles-en-Brie",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77220",
+      "latitude": 48.7149566,
+      "longitude": 2.741376
+    },
+    "placeId": "ChIJeQ0HaHIB5kcRUt-5IJMGxpQ",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Badminton Club de Menucourt",
+    "location": {
+      "address": "7 All. de la Plaine, 95180 Menucourt",
+      "city": "Menucourt",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "95180",
+      "latitude": 49.0271204,
+      "longitude": 1.9811568
+    },
+    "placeId": "ChIJWYdHCDHz5kcRKaXVc5rMI2o",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Chambly badminton",
+    "location": {
+      "address": "Rue Jacques Prévert, 60230 Chambly",
+      "city": "Chambly",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "60230",
+      "latitude": 49.171988,
+      "longitude": 2.2618229999999997
+    },
+    "placeId": "ChIJqylfR3Nb5kcRUSXCRM_8OMI",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "MBA - Club de Badminton",
+    "location": {
+      "address": "78580 Maule",
+      "city": "Maule",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "78580",
+      "latitude": 48.904710599999994,
+      "longitude": 1.8602219000000002
+    },
+    "placeId": "ChIJUxUWFgCR5kcRwbGmHcdZbJs",
+    "types": [
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Chantilly Gouvieux Badminton Club",
+    "location": {
+      "address": "Rte des Bourgognes, 60500 Chantilly",
+      "city": "Chantilly",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "60500",
+      "latitude": 49.20242100000001,
+      "longitude": 2.468645
+    },
+    "placeId": "ChIJ0Qi2a-FJ5kcRH2IEtX2m8sI",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "sports_club",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "ASNB Badminton",
+    "location": {
+      "address": "Chem. de Crécy, 77100 Nanteuil-lès-Meaux",
+      "city": "Nanteuil-lès-Meaux",
+      "country": "France",
+      "countryCode": "FR",
+      "postCode": "77100",
+      "latitude": 48.9258703,
+      "longitude": 2.8843292999999997
+    },
+    "placeId": "ChIJByEfwDKh6EcRUJA1N84StVM",
+    "types": [
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  }
+]
