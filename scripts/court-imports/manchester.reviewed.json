@@ -1,0 +1,1933 @@
+[
+  {
+    "courtName": "Sugden Sports Centre",
+    "location": {
+      "address": "114 Grosvenor St, Manchester M1 7HL",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M1 7HL",
+      "latitude": 53.4711565,
+      "longitude": -2.2363113
+    },
+    "placeId": "ChIJGRuiE5Oxe0gRNCsPUeH9ECE",
+    "types": [
+      "fitness_center",
+      "gym",
+      "sports_complex",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Trinity Sports Centre",
+    "location": {
+      "address": "Cambridge St, Hulme, Manchester M15 6HP",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M15 6HP",
+      "latitude": 53.4650628,
+      "longitude": -2.2389121999999997
+    },
+    "placeId": "ChIJOXmAF1uxe0gRXIsjtG5gzvs",
+    "types": [
+      "sports_club",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Moss Side Leisure Centre",
+    "location": {
+      "address": "Library & Leisure Centre, Hulme High St, Hulme, Manchester M15 5NN",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M15 5NN",
+      "latitude": 53.460813599999994,
+      "longitude": -2.2480706
+    },
+    "placeId": "ChIJ_S4fOvexe0gRFmC4DKC644c",
+    "types": [
+      "fitness_center",
+      "swimming_pool",
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "University of Salford Sports Centre",
+    "location": {
+      "address": "The Crescent, The University of Salford, University Rd, Salford M5 4WT",
+      "city": "Salford",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M5 4WT",
+      "latitude": 53.48953,
+      "longitude": -2.2734597
+    },
+    "placeId": "ChIJhfdEFi-ue0gRKyphQ1ObeD8",
+    "types": [
+      "sports_complex",
+      "swimming_pool",
+      "gym",
+      "sports_club",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Denmark Road Sports Centre",
+    "location": {
+      "address": "120 Denmark Rd, Manchester M15 6FG",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M15 6FG",
+      "latitude": 53.4605153,
+      "longitude": -2.2345992999999997
+    },
+    "placeId": "ChIJeWCTifSxe0gRrmnTaZA9DmA",
+    "types": [
+      "sports_complex",
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ardwick Sports Hall",
+    "location": {
+      "address": "225 Stockport Rd, Manchester M12 4DY",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M12 4DY",
+      "latitude": 53.46442030000001,
+      "longitude": -2.2120275
+    },
+    "placeId": "ChIJ10z1-YKxe0gRxZwUXrIk0XM",
+    "types": [
+      "sports_complex",
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Oasis Academy MediaCityUK",
+    "location": {
+      "address": "King William St, Salford M50 3UQ",
+      "city": "Salford",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M50 3UQ",
+      "latitude": 53.475808,
+      "longitude": -2.283741
+    },
+    "placeId": "ChIJG6tdn1aue0gRM9JFBrXqX1o",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Manchester Communication Academy",
+    "location": {
+      "address": "2 Silchester Dr, Manchester M40 8NT",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M40 8NT",
+      "latitude": 53.502676699999995,
+      "longitude": -2.2164665
+    },
+    "placeId": "ChIJu0NCfVWwe0gR3P7L6TVM-NM",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Dean Trust Ardwick",
+    "location": {
+      "address": "345 Stockport Rd, Longsight, Manchester M13 0LF",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M13 0LF",
+      "latitude": 53.462326999999995,
+      "longitude": -2.2087312999999997
+    },
+    "placeId": "ChIJVVWVy3ixe0gRIs6-Ei7hpyg",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Abraham Moss Library & Leisure Centre",
+    "location": {
+      "address": "140 Crescent Rd, Crumpsall, Manchester M8 5UF",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M8 5UF",
+      "latitude": 53.5114587,
+      "longitude": -2.2361724
+    },
+    "placeId": "ChIJE9dBQ0awe0gR_SQGxy_awsc",
+    "types": [
+      "sauna",
+      "fitness_center",
+      "library",
+      "swimming_pool",
+      "sports_school",
+      "spa",
+      "gym",
+      "public_bath",
+      "sports_complex",
+      "sports_club",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "association_or_organization",
+      "service",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Manchester College Openshaw Campus",
+    "location": {
+      "address": "Ashton Old Rd, Openshaw, Manchester M11 2WH",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M11 2WH",
+      "latitude": 53.4728022,
+      "longitude": -2.1892814
+    },
+    "placeId": "ChIJecpiSwixe0gRA3wmCLKgGo8",
+    "types": [
+      "sports_club",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Platt Lane Sports Complex",
+    "location": {
+      "address": "Platt Lane Complex, Yew Tree Rd, Fallowfield, Manchester M14 7UU",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M14 7UU",
+      "latitude": 53.44784920000001,
+      "longitude": -2.2287798999999997
+    },
+    "placeId": "ChIJJwaqhiOye0gRKPea1Gy8m9c",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "William Hulme's Grammar School",
+    "location": {
+      "address": "Spring Bridge Rd, Manchester M16 8PR",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M16 8PR",
+      "latitude": 53.44601,
+      "longitude": -2.2477294000000003
+    },
+    "placeId": "ChIJ394bXQCze0gRtgEQx3z3HrE",
+    "types": [
+      "sports_club",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Belle Vue Sports Village",
+    "location": {
+      "address": "Belle Vue Leisure Centre, Kirkmanshulme Ln, Manchester M12 4TF",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M12 4TF",
+      "latitude": 53.4600188,
+      "longitude": -2.1908735999999998
+    },
+    "placeId": "ChIJIY8WnBmxe0gR_3gaSRw512w",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Stretford Sports Village",
+    "location": {
+      "address": "Chester Centre, Great Stone Rd., Old Trafford, Stretford, Manchester M32 0ZS",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M32 0ZS",
+      "latitude": 53.4584523,
+      "longitude": -2.2929036
+    },
+    "placeId": "ChIJawoPV3Sue0gRtvPTWfpnOu4",
+    "types": [
+      "fitness_center",
+      "swimming_pool",
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Talbot Centre",
+    "location": {
+      "address": "Great Stone Rd., Stretford, Manchester M32 0XA",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M32 0XA",
+      "latitude": 53.4561576,
+      "longitude": -2.2927350000000004
+    },
+    "placeId": "ChIJwUUrUneue0gRgRkQHaB5fGE",
+    "types": [
+      "fitness_center",
+      "gym",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Armitage Sports Centre",
+    "location": {
+      "address": "Moseley Rd., Fallowfield, Manchester M14 6PA",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M14 6PA",
+      "latitude": 53.443791499999996,
+      "longitude": -2.2120333
+    },
+    "placeId": "ChIJP_PgNTKye0gRJTu_e6J6KXM",
+    "types": [
+      "sports_complex",
+      "gym",
+      "event_venue",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "service",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "All Hallows RC High School",
+    "location": {
+      "address": "150 Eccles Old Rd, Salford M6 8AA",
+      "city": "Salford",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M6 8AA",
+      "latitude": 53.4912731,
+      "longitude": -2.3147398999999997
+    },
+    "placeId": "ChIJ4b9_gp2ve0gRthbx1EtLmss",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Chorlton High School",
+    "location": {
+      "address": "Chorlton High School, Nell Ln, Chorlton-cum-Hardy, Manchester M21 7SL",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M21 7SL",
+      "latitude": 53.4363874,
+      "longitude": -2.2645594
+    },
+    "placeId": "ChIJhwRJ_vSte0gR1iwIZcs_IAY",
+    "types": [
+      "secondary_school",
+      "point_of_interest",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Co-op Academy Manchester",
+    "location": {
+      "address": "Plant Hill Rd, Higher Blackley, Manchester M9 0WQ",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M9 0WQ",
+      "latitude": 53.5295448,
+      "longitude": -2.2220025
+    },
+    "placeId": "ChIJvXdXiGOwe0gRgc6uZzcygyE",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Energy Box",
+    "location": {
+      "address": "Crossley Rd, Levenshulme, Manchester M19 1FS",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M19 1FS",
+      "latitude": 53.4372915,
+      "longitude": -2.1947122
+    },
+    "placeId": "ChIJI2Mwb0ize0gRFs6snFtaCNU",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Fairfield High School for Girls",
+    "location": {
+      "address": "Fairfield Ave, Droylsden, Manchester M43 6AB",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M43 6AB",
+      "latitude": 53.475116,
+      "longitude": -2.150841
+    },
+    "placeId": "ChIJYS3_wLa2e0gR6-cTM0H80dQ",
+    "types": [
+      "university",
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Wright Robinson Leisure",
+    "location": {
+      "address": "Abbey Hey Ln, Gorton, Manchester M18 8RL",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M18 8RL",
+      "latitude": 53.4665165,
+      "longitude": -2.1511282
+    },
+    "placeId": "ChIJAZJ9Kay2e0gREHiO_0qyMmA",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Eccles Leisure Centre",
+    "location": {
+      "address": "3A Barton Ln, Eccles, Manchester M30 0DD",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M30 0DD",
+      "latitude": 53.4819492,
+      "longitude": -2.3388831999999997
+    },
+    "placeId": "ChIJu6H29cGxe0gRz95jcWGukxE",
+    "types": [
+      "swimming_pool",
+      "sports_school",
+      "gym",
+      "sports_complex",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Heys School",
+    "location": {
+      "address": "School, The Heys, Heys Rd, Prestwich, Manchester M25 1JZ",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M25 1JZ",
+      "latitude": 53.534818699999995,
+      "longitude": -2.2769431
+    },
+    "placeId": "ChIJqe-S0kqle0gRdwWHaLm0pj4",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Lostock High School",
+    "location": {
+      "address": "Selby Rd, Stretford, Manchester M32 9PL",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M32 9PL",
+      "latitude": 53.454369199999995,
+      "longitude": -2.330551
+    },
+    "placeId": "ChIJn6-8bSese0gR3oKU7URCqBg",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Oldham Active - Failsworth Sports Centre",
+    "location": {
+      "address": "Brierley Ave, Failsworth, Manchester M35 9HA",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M35 9HA",
+      "latitude": 53.5072694,
+      "longitude": -2.1480025
+    },
+    "placeId": "ChIJDU5D-iW3e0gRsgQGku3wkzk",
+    "types": [
+      "sports_school",
+      "gym",
+      "sports_complex",
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Beactive Urmston",
+    "location": {
+      "address": "Kingsway Park, Urmston, Manchester M41 7FJ",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M41 7FJ",
+      "latitude": 53.4577245,
+      "longitude": -2.3428171
+    },
+    "placeId": "ChIJM1lEYZeve0gRXHJ0Cn2B4DA",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Parrenthorn High School Sports Centre",
+    "location": {
+      "address": "Whitefield, Manchester M25 2BW",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M25 2BW",
+      "latitude": 53.544594200000006,
+      "longitude": -2.2625318
+    },
+    "placeId": "ChIJ4c6AMb-7e0gR604-9BmejlQ",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Life Leisure Houldsworth Village",
+    "location": {
+      "address": "Broadstone Rd, Reddish, Stockport SK5 7AT",
+      "city": "Stockport",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK5 7AT",
+      "latitude": 53.4336208,
+      "longitude": -2.1644833
+    },
+    "placeId": "ChIJuS1FAo2ze0gRc9GIwZeXwVc",
+    "types": [
+      "gym",
+      "fitness_center",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Club Priestnall",
+    "location": {
+      "address": "Priestnall Rd, Stockport SK4 3HR",
+      "city": "Stockport",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK4 3HR",
+      "latitude": 53.417530799999994,
+      "longitude": -2.2007121
+    },
+    "placeId": "ChIJR2rEcKmze0gRiD31IWyFWn0",
+    "types": [
+      "fitness_center",
+      "gym",
+      "athletic_field",
+      "sports_complex",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Swinton and Pendlebury Leisure Centre",
+    "location": {
+      "address": "Cromwell Rd, Swinton, Manchester M27 9SZ",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M27 9SZ",
+      "latitude": 53.5163027,
+      "longitude": -2.341088
+    },
+    "placeId": "ChIJJRw3qhWve0gRAthivun8R40",
+    "types": [
+      "swimming_pool",
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Sale Leisure Centre",
+    "location": {
+      "address": "Broad Rd, Sale M33 2AL",
+      "city": "Sale",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M33 2AL",
+      "latitude": 53.4248601,
+      "longitude": -2.3159513000000005
+    },
+    "placeId": "ChIJC4Brqk2se0gRbMZkjuwxMwc",
+    "types": [
+      "fitness_center",
+      "swimming_pool",
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Middleton Arena",
+    "location": {
+      "address": "Lance Corporal Joel Halliwell VC Way, Middleton, Manchester M24 1AG",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M24 1AG",
+      "latitude": 53.5497285,
+      "longitude": -2.1949788
+    },
+    "placeId": "ChIJp2hFBnO6e0gRiDKlIn738QU",
+    "types": [
+      "sports_complex",
+      "movie_theater",
+      "live_music_venue",
+      "swimming_pool",
+      "gym",
+      "performing_arts_theater",
+      "cafe",
+      "event_venue",
+      "sports_activity_location",
+      "food",
+      "point_of_interest",
+      "health",
+      "service",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Active Oxford Park",
+    "location": {
+      "address": "Pottinger St, Ashton-under-Lyne OL7 0PW",
+      "city": "Ashton-under-Lyne",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL7 0PW",
+      "latitude": 53.4782205,
+      "longitude": -2.1085898
+    },
+    "placeId": "ChIJqfSDjIq2e0gRrexvPqcMb7w",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Unsworth Academy",
+    "location": {
+      "address": "Parr Ln, Unsworth, Bury BL9 8LP",
+      "city": "Bury",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "BL9 8LP",
+      "latitude": 53.560618399999996,
+      "longitude": -2.270968
+    },
+    "placeId": "ChIJsdsU30qle0gRKaIQWixcrgQ",
+    "types": [
+      "point_of_interest",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Brinnington Park Leisure Complex",
+    "location": {
+      "address": "Northumberland Rd, Brinnington, Stockport SK5 8LS",
+      "city": "Stockport",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK5 8LS",
+      "latitude": 53.4283571,
+      "longitude": -2.1367442999999997
+    },
+    "placeId": "ChIJo5x80W60e0gRNt2nas6RfSU",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "St Thomas More RC College",
+    "location": {
+      "address": "Town Ln, Denton, Manchester M34 6AF",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M34 6AF",
+      "latitude": 53.450145400000004,
+      "longitude": -2.1146077
+    },
+    "placeId": "ChIJixsHmf6ve0gR1-6ck06MMgo",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Salford City Academy",
+    "location": {
+      "address": "Northfleet Rd, Peel Green, Eccles, Manchester M30 7PQ",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M30 7PQ",
+      "latitude": 53.4793958,
+      "longitude": -2.3808496999999997
+    },
+    "placeId": "ChIJccVq4jape0gRaM3ptP-5kpI",
+    "types": [
+      "secondary_school",
+      "primary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Radclyffe Athletics Centre",
+    "location": {
+      "address": "Hunt Ln, Chadderton, Oldham OL9 0LS",
+      "city": "Oldham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL9 0LS",
+      "latitude": 53.5438801,
+      "longitude": -2.1535537
+    },
+    "placeId": "ChIJIZKV21e3e0gR5GqjUdhMQcU",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Move Urmston",
+    "location": {
+      "address": "Leisure Centre, Bowfell Rd, Urmston, Manchester M41 5RR",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M41 5RR",
+      "latitude": 53.4501997,
+      "longitude": -2.3711496999999997
+    },
+    "placeId": "ChIJ60JG_P6re0gReDySnN0ehno",
+    "types": [
+      "fitness_center",
+      "gym",
+      "swimming_pool",
+      "sports_club",
+      "school",
+      "sports_activity_location",
+      "health",
+      "educational_institution",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Dean Trust Fitness & Leisure",
+    "location": {
+      "address": "Ashton on Mersey School, Cecil Ave, Sale M33 5BP",
+      "city": "Sale",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M33 5BP",
+      "latitude": 53.4196586,
+      "longitude": -2.3406708
+    },
+    "placeId": "ChIJo5cWD2ese0gRYYYgZsGpN3c",
+    "types": [
+      "fitness_center",
+      "gym",
+      "athletic_field",
+      "sports_school",
+      "sports_complex",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Life Leisure Avondale",
+    "location": {
+      "address": "Heathbank Rd, Cheadle Heath, Stockport SK3 0UP",
+      "city": "Stockport",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK3 0UP",
+      "latitude": 53.4009602,
+      "longitude": -2.1826551
+    },
+    "placeId": "ChIJXWJWsBOze0gRUS-knjtZQy4",
+    "types": [
+      "fitness_center",
+      "gym",
+      "swimming_pool",
+      "school",
+      "sports_activity_location",
+      "health",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Cardinal Langley RC High School",
+    "location": {
+      "address": "1 Rochdale Rd, Middleton, Manchester M24 2GL",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M24 2GL",
+      "latitude": 53.5641385,
+      "longitude": -2.1830065999999997
+    },
+    "placeId": "ChIJC-P0Nxa6e0gRdTt_8uch-gA",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Sports Arena",
+    "location": {
+      "address": "Middleton Campus, Rochdale Rd, Middleton, Manchester M24 6XH",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M24 6XH",
+      "latitude": 53.5675113,
+      "longitude": -2.1890408
+    },
+    "placeId": "ChIJO_736D66e0gRmHbt7xLWnx4",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Oldham Leisure Centre",
+    "location": {
+      "address": "Cannon St, Oldham OL9 6EJ",
+      "city": "Oldham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL9 6EJ",
+      "latitude": 53.5409425,
+      "longitude": -2.1190493
+    },
+    "placeId": "ChIJ0222N3y3e0gRAUHIOvSaWXQ",
+    "types": [
+      "sports_complex",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Star Radcliffe Academy",
+    "location": {
+      "address": "Spring Ln, Radcliffe, Manchester M26 2SZ",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M26 2SZ",
+      "latitude": 53.5642924,
+      "longitude": -2.3223390000000004
+    },
+    "placeId": "ChIJV23p6gqle0gRFpoIWwFb3CY",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Tameside College",
+    "location": {
+      "address": "Beaufort Rd, Gtr, Ashton-under-Lyne OL6 6NX",
+      "city": "Ashton-under-Lyne",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL6 6NX",
+      "latitude": 53.4882668,
+      "longitude": -2.0798548
+    },
+    "placeId": "ChIJLR_5zTe2e0gR_zyP-xnC-Bo",
+    "types": [
+      "university",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hyde High School",
+    "location": {
+      "address": "Old Rd, Hyde SK14 4SP",
+      "city": "Hyde",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK14 4SP",
+      "latitude": 53.458637800000005,
+      "longitude": -2.0831835
+    },
+    "placeId": "ChIJm5BwAnW2e0gRky5EaKqPnks",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Pakistani Community Centre",
+    "location": {
+      "address": "Marlborough St, Oldham OL4 1EG",
+      "city": "Oldham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL4 1EG",
+      "latitude": 53.5392054,
+      "longitude": -2.1053788
+    },
+    "placeId": "ChIJdxGcTSG4e0gR4YBwIIC9WiE",
+    "types": [
+      "community_center",
+      "event_venue",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Ladybridge Park Residents Club",
+    "location": {
+      "address": "Ladybridge Park Residents Club, Edenbridge Rd, Cheadle Hulme, Cheadle SK8 5PX",
+      "city": "Cheadle",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK8 5PX",
+      "latitude": 53.3855856,
+      "longitude": -2.1867834999999998
+    },
+    "placeId": "ChIJ10qhlTuze0gR3MuHT0MLgIA",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Manchester Enterprise Academy",
+    "location": {
+      "address": "Simonsway, Wythenshawe, Manchester M22 9RH",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M22 9RH",
+      "latitude": 53.380520499999996,
+      "longitude": -2.2716002
+    },
+    "placeId": "ChIJqXCngJite0gRpx1ck4R5Va0",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Wythenshawe Forum",
+    "location": {
+      "address": "Poundswick Ln, Wythenshawe, Manchester M22 9PQ",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M22 9PQ",
+      "latitude": 53.3799539,
+      "longitude": -2.2654039999999998
+    },
+    "placeId": "ChIJJwczFwWte0gRws8pXEuEshI",
+    "types": [
+      "arena",
+      "event_venue",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Walkden Congregational Church Hall",
+    "location": {
+      "address": "Smith St, Walkden, Worsley, Manchester M28 3DR",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M28 3DR",
+      "latitude": 53.524539399999995,
+      "longitude": -2.3979918
+    },
+    "placeId": "ChIJi4I-wb2oe0gRT8efU-lhVrg",
+    "types": [
+      "church",
+      "place_of_worship",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Astley Sports Village",
+    "location": {
+      "address": "Yew Tree Ln, Dukinfield SK16 5BL",
+      "city": "Dukinfield",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK16 5BL",
+      "latitude": 53.4696673,
+      "longitude": -2.0701199999999997
+    },
+    "placeId": "ChIJxWuW0g-2e0gR71wqk5fRaA0",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Oldham Academy North",
+    "location": {
+      "address": "Broadway, Royton, Oldham OL2 5BF",
+      "city": "Oldham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL2 5BF",
+      "latitude": 53.5607185,
+      "longitude": -2.1257698
+    },
+    "placeId": "ChIJW_9sas-5e0gRlWMK90FSRss",
+    "types": [
+      "point_of_interest",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Woodhouse Park Lifestyle Centre",
+    "location": {
+      "address": "Portway, Wythenshawe, Manchester M22 1QW",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M22 1QW",
+      "latitude": 53.374210399999996,
+      "longitude": -2.2717761999999997
+    },
+    "placeId": "ChIJt-dQI0yte0gRr3xy6grAjN0",
+    "types": [
+      "community_center",
+      "event_venue",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Royton Leisure Centre",
+    "location": {
+      "address": "Byron St, Royton, Oldham OL2 6QZ",
+      "city": "Oldham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL2 6QZ",
+      "latitude": 53.566926900000006,
+      "longitude": -2.1216434
+    },
+    "placeId": "ChIJE0mrI7a5e0gRAE5SZU7kRF0",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Irlam and Cadishead Leisure Centre",
+    "location": {
+      "address": "524 Liverpool Rd, Irlam, Manchester M44 6AJ",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M44 6AJ",
+      "latitude": 53.4430032,
+      "longitude": -2.4221387
+    },
+    "placeId": "ChIJX7dOIDGqe0gRo2G2IWkvBYg",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Star Salford Academy",
+    "location": {
+      "address": "124 Longshaw Dr, Worsley, Little Hulton, Manchester M28 0BB",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M28 0BB",
+      "latitude": 53.5264045,
+      "longitude": -2.4202045
+    },
+    "placeId": "ChIJEy4DDbvrnWARg7x5tAGH8-Y",
+    "types": [
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Alder Community High School",
+    "location": {
+      "address": "Mottram Old Rd, Hyde SK14 5NJ",
+      "city": "Hyde",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK14 5NJ",
+      "latitude": 53.4416656,
+      "longitude": -2.0596652
+    },
+    "placeId": "ChIJ7wMOv_O1e0gRB7cJUpl60B0",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Heywood Sports Village",
+    "location": {
+      "address": "W Starkey St, Heywood OL10 4TW",
+      "city": "Heywood",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL10 4TW",
+      "latitude": 53.5970458,
+      "longitude": -2.2244582
+    },
+    "placeId": "ChIJeTNjMwa7e0gRJ21cnh_Mfig",
+    "types": [
+      "gym",
+      "swimming_pool",
+      "athletic_field",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Castle Leisure Centre",
+    "location": {
+      "address": "Castle Leisure Centre, Bolton St, Bury BL9 0EZ",
+      "city": "Bury",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "BL9 0EZ",
+      "latitude": 53.5935444,
+      "longitude": -2.3007133
+    },
+    "placeId": "ChIJD6eJt-eke0gR77IEu4_qvps",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Royton and Crompton Academy",
+    "location": {
+      "address": "Royton & Crompton School Playing Fields, Blackshaw Ln, Royton, Oldham OL2 6NT",
+      "city": "Oldham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL2 6NT",
+      "latitude": 53.5676959,
+      "longitude": -2.1047629
+    },
+    "placeId": "ChIJrQRF_Em4e0gRoNstOI_cm3s",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Irlam and Cadishead Academy",
+    "location": {
+      "address": "Station Rd, Irlam, Manchester M44 5ZR",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M44 5ZR",
+      "latitude": 53.436323400000006,
+      "longitude": -2.4309719000000003
+    },
+    "placeId": "ChIJ8ZlBUDeqe0gR2xCgEMaHoIE",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Active Copley",
+    "location": {
+      "address": "Huddersfield Rd, Millbrook, Stalybridge SK15 3RR",
+      "city": "Stalybridge",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK15 3RR",
+      "latitude": 53.4870072,
+      "longitude": -2.0394277
+    },
+    "placeId": "ChIJXZAoq8jJe0gR0SbCGWBenSw",
+    "types": [
+      "gym",
+      "swimming_pool",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Club Cheadle Hulme",
+    "location": {
+      "address": "Woods Ln, Cheadle Hulme, Cheadle SK8 7JX",
+      "city": "Cheadle",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK8 7JX",
+      "latitude": 53.3643295,
+      "longitude": -2.1857672999999997
+    },
+    "placeId": "ChIJ8eTB9M5MekgR9GkV3DHvt1A",
+    "types": [
+      "sports_club",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "association_or_organization",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "The Grammar",
+    "location": {
+      "address": "3 Marlborough Rd, Bowdon Rise, Bowdon, Hale, Altrincham WA14 2RS",
+      "city": "Altrincham",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WA14 2RS",
+      "latitude": 53.375363899999996,
+      "longitude": -2.3507574
+    },
+    "placeId": "ChIJvUPJbKese0gRAQN8QpIkCgQ",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Marple Hall School",
+    "location": {
+      "address": "Hilltop Dr, Marple, Stockport SK6 6LB",
+      "city": "Stockport",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK6 6LB",
+      "latitude": 53.398068599999995,
+      "longitude": -2.0882973
+    },
+    "placeId": "ChIJYyrVYBe1e0gRaGYiHN5papw",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hazel Grove Sports Centre",
+    "location": {
+      "address": "Hazel Grove High School, Jacksons Ln, Hazel Grove, Stockport SK7 5JX",
+      "city": "Stockport",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK7 5JX",
+      "latitude": 53.3699004,
+      "longitude": -2.1347853
+    },
+    "placeId": "ChIJ68aTJk1LekgRpTlk_OQ8GpM",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "St Mary's Catholic High School",
+    "location": {
+      "address": "St Mary's Catholic High School & Sixth Form College, Manchester Rd, Astley, Tyldesley, Manchester M29 7EE",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M29 7EE",
+      "latitude": 53.4947428,
+      "longitude": -2.4643009
+    },
+    "placeId": "ChIJj5hXTC2oe0gRQg6UFUL0lpI",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Kingsway Park High School",
+    "location": {
+      "address": "Turf Hill Rd, Rochdale OL16 4XA",
+      "city": "Rochdale",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL16 4XA",
+      "latitude": 53.6046687,
+      "longitude": -2.1381796
+    },
+    "placeId": "ChIJk-xdDRS5e0gRtFYp0FGvJ54",
+    "types": [
+      "secondary_school",
+      "point_of_interest",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Oulder Hill Leisure Complex",
+    "location": {
+      "address": "Hudsons Walk, Rochdale OL11 5EF",
+      "city": "Rochdale",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL11 5EF",
+      "latitude": 53.6185542,
+      "longitude": -2.1875850999999997
+    },
+    "placeId": "ChIJPTSa7O-7e0gRHzxXRPq832Y",
+    "types": [
+      "gym",
+      "swimming_pool",
+      "sports_complex",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Rochdale Leisure Centre",
+    "location": {
+      "address": "Entwisle Rd, Rochdale OL16 2HZ",
+      "city": "Rochdale",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "OL16 2HZ",
+      "latitude": 53.617900299999995,
+      "longitude": -2.1484099
+    },
+    "placeId": "ChIJ71XdT0a5e0gRI_xnrIX1uaA",
+    "types": [
+      "gym",
+      "swimming_pool",
+      "sports_complex",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Atherton High School",
+    "location": {
+      "address": "Hamilton St, Atherton, Manchester M46 0AY",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "M46 0AY",
+      "latitude": 53.5215113,
+      "longitude": -2.4930516
+    },
+    "placeId": "ChIJQQruAO4He0gR95B0qu8NRSo",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Wilmslow Leisure Centre",
+    "location": {
+      "address": "Leisure Centre, Station Rd, Rectory Fields, Wilmslow SK9 1BU",
+      "city": "Wilmslow",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK9 1BU",
+      "latitude": 53.326395,
+      "longitude": -2.22727
+    },
+    "placeId": "ChIJM2pHZnVNekgREEyyHdjZgF8",
+    "types": [
+      "gym",
+      "swimming_pool",
+      "sports_complex",
+      "live_music_venue",
+      "event_venue",
+      "sports_school",
+      "sports_activity_location",
+      "health",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Poynton Leisure Centre",
+    "location": {
+      "address": "Yew Tree Lane, Poynton, Stockport SK12 1PU",
+      "city": "Stockport",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK12 1PU",
+      "latitude": 53.343056999999995,
+      "longitude": -2.111312
+    },
+    "placeId": "ChIJE5s-JhFLekgRVpIxv5dTR4c",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Wilmslow High School",
+    "location": {
+      "address": "Holly Road, Wilmslow SK9 1LZ",
+      "city": "Wilmslow",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK9 1LZ",
+      "latitude": 53.3216058,
+      "longitude": -2.230002
+    },
+    "placeId": "ChIJCUIgxJ5NekgR7vArhdnV7hQ",
+    "types": [
+      "secondary_school",
+      "school",
+      "educational_institution",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Lymm Leisure Centre",
+    "location": {
+      "address": "Oughtrington Ln, Lymm WA13 0RB",
+      "city": "Lymm",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WA13 0RB",
+      "latitude": 53.37874600000001,
+      "longitude": -2.460577
+    },
+    "placeId": "ChIJ5e1n1KWqe0gRP8veJ3i4Sgw",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Sharples School",
+    "location": {
+      "address": "Hill Cot Rd, Astley Bridge, Bolton BL1 8SN",
+      "city": "Bolton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "BL1 8SN",
+      "latitude": 53.6071925,
+      "longitude": -2.4248286
+    },
+    "placeId": "ChIJPXW9rd2me0gRFbmxst75w70",
+    "types": [
+      "secondary_school",
+      "point_of_interest",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Turton Sports Centre",
+    "location": {
+      "address": "Turton Sports Centre, Bromley Cross Rd, Bromley Cross, Bolton BL7 9LT",
+      "city": "Bolton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "BL7 9LT",
+      "latitude": 53.614502099999996,
+      "longitude": -2.4120833999999998
+    },
+    "placeId": "ChIJVV0Wksqme0gRrOUBzGJBJYM",
+    "types": [
+      "swimming_pool",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Leigh Leisure Centre",
+    "location": {
+      "address": "Sale Way, Leigh Sports Village, Leigh WN7 4JY",
+      "city": "Leigh",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WN7 4JY",
+      "latitude": 53.4886512,
+      "longitude": -2.5300509
+    },
+    "placeId": "ChIJhxnAPf4Ge0gRkBLvAuQdcVk",
+    "types": [
+      "gym",
+      "swimming_pool",
+      "sports_complex",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Smithills Sports Centre",
+    "location": {
+      "address": "HGXW+JV, Smithills Dean Rd, Bolton BL1 6JS",
+      "city": "Bolton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "BL1 6JS",
+      "latitude": 53.5989516,
+      "longitude": -2.4524706999999997
+    },
+    "placeId": "ChIJST6cIBWne0gRXdkIGRl1NpA",
+    "types": [
+      "sports_complex",
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Westhoughton Community Leisure Centre",
+    "location": {
+      "address": "Bolton Rd, Westhoughton, Bolton BL5 3BZ",
+      "city": "Bolton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "BL5 3BZ",
+      "latitude": 53.5485745,
+      "longitude": -2.516366
+    },
+    "placeId": "ChIJ2ypkR2sIe0gRae-FyxcEwW0",
+    "types": [
+      "gym",
+      "swimming_pool",
+      "sports_complex",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "MyActive Glossop",
+    "location": {
+      "address": "36-40, High St E, Glossop SK13 8PN",
+      "city": "Glossop",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK13 8PN",
+      "latitude": 53.4431582,
+      "longitude": -1.9461486
+    },
+    "placeId": "ChIJwSn5ygvMe0gRRMongWrRw-Y",
+    "types": [
+      "fitness_center",
+      "gym",
+      "athletic_field",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "MyActive New Mills",
+    "location": {
+      "address": "Hyde Bank Rd, High Peak SK22 4BP",
+      "city": "High Peak",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "SK22 4BP",
+      "latitude": 53.366946399999996,
+      "longitude": -1.9994300999999999
+    },
+    "placeId": "ChIJT60h4Cg1ekgRLHcDoK8pot4",
+    "types": [
+      "swimming_pool",
+      "sports_school",
+      "gym",
+      "sports_complex",
+      "athletic_field",
+      "sports_activity_location",
+      "point_of_interest",
+      "health",
+      "service",
+      "school",
+      "educational_institution",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Egerton Youth Club",
+    "location": {
+      "address": "Mereheath Ln, Knutsford WA16 6AW",
+      "city": "Knutsford",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WA16 6AW",
+      "latitude": 53.3130913,
+      "longitude": -2.3800212999999997
+    },
+    "placeId": "ChIJtbIuC2hUekgRg3hTX71xr6Q",
+    "types": [
+      "athletic_field",
+      "sports_club",
+      "sports_activity_location",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Hindley Leisure Centre",
+    "location": {
+      "address": "Mornington Rd, Hindley, Wigan WN2 4LG",
+      "city": "Wigan",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WN2 4LG",
+      "latitude": 53.5319966,
+      "longitude": -2.5626645999999997
+    },
+    "placeId": "ChIJ1STPHB8Ge0gR1r239fXvKPk",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Knutsford Leisure Centre",
+    "location": {
+      "address": "Westfield Dr, Knutsford WA16 0BL",
+      "city": "Knutsford",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WA16 0BL",
+      "latitude": 53.3016985,
+      "longitude": -2.3812642
+    },
+    "placeId": "ChIJ01J8g0BUekgRGYG-vOpXziU",
+    "types": [
+      "gym",
+      "sports_activity_location",
+      "health",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Bolton Arena",
+    "location": {
+      "address": "Arena Approach, Horwich, Bolton BL6 6LB",
+      "city": "Bolton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "BL6 6LB",
+      "latitude": 53.5794625,
+      "longitude": -2.5392144
+    },
+    "placeId": "ChIJmQna8_8Ie0gR6RMei775tqs",
+    "types": [
+      "arena",
+      "sports_complex",
+      "event_venue",
+      "sports_activity_location",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Grappenhall Youth & Community Association",
+    "location": {
+      "address": "Bell House Farm, Bellhouse Ln, Grappenhall, Warrington WA4 2SG",
+      "city": "Warrington",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "WA4 2SG",
+      "latitude": 53.3730009,
+      "longitude": -2.5386959
+    },
+    "placeId": "ChIJkfH6hdwBe0gRRJ2J0uRUPc0",
+    "types": [
+      "community_center",
+      "event_venue",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ]
+  },
+  {
+    "courtName": "Horwich Leisure Centre",
+    "location": {
+      "address": "Victoria Rd, Horwich, Bolton BL6 5PY",
+      "city": "Bolton",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "postCode": "BL6 5PY",
+      "latitude": 53.598389,
+      "longitude": -2.5432812
+    },
+    "placeId": "ChIJN1D2swsJe0gRk7FlyEMwmu8",
+    "types": [
+      "fitness_center",
+      "gym",
+      "swimming_pool",
+      "sports_activity_location",
+      "health",
+      "association_or_organization",
+      "point_of_interest",
+      "establishment"
+    ]
+  }
+]
